@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yevolve apps</title>
+<meta name="description" content="Yevolve makes small, free apps that are easy to use and just work.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Yevolve">
+<meta property="og:title" content="Yevolve">
+<meta property="og:description" content="Yevolve makes small, free apps that are easy to use and just work.">
+<meta property="og:url" content="https://yevolve.github.io/">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.classList.add("m"),setTimeout(function(){window.__mo||document.documentElement.classList.remove("m")},3000))</script>
+<script src="motion.js" defer></script>
+<style>
+:root{color-scheme:light dark;--teal:#0F3B44;--leaf:#33BF78;--bg:#F6F3EC;--card:#fff;--ink:#0F3B44;--muted:#4A6369;--line:#E2DDD2;--hero:#0F3B44;--hero-ink:#E8F6F3;--hero-leaf:#74E3A4;--btn:#0F3B44;--btn-ink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0B1E22;--card:#122A30;--ink:#E8F6F3;--muted:#A9C4C0;--line:#1E3A41;--hero:#08262C;--btn:#E8F6F3;--btn-ink:#0F3B44}}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+footer{margin-top:auto}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--leaf);outline-offset:3px;border-radius:6px}
+.band{padding-left:max(5vw,20px);padding-right:max(5vw,20px)}
+.wrap{max-width:1080px;margin:0 auto}
+header{background:var(--hero);color:var(--hero-ink);padding-top:clamp(56px,10vw,120px);padding-bottom:clamp(96px,12vw,150px);position:relative;overflow:hidden}
+header .wrap{position:relative}
+.logo{display:block;width:min(560px,86%);height:auto;color:var(--hero-ink)}
+.logo .lf{fill:var(--hero-leaf)}
+header p{font-size:clamp(20px,2.4vw,28px);line-height:1.35;max-width:24em;margin:clamp(20px,3vw,32px) 0 0;color:var(--hero-ink)}
+.ghost{position:absolute;right:-4vw;top:-2vw;width:min(46vw,560px);opacity:.09;pointer-events:none}
+.ghost .lf{fill:var(--hero-leaf)}.ghost .st{stroke:var(--hero-ink)}
+main{margin-top:clamp(-96px,-8vw,-60px);position:relative;padding-bottom:clamp(40px,6vw,80px)}
+h2.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(16px,2.5vw,28px)}
+.app{background:var(--card);border-radius:28px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 0 var(--line),0 18px 40px -24px rgba(8,38,44,.35)}
+.art{height:clamp(170px,18vw,220px);display:grid;place-items:center}
+.art svg{width:clamp(112px,12vw,144px);height:auto;filter:drop-shadow(0 10px 14px rgba(0,0,0,.18))}
+.eeny .art{background:#FFE4DC}
+.orizu .art{background:#E6DFD1;--t1:#F8F4EC;--t2:#EDE6D8;--f1:#5A606E;--f2:#3A3F4B;--f3:#1B1D24;--f4:#2B2F39}
+@media (prefers-color-scheme:dark){.eeny .art{background:#3A1B16}.orizu .art{background:#26272E;--t1:#1E2028;--t2:#121317;--f1:#B9B2A3;--f2:#D8D1C2;--f3:#F5F0E6;--f4:#E6DFD0}}
+.body{padding:24px clamp(20px,3vw,32px) 28px;display:flex;flex-direction:column;gap:14px;flex:1}
+.app h3{margin:0;font-size:clamp(28px,3vw,36px);line-height:1.05;letter-spacing:-.01em}
+.app h3 a{text-decoration:none}
+.app h3 a:hover{text-decoration:underline;text-underline-offset:4px}
+.app p{margin:0;color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:auto;padding-top:8px}
+.play{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--btn);color:var(--btn-ink);font-weight:650;text-decoration:none;font-size:16px}
+.play:hover{filter:brightness(1.12)}
+.more{font-weight:600;text-underline-offset:4px;min-height:44px;display:inline-flex;align-items:center}
+@media (max-width:700px){.ghost{display:none}}
+footer{border-top:1px solid var(--line);padding-top:28px;padding-bottom:40px;color:var(--muted);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+footer a{color:var(--ink);text-underline-offset:3px}
+
+.play{gap:10px;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,filter .2s}
+.play .arr{width:16px;height:16px;flex:none;transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
+.play:hover .arr,.play:focus-visible .arr{transform:translateX(4px)}
+html.m [data-reveal]{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .9s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i,0)*110ms)}
+html.m [data-reveal].in{opacity:1;transform:none}
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+
+.glow{position:absolute;inset:-35%;pointer-events:none;background:radial-gradient(closest-side at 32% 42%,rgba(116,227,164,.16),transparent),radial-gradient(closest-side at 72% 68%,rgba(51,191,120,.11),transparent)}
+html.m .glow{animation:drift 16s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate3d(7%,-5%,0) scale(1.1)}}
+.ghost{will-change:transform}
+html.m .stem{stroke-dasharray:1;stroke-dashoffset:1;animation:draw .9s cubic-bezier(.65,0,.25,1) .15s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+html.m .leaf{transform-box:fill-box;transform-origin:11% 100%;transform:scale(0) rotate(-35deg);animation:grow 1s cubic-bezier(.34,1.6,.5,1) .85s forwards}
+@keyframes grow{to{transform:none}}
+html.m .word{animation:slide .8s cubic-bezier(.2,.8,.2,1) 1.05s both}
+@keyframes slide{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+html.m .intro{animation:up .8s cubic-bezier(.2,.8,.2,1) 1.3s both}
+.art{position:relative;overflow:hidden}
+.tile{display:block;line-height:0;border-radius:28%;box-shadow:0 16px 26px -12px rgba(0,0,0,.4);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.art svg{filter:none}
+.glare{position:absolute;inset:-30%;pointer-events:none;background:radial-gradient(closest-side,rgba(255,255,255,.45),transparent 70%);opacity:0;transition:opacity .4s,transform .5s cubic-bezier(.2,.8,.2,1)}
+@media (prefers-color-scheme:dark){.glare{background:radial-gradient(closest-side,rgba(255,255,255,.12),transparent 70%)}}
+.app{transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s,opacity .7s}
+.app:hover,.app:focus-within{transform:translateY(-6px);box-shadow:0 1px 0 var(--line),0 28px 50px -24px rgba(8,38,44,.45)}
+html.m .app.in:hover,html.m .app.in:focus-within{transform:translateY(-6px)}
+.app:hover .glare{opacity:1}
+.app:hover .tile{transform:perspective(600px) translateZ(10px)}
+.play:hover{transform:translateY(-2px);box-shadow:0 8px 18px -8px rgba(8,38,44,.5)}
+.play:active{transform:scale(.97)}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="glow" aria-hidden="true"></div>
+  <svg class="ghost" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><defs><mask id="mg" maskUnits="userSpaceOnUse" x="-10" y="-10" width="120" height="120"><rect x="-10" y="-10" width="120" height="120" fill="#fff"/><path d="M29 28 L50 56 L50 89" fill="none" stroke="#000" stroke-width="29" stroke-linecap="round" stroke-linejoin="round"/></mask></defs><path class="lf" d="M50 56 Q83.54 42.9 79.36 7.14 Q45.82 20.24 50 56Z" mask="url(#mg)"/><path class="st" d="M29 28 L50 56 L50 89" fill="none" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div class="wrap">
+    <h1 style="margin:0">
+      <svg class="logo" viewBox="10 0 303 100" role="img" aria-labelledby="lt"><title id="lt">Yevolve</title><defs><mask id="mw" maskUnits="userSpaceOnUse" x="-10" y="-10" width="120" height="120"><rect x="-10" y="-10" width="120" height="120" fill="#fff"/><path d="M29 28 L50 56 L50 89" fill="none" stroke="#000" stroke-width="29" stroke-linecap="round" stroke-linejoin="round"/></mask></defs><g mask="url(#mw)"><path class="lf leaf" d="M50 56 Q83.54 42.9 79.36 7.14 Q45.82 20.24 50 56Z"/></g><path class="stem" pathLength="1" d="M29 28 L50 56 L50 89" fill="none" stroke="currentColor" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/><path class="word" fill="currentColor" d="M132.5 56.58 117.02 32H125.96L137.96 51.69H132.84L144.85 32H153.67L138.02 56.58ZM131.48 72V52.43H139.27V72ZM162.32 72.57Q157.99 72.57 154.63 70.72Q151.28 68.87 149.31 65.63Q147.35 62.38 147.350 58.23Q147.35 54.13 149.26 50.92Q151.16 47.7 154.46 45.8Q157.76 43.89 161.8 43.89Q165.79 43.89 168.83 45.68Q171.87 47.48 173.61 50.58Q175.35 53.68 175.35 57.6Q175.35 58.34 175.26 59.11Q175.17 59.88 174.95 60.85L151.85 60.9V55.33L171.48 55.27L168.46 57.6Q168.35 55.16 167.58 53.51Q166.81 51.86 165.36 50.98Q163.91 50.09 161.8 50.09Q159.58 50.09 157.93 51.09Q156.28 52.09 155.4 53.88Q154.52 55.67 154.52 58.12Q154.52 60.62 155.46 62.47Q156.4 64.32 158.16 65.31Q159.93 66.31 162.26 66.31Q164.36 66.31 166.07 65.6Q167.78 64.89 169.03 63.47L173.41 67.85Q171.42 70.18 168.55 71.37Q165.67 72.57 162.32 72.57ZM187.86 72 175.74 44.52H183.94L192.64 67.16H188.6L197.37 44.52H205.27L193.21 72ZM220.24 72.57Q216.09 72.57 212.76 70.66Q209.43 68.76 207.47 65.49Q205.5 62.21 205.5 58.17Q205.5 54.13 207.44 50.92Q209.37 47.7 212.73 45.8Q216.09 43.89 220.18 43.89Q224.39 43.89 227.72 45.8Q231.05 47.7 232.98 50.92Q234.92 54.13 234.92 58.17Q234.92 62.21 232.98 65.49Q231.050 68.76 227.72 70.66Q224.39 72.57 220.24 72.57ZM220.18 65.63Q222.29 65.63 223.91 64.69Q225.53 63.75 226.41 62.07Q227.29 60.39 227.29 58.23Q227.29 56.07 226.38 54.42Q225.47 52.77 223.88 51.83Q222.29 50.89 220.18 50.89Q218.13 50.89 216.54 51.83Q214.95 52.77 214.04 54.42Q213.13 56.07 213.13 58.23Q213.13 60.39 214.04 62.07Q214.95 63.75 216.54 64.69Q218.13 65.63 220.18 65.63ZM239.13 72V30.86H246.58V72ZM261.55 72 249.43 44.52H257.62L266.33 67.16H262.29L271.05 44.52H278.96L266.9 72ZM294.15 72.57Q289.83 72.57 286.47 70.72Q283.11 68.87 281.15 65.63Q279.19 62.38 279.19 58.23Q279.19 54.13 281.09 50.92Q283 47.7 286.3 45.8Q289.6 43.89 293.64 43.89Q297.62 43.89 300.67 45.68Q303.71 47.48 305.45 50.58Q307.18 53.68 307.18 57.6Q307.18 58.340 307.1 59.11Q307.01 59.88 306.78 60.85L283.68 60.9V55.33L303.31 55.27L300.3 57.6Q300.18 55.16 299.41 53.51Q298.65 51.86 297.19 50.98Q295.74 50.09 293.64 50.09Q291.42 50.09 289.77 51.09Q288.12 52.09 287.24 53.88Q286.36 55.67 286.36 58.12Q286.36 60.62 287.29 62.47Q288.23 64.32 290 65.31Q291.76 66.31 294.09 66.31Q296.2 66.31 297.91 65.6Q299.61 64.89 300.86 63.47L305.25 67.85Q303.25 70.18 300.38 71.37Q297.51 72.57 294.15 72.57Z"/></svg>
+    </h1>
+    <p class="intro">Yevolve makes small, free apps that are easy to use and just work.</p>
+  </div>
+</header>
+
+<main class="band">
+  <div class="wrap">
+    <h2 class="sr">Apps</h2>
+    <div class="apps">
+      <article class="app eeny" data-reveal style="--i:9">
+        <div class="art"><span class="tile"><svg viewBox="0 0 120 120" role="img" aria-label="Eeny app icon"><title>Eeny app icon</title><rect width="120" height="120" rx="34" fill="#FF4D2E"/><circle cx="60" cy="79" r="25.2" fill="#FFFFFF"/><rect x="58.71" y="34" width="2.59" height="26.1" rx="0.8" fill="#16141A"/><clipPath id="ec1"><circle cx="60" cy="79" r="21"/></clipPath><circle cx="60" cy="79" r="21" fill="#D7381B"/><g clip-path="url(#ec1)"><circle cx="58.53" cy="77.11" r="19.95" fill="#FF4D2E"/><ellipse cx="53.7" cy="71.02" rx="9.66" ry="7.14" fill="#FF6A4D" transform="rotate(-30 53.7 71.02)"/><ellipse cx="52.44" cy="69.34" rx="5.88" ry="3.99" fill="#FF8A6E" transform="rotate(-30 52.44 69.34)"/></g><ellipse cx="50.97" cy="68.08" rx="2.31" ry="1.36" fill="#FFFFFF" fill-opacity="0.92" transform="rotate(-35 50.97 68.08)"/><ellipse cx="53.7" cy="81.1" rx="2.31" ry="3.57" fill="#16141A"/><ellipse cx="66.3" cy="81.1" rx="2.31" ry="3.57" fill="#16141A"/><path d="M56.64 88.24 Q60 92.02 63.36 88.24" fill="none" stroke="#16141A" stroke-width="2.1" stroke-linecap="round"/><path d="M55.8 59.05 Q60 55.48 64.2 59.05 Z" fill="#16141A"/><ellipse cx="60" cy="37.38" rx="27.3" ry="16.9" fill="#16141A"/><rect x="32.7" y="34" width="54.6" height="3.38" fill="#16141A"/><ellipse cx="60" cy="34" rx="27.3" ry="16.9" fill="#16141A"/><path d="M84.02 39.97 A26 15.6 0 0 1 69.95 48.41 L69.95 51.79 A26 15.6 0 0 0 84.02 43.35 Z" fill="#B43B28"/><path d="M69.95 48.41 A26 15.6 0 0 1 50.05 48.41 L50.05 51.79 A26 15.6 0 0 0 69.95 51.79 Z" fill="#B48F31"/><path d="M50.05 48.41 A26 15.6 0 0 1 35.98 39.97 L35.98 43.35 A26 15.6 0 0 0 50.05 51.79 Z" fill="#265DB2"/><path d="M35.98 39.97 A26 15.6 0 0 1 34 34 L34 37.38 A26 15.6 0 0 0 35.98 43.35 Z" fill="#5B45B6"/><path d="M86 34 A26 15.6 0 0 1 84.02 39.97 L84.02 43.35 A26 15.6 0 0 0 86 37.38 Z" fill="#B46F1D"/><path d="M60 34 L84.02 39.97 A26 15.6 0 0 1 69.95 48.41 Z" fill="#FF4D2E"/><path d="M60 34 L69.95 48.41 A26 15.6 0 0 1 50.05 48.41 Z" fill="#FFC93C"/><path d="M60 34 L50.05 48.41 A26 15.6 0 0 1 35.98 39.97 Z" fill="#2D7FF9"/><path d="M60 34 L35.98 39.97 A26 15.6 0 0 1 35.98 28.03 Z" fill="#7B5CFF"/><path d="M60 34 L35.98 28.03 A26 15.6 0 0 1 50.05 19.59 Z" fill="#00A08A"/><path d="M60 34 L50.05 19.59 A26 15.6 0 0 1 69.95 19.59 Z" fill="#FF5FA2"/><path d="M60 34 L69.95 19.59 A26 15.6 0 0 1 84.02 28.03 Z" fill="#19B5D8"/><path d="M60 34 L84.02 28.03 A26 15.6 0 0 1 84.02 39.97 Z" fill="#FF9A1F"/><path d="M40.45 29.73 A20.8 12.48 0 0 1 51.21 22.69" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.82" stroke-linecap="round" transform="translate(0 0)"/><g transform="translate(60 34) scale(1 0.6)"><circle r="8.32" fill="#16141A"/><circle r="5.49" fill="none" stroke="#FFFFFF" stroke-width="1.66"/><circle r="3" fill="#FFFFFF"/></g><path d="M60 47.78 L63.64 56.88 L56.36 56.88 Z" fill="#FFFFFF" stroke="#16141A" stroke-width="0.91" stroke-linejoin="round"/></svg></span><span class="glare" aria-hidden="true"></span></div>
+        <div class="body">
+          <h3><a href="eeny/">Eeny</a></h3>
+          <p>Spin a wheel, flip a coin, roll dice, make teams. Fair, private and ad-free.</p>
+          <div class="row">
+            <a class="play" href="https://play.google.com/store/apps/details?id=io.github.yevolve.eeny" rel="noopener">Get it on Google Play<svg class="arr" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h9M8 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="more" href="eeny/">About Eeny</a>
+          </div>
+        </div>
+      </article>
+      <article class="app orizu" data-reveal style="--i:11">
+        <div class="art"><span class="tile"><svg viewBox="0 0 1024 1024" role="img" aria-label="Orizu app icon"><title>Orizu app icon</title><defs><linearGradient id="og1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--t1)"/><stop offset="1" stop-color="var(--t2)"/></linearGradient></defs><rect width="1024" height="1024" rx="290" fill="url(#og1)"/><path d="M540.4,627.9 L651.4,656.3 L716.3,285.1 Z" fill="var(--f1)"/><path d="M542.2,716.7 L655.9,656.3 L824.6,453.8 Z" fill="var(--f2)"/><path d="M396.5,658.1 L506.7,716.7 L247.3,436.1 Z" fill="var(--f3)"/><path d="M247.3,436.1 L291.7,459.2 L199.4,519.5 Z" fill="var(--f3)"/><path d="M391.2,656.3 L524.4,601.3 L663,656.3 L524.4,776.2 Z" fill="var(--f4)"/><path d="M423.2,656.3 L631,656.3 L527.1,247.8 Z" fill="var(--f3)"/></svg></span><span class="glare" aria-hidden="true"></span></div>
+        <div class="body">
+          <h3><a href="orizu/">Orizu</a></h3>
+          <p>Scan documents and receipts to searchable PDF. No account, no ads, no cloud.</p>
+          <div class="row">
+            <a class="play" href="https://play.google.com/store/apps/details?id=io.github.yevolve.orizu" rel="noopener">Get it on Google Play<svg class="arr" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h9M8 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="more" href="orizu/">About Orizu</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <span>© 2026 Yevolve</span>
+    <a href="mailto:yevolve.dev@gmail.com">yevolve.dev@gmail.com</a>
+  </div>
+</footer>
+</body>
+</html>
