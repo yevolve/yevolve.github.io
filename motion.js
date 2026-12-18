@@ -60,7 +60,7 @@
   if (spin) {
     const C = ['#FF9A1F', '#FF4D2E', '#FFC93C', '#2D7FF9', '#7B5CFF', '#00A08A', '#FF5FA2', '#19B5D8'];
     const N = ['Order', 'Wheel', 'Coin', 'Numbers', 'Dice', 'Yes / No', 'Finger', 'Teams'];
-    const rims = $$('.rim'), chips = $$('.chips li');
+    const rims = $$('.rim').sort((p, q) => p.dataset.p - q.dataset.p), chips = $$('.chips li');
     const dark = c => '#' + [1, 3, 5].map(i => Math.round(parseInt(c.slice(i, i + 2), 16) * 0.7).toString(16).padStart(2, '0')).join('');
     const moe = d.querySelector('.moe');
     const btn = d.createElement('button');
@@ -70,13 +70,19 @@
     out.className = 'pick'; out.setAttribute('aria-live', 'polite');
     out.textContent = "Tap Moe's wheel to let Eeny pick.";
     moe.after(out);
-    let a = 0, busy = false, lastK = 0;
+    // The band is the front half (0..180 degrees) of the disc's edge, split where the top's
+    // wedge edges meet it, so it turns with the top at every angle, not in 45-degree steps.
+    const pt = (f, dy) => `${(240 + 82.6 * Math.cos(f * Math.PI / 180)).toFixed(2)} ${(105.6 + dy + 45.43 * Math.sin(f * Math.PI / 180)).toFixed(2)}`;
+    const mod = (v, m) => ((v % m) + m) % m;
+    let a = 0, busy = false;
     const set = x => {
       spin.setAttribute('transform', `rotate(${x})`);
-      const k = Math.round(x / 45);
-      if (k === lastK) return;
-      lastK = k;
-      rims.forEach(r => r.setAttribute('fill', dark(C[(((+r.dataset.p - k) % 8) + 8) % 8])));
+      const o = mod(x + 22.5, 45);
+      rims.forEach((r, j) => {
+        const f1 = j ? o + 45 * (j - 1) : 0, f2 = j < 4 ? o + 45 * j : 180;
+        r.setAttribute('d', `M${pt(f1, 0)} A82.6 45.43 0 0 1 ${pt(f2, 0)} L${pt(f2, 10.74)} A82.6 45.43 0 0 0 ${pt(f1, 10.74)} Z`);
+        r.setAttribute('fill', dark(C[mod(Math.round(((f1 + f2) / 2 - x) / 45), 8)]));
+      });
     };
     const done = () => {
       busy = false;
