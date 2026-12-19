@@ -150,6 +150,18 @@ h1 .sub{display:block;margin-top:18px;font:700 clamp(19px,2.1vw,25px)/1.3 Inter,
 .spinbtn{position:absolute;left:27%;top:3%;width:46%;height:27%;border-radius:50%;background:transparent;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .spinbtn:focus-visible{outline:3px solid var(--red);outline-offset:4px}
 .pick{position:relative;margin:10px 0 0;font-weight:600;font-size:16px;min-height:1.6em;text-align:center}
+.promo{background:var(--red);padding-block:clamp(40px,6vw,80px)}
+.promo .wrap{display:flex;align-items:center;justify-content:center;gap:clamp(28px,6vw,88px)}
+.promo h2{font-size:clamp(30px,4.4vw,56px);line-height:1.05;margin:0 0 26px;color:#fff;max-width:9em}
+.promo .say{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.phone{flex:none;width:min(300px,72vw);padding:12px;border-radius:48px;background:#16141A;box-shadow:0 0 0 2px #2c2833,0 40px 60px -30px rgba(22,20,26,.8);position:relative}
+.phone::before{content:"";position:absolute;top:22px;left:50%;width:76px;height:20px;margin-left:-38px;border-radius:12px;background:#16141A;z-index:1}
+.phone video{display:block;width:100%;height:auto;border-radius:36px;background:#121117}
+.sound{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border:0;border-radius:999px;background:#16141A;color:#fff;font:700 16px Inter,system-ui,sans-serif;cursor:pointer}
+.sound svg{width:22px;height:22px}.sound[aria-pressed=false] .w{opacity:.25}
+.sound:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.promo .play{background:#fff;color:var(--ink)}
+@media (max-width:760px){.promo .wrap{flex-direction:column;gap:24px}.promo .say{align-items:center;text-align:center}.promo h2{margin-bottom:8px}}
 .chips{background:var(--ink);color:#fff;padding-block:clamp(40px,6vw,72px)}
 @media (prefers-color-scheme:dark){.chips{background:#0A090D}}
 .chips h2,.shots h2,.cta h2{font-size:clamp(24px,3vw,36px);line-height:1.15;margin:0 0 14px}
@@ -165,7 +177,7 @@ html.m .chips.in li{opacity:1;transform:none}
 .shots{background:var(--disc);padding-block:clamp(40px,6vw,72px)}
 .shots ul{list-style:none;margin:0;padding:8px 4px 24px;display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain}
 .shots li{flex:0 0 auto;width:clamp(170px,21vw,232px);scroll-snap-align:start}
-.shots img,.shots video{display:block;width:100%;height:auto;border-radius:20px;box-shadow:0 18px 30px -18px rgba(22,20,26,.55)}
+.shots img{display:block;width:100%;height:auto;border-radius:20px;box-shadow:0 18px 30px -18px rgba(22,20,26,.55)}
 .points{padding-block:clamp(40px,6vw,80px)}
 .points ul.cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:clamp(16px,2vw,24px)}
 .cards>li{background:var(--surface);border-radius:24px;padding:24px;border:1px solid var(--line)}
@@ -177,7 +189,8 @@ html.m .chips.in li{opacity:1;transform:none}
 .moeline{margin:clamp(24px,3vw,36px) 0 0;color:var(--muted);max-width:46em}
 .cta{padding-block:0 clamp(48px,6vw,80px);text-align:center}
 .cta .wrap{background:var(--surface);border:1px solid var(--line);border-radius:32px;padding:clamp(28px,5vw,56px) 24px}
-.cta h2{margin-bottom:24px}
+.cta h2{margin-bottom:10px}
+.cta .sum{margin:0 auto 26px;max-width:34em;color:var(--muted)}
 .legal{border-top:1px solid var(--line);padding-block:24px}
 .links{display:flex;flex-wrap:wrap;gap:8px 24px;font-weight:650}
 .links a{min-height:44px;display:inline-flex;align-items:center}
@@ -198,6 +211,7 @@ html.m .hero .wrap>div:first-child>*{animation:up .8s cubic-bezier(.2,.8,.2,1) b
 html.m .hero .lead{animation-delay:.15s!important}
 html.m .hero .play{animation-delay:.3s!important}
 @media (prefers-reduced-motion:reduce){.play,.play .arr,.chips li{transition:none}.play:hover,.play:active{transform:none}.shots ul{scroll-behavior:auto}}
+@media (max-width:600px){.chips ul{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;margin-inline:-20px;padding-inline:20px;scroll-padding-inline:20px}.chips li{flex:0 0 78%;scroll-snap-align:start}}
 </style>
 </head>
 <body>
@@ -218,6 +232,14 @@ html.m .hero .play{animation-delay:.3s!important}
 </header>
 
 <main>
+<section class="band promo" aria-labelledby="promo">
+  <div class="wrap">
+    <div class="phone"><video src="../img/promo.mp4" poster="../img/promo.jpg" width="540" height="960" muted loop playsinline preload="metadata"></video></div>
+    <div class="say"><h2 id="promo">Tossle en 15 secondes</h2>
+      <button type="button" class="sound" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path class="w" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Son</button>
+      <a class="play" href="https://play.google.com/store/apps/details?id=io.github.yevolve.tossle" rel="noopener">Disponible sur Google Play<svg class="arr" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h9M8 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  </div>
+</section>
 <section class="band chips" data-reveal aria-labelledby="ten">
   <div class="wrap">
     <h2 id="ten">Dix tirages au sort</h2>
@@ -241,7 +263,6 @@ html.m .hero .play{animation-delay:.3s!important}
   <div class="wrap">
     <h2 id="see">Tossle en images</h2>
     <ul tabindex="0" aria-labelledby="see">
-      <li><video src="../img/promo.mp4" poster="../img/promo.jpg" width="540" height="960" playsinline controls preload="none" aria-label="Tossle : roue de décision, pile ou face, dés, tirage au sort"></video></li>
       <li><img src="../img/fr/01-home.webp" width="540" height="960" loading="lazy" decoding="async" alt="Écran d&#x27;accueil de Tossle : dix tirages au sort dans une appli – roue, pièce, dés, nombres, équipes"></li>
       <li><img src="../img/fr/02-wheel.webp" width="540" height="960" loading="lazy" decoding="async" alt="Roue de décision avec ta propre liste d&#x27;options"></li>
       <li><img src="../img/fr/03-teams.webp" width="540" height="960" loading="lazy" decoding="async" alt="Générateur d&#x27;équipes au hasard"></li>
@@ -267,7 +288,8 @@ html.m .hero .play{animation-delay:.3s!important}
 
 <section class="band cta" aria-labelledby="go">
   <div class="wrap">
-    <h2 id="go">Pile ou face, lancer de dés, roue de décision, nombre aléatoire et équipes.</h2>
+    <h2 id="go">Tu n&#x27;arrives pas à choisir ? Laisse Tossle décider.</h2>
+    <p class="sum">Pile ou face, lancer de dés, roue de décision, nombre aléatoire et équipes.</p>
     <a class="play" href="https://play.google.com/store/apps/details?id=io.github.yevolve.tossle" rel="noopener">Disponible sur Google Play<svg class="arr" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h9M8 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   </div>
 </section>
@@ -283,5 +305,6 @@ html.m .hero .play{animation-delay:.3s!important}
     <a href="mailto:yevolve.dev@gmail.com">yevolve.dev@gmail.com</a>
   </div>
 </footer>
+<script>(function(){var s=document.querySelector(".promo");if(!s)return;var v=s.querySelector("video"),b=s.querySelector(".sound"),calm=matchMedia("(prefers-reduced-motion: reduce)").matches;b.onclick=function(){v.muted=!v.muted;b.setAttribute("aria-pressed",String(!v.muted));v.play()};if(calm){v.controls=true;return}new IntersectionObserver(function(e){e[0].isIntersecting?v.play():v.pause()},{threshold:.4}).observe(v)})()</script>
 </body>
 </html>

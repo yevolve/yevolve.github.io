@@ -10,7 +10,7 @@ Where the content lives (edit these, then run the script again):
   taken from the store listings of the apps;
 - tools/landing/ui.json: button, link and language names per language;
 - tools/landing/head.html, tossle.html, orizu.html: page templates ($name = a text from the files above).
-- <app>/img/promo.mp4 and promo.jpg (optional): a promo video shown first among the screenshots.
+- <app>/img/promo.mp4 and promo.jpg (optional): a promo video in a phone frame, its own section after the top.
 
 Run from the site root (standard library only):
     python3 tools/build_landing.py
@@ -166,13 +166,27 @@ def play_button(app, lang):
     return f'<a class="play" href="{APPS[app]["play"]}" rel="noopener">{escape(UI[lang]["play"])}{ARROW}</a>'
 
 
+SPEAKER = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/>'
+           '<path class="w" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" '
+           'stroke-width="2" stroke-linecap="round"/></svg>')
+
+
+def promo(app, lang, text):
+    """Section with the promo video inside a phone frame; empty if the app has no <app>/img/promo.mp4."""
+    if not Path(app, "img", "promo.mp4").exists():
+        return ""
+    image_root = "img" if lang == ENGLISH else "../img"
+    return (f'<section class="band promo" aria-labelledby="promo">\n  <div class="wrap">\n'
+            f'    <div class="phone"><video src="{image_root}/promo.mp4" poster="{image_root}/promo.jpg" '
+            f'width="540" height="960" muted loop playsinline preload="metadata"></video></div>\n'
+            f'    <div class="say"><h2 id="promo">{escape(text["promo_heading"])}</h2>\n'
+            f'      <button type="button" class="sound" aria-pressed="false">{SPEAKER}{escape(UI[lang]["sound"])}</button>\n'
+            f'      {play_button(app, lang)}</div>\n  </div>\n</section>')
+
+
 def screenshots(app, lang, text):
     image_root = "img" if lang == ENGLISH else "../img"
     items = []
-    if Path(app, "img", "promo.mp4").exists():  # promo video (English, no voice) goes first
-        items.append(f'      <li><video src="{image_root}/promo.mp4" poster="{image_root}/promo.jpg" width="540" '
-                     f'height="960" playsinline controls preload="none" '
-                     f'aria-label="{escape(text["title"])}"></video></li>')
     for shot in text["screenshots"]:
         items.append(f'      <li><img src="{image_root}/{lang}/{shot["file"]}" width="540" height="960" '
                      f'loading="lazy" decoding="async" alt="{escape(shot["alt"])}"></li>')
@@ -201,7 +215,7 @@ def common_fields(app, lang, text):
     return dict(hreflang=UI[lang]["hreflang"], dir=text_direction(lang), root=root,
                 head=head(app, lang, text, root), topbar=top_bar(lang, root),
                 legal=legal_and_footer(lang, root), play=play_button(app, lang),
-                screenshots=screenshots(app, lang, text), h1_sub=escape(text["h1_sub"]),
+                screenshots=screenshots(app, lang, text), promo=promo(app, lang, text), h1_sub=escape(text["h1_sub"]),
                 lead=escape(text["lead"]), intro=escape(text["intro"]),
                 screens_heading=escape(text["screens_heading"]))
 
