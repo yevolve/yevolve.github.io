@@ -10,6 +10,7 @@ Where the content lives (edit these, then run the script again):
   taken from the store listings of the apps;
 - tools/landing/ui.json: button, link and language names per language;
 - tools/landing/head.html, tossle.html, orizu.html: page templates ($name = a text from the files above).
+- <app>/img/promo.mp4 and promo.jpg (optional): a promo video shown first among the screenshots.
 
 Run from the site root (standard library only):
     python3 tools/build_landing.py
@@ -168,6 +169,10 @@ def play_button(app, lang):
 def screenshots(app, lang, text):
     image_root = "img" if lang == ENGLISH else "../img"
     items = []
+    if Path(app, "img", "promo.mp4").exists():  # promo video (English, no voice) goes first
+        items.append(f'      <li><video src="{image_root}/promo.mp4" poster="{image_root}/promo.jpg" width="540" '
+                     f'height="960" playsinline controls preload="none" '
+                     f'aria-label="{escape(text["title"])}"></video></li>')
     for shot in text["screenshots"]:
         items.append(f'      <li><img src="{image_root}/{lang}/{shot["file"]}" width="540" height="960" '
                      f'loading="lazy" decoding="async" alt="{escape(shot["alt"])}"></li>')

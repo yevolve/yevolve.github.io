@@ -165,7 +165,7 @@ html.m .chips.in li{opacity:1;transform:none}
 .shots{background:var(--disc);padding-block:clamp(40px,6vw,72px)}
 .shots ul{list-style:none;margin:0;padding:8px 4px 24px;display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain}
 .shots li{flex:0 0 auto;width:clamp(170px,21vw,232px);scroll-snap-align:start}
-.shots img{display:block;width:100%;height:auto;border-radius:20px;box-shadow:0 18px 30px -18px rgba(22,20,26,.55)}
+.shots img,.shots video{display:block;width:100%;height:auto;border-radius:20px;box-shadow:0 18px 30px -18px rgba(22,20,26,.55)}
 .points{padding-block:clamp(40px,6vw,80px)}
 .points ul.cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:clamp(16px,2vw,24px)}
 .cards>li{background:var(--surface);border-radius:24px;padding:24px;border:1px solid var(--line)}
@@ -241,6 +241,7 @@ html.m .hero .play{animation-delay:.3s!important}
   <div class="wrap">
     <h2 id="see">Tossle の画面</h2>
     <ul tabindex="0" aria-labelledby="see">
+      <li><video src="../img/promo.mp4" poster="../img/promo.jpg" width="540" height="960" playsinline controls preload="none" aria-label="Tossle：ルーレット・サイコロ・コイントス・くじ引きアプリ"></video></li>
       <li><img src="../img/ja/01-home.webp" width="540" height="960" loading="lazy" decoding="async" alt="Tossle のホーム画面：ルーレット、コイン、サイコロ、数字、チーム分けなど10種類のランダムツール"></li>
       <li><img src="../img/ja/02-wheel.webp" width="540" height="960" loading="lazy" decoding="async" alt="自分の選択肢で回す抽選ルーレット"></li>
       <li><img src="../img/ja/03-teams.webp" width="540" height="960" loading="lazy" decoding="async" alt="ランダムでチーム分け：名前のリストを均等に分ける"></li>
