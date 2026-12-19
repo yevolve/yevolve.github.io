@@ -81,9 +81,17 @@
           "App lock with your fingerprint, face or screen lock",
           "Usage stats and crash reports are off until you allow them, and never include your files or their text"
         ]
+      },
+      {
+        "heading": "Made for everyone",
+        "items": [
+          "Light and dark theme",
+          "Large text and TalkBack support",
+          "Spoken hints in the camera",
+          "10 languages, including right-to-left Arabic"
+        ]
       }
     ],
-    "everyone": "Made for everyone: light and dark theme, large text, TalkBack, spoken hints in the camera, 10 languages including right-to-left Arabic.",
     "disclaimer": "Recognized text and receipt amounts are made automatically and may contain errors; please check them before you rely on them.",
     "screens_heading": "See Orizu in action",
     "screenshots": [
@@ -206,9 +214,17 @@
           "Bloqueo de la app con tu huella, tu cara o el bloqueo de pantalla",
           "Las estadísticas de uso y los informes de errores están desactivados hasta que los permitas, y nunca incluyen tus archivos ni su texto"
         ]
+      },
+      {
+        "heading": "Hecho para todos",
+        "items": [
+          "Tema claro y oscuro",
+          "Texto grande y compatibilidad con TalkBack",
+          "Indicaciones habladas en la cámara",
+          "10 idiomas, incluido el árabe de derecha a izquierda"
+        ]
       }
     ],
-    "everyone": "Hecho para todos: tema claro y oscuro, texto grande, TalkBack, indicaciones habladas en la cámara y 10 idiomas, incluido el árabe de derecha a izquierda.",
     "disclaimer": "El texto reconocido y los importes de los recibos se generan automáticamente y pueden contener errores; revísalos antes de confiar en ellos.",
     "screens_heading": "Así es Orizu",
     "screenshots": [
@@ -331,9 +347,17 @@
           "应用锁：指纹、面容或屏幕锁",
           "使用统计和崩溃报告默认关闭，经你允许才会开启，且从不包含你的文件或其中的文字"
         ]
+      },
+      {
+        "heading": "人人可用",
+        "items": [
+          "浅色和深色主题",
+          "大字体，支持 TalkBack",
+          "相机语音提示",
+          "10 种语言，包括从右到左书写的阿拉伯语"
+        ]
       }
     ],
-    "everyone": "人人可用：浅色和深色主题、大字体、TalkBack、相机语音提示、10 种语言，包括从右到左书写的阿拉伯语。",
     "disclaimer": "识别出的文字和小票金额由程序自动生成，可能有误；请在使用前核对。",
     "screens_heading": "看看 Orizu",
     "screenshots": [
@@ -456,9 +480,17 @@
           "फ़िंगरप्रिंट, चेहरे या स्क्रीन लॉक से ऐप लॉक",
           "उपयोग आँकड़े और क्रैश रिपोर्ट तब तक बंद रहते हैं जब तक आप अनुमति न दें, और उनमें कभी आपकी फ़ाइलें या उनका टेक्स्ट नहीं होता"
         ]
+      },
+      {
+        "heading": "सबके लिए बना",
+        "items": [
+          "हल्की और गहरी थीम",
+          "बड़ा टेक्स्ट और TalkBack सपोर्ट",
+          "कैमरे में बोलकर दिए जाने वाले संकेत",
+          "10 भाषाएँ, जिनमें दाएँ से बाएँ लिखी जाने वाली अरबी भी है"
+        ]
       }
     ],
-    "everyone": "सबके लिए बना: हल्की और गहरी थीम, बड़ा टेक्स्ट, TalkBack, कैमरे में बोलकर दिए जाने वाले संकेत, 10 भाषाएँ, जिनमें दाएँ से बाएँ लिखी जाने वाली अरबी भी है।",
     "disclaimer": "पहचाना गया टेक्स्ट और रसीद की राशियाँ अपने-आप बनती हैं और उनमें गलतियाँ हो सकती हैं; भरोसा करने से पहले उन्हें जाँच लें।",
     "screens_heading": "Orizu को देखें",
     "screenshots": [
@@ -581,9 +613,17 @@
           "قفل التطبيق ببصمة الإصبع أو الوجه أو قفل الشاشة",
           "إحصاءات الاستخدام وتقارير الأعطال متوقفة حتى تسمح بها، ولا تتضمن أبدًا ملفاتك أو نصوصها"
         ]
+      },
+      {
+        "heading": "مصمَّم للجميع",
+        "items": [
+          "سمة فاتحة وداكنة",
+          "نص كبير ودعم TalkBack",
+          "تلميحات منطوقة في الكاميرا",
+          "10 لغات منها العربية من اليمين إلى اليسار"
+        ]
       }
     ],
-    "everyone": "مصمَّم للجميع: سمة فاتحة وداكنة، ونص كبير، وTalkBack، وتلميحات منطوقة في الكاميرا، و10 لغات منها العربية من اليمين إلى اليسار.",
     "disclaimer": "النص المتعرَّف عليه ومبالغ الإيصالات تُستخرج تلقائيًا وقد تحتوي على أخطاء؛ يُرجى التحقق منها قبل الاعتماد عليها.",
     "screens_heading": "تعرّف على Orizu",
     "screenshots": [
@@ -706,9 +746,17 @@
           "Bloqueio do app com sua digital, seu rosto ou o bloqueio de tela",
           "Estatísticas de uso e relatórios de falhas ficam desligados até você permitir, e nunca incluem seus arquivos nem o texto deles"
         ]
+      },
+      {
+        "heading": "Feito para todos",
+        "items": [
+          "Tema claro e escuro",
+          "Texto grande e suporte ao TalkBack",
+          "Dicas faladas na câmera",
+          "10 idiomas, incluindo o árabe, da direita para a esquerda"
+        ]
       }
     ],
-    "everyone": "Feito para todos: tema claro e escuro, texto grande, TalkBack, dicas faladas na câmera e 10 idiomas, incluindo o árabe, da direita para a esquerda.",
     "disclaimer": "O texto reconhecido e os valores dos recibos são gerados automaticamente e podem conter erros; confira antes de confiar neles.",
     "screens_heading": "Veja o Orizu",
     "screenshots": [
@@ -831,9 +879,17 @@
           "Блокировка приложения отпечатком пальца, лицом или блокировкой экрана",
           "Статистика и отчёты о сбоях выключены, пока вы их не разрешите, и никогда не содержат ваших файлов и их текста"
         ]
+      },
+      {
+        "heading": "Для всех",
+        "items": [
+          "Светлая и тёмная тема",
+          "Крупный текст и поддержка TalkBack",
+          "Голосовые подсказки в камере",
+          "10 языков, включая арабский с письмом справа налево"
+        ]
       }
     ],
-    "everyone": "Для всех: светлая и тёмная тема, крупный текст, TalkBack, голосовые подсказки в камере, 10 языков, включая арабский с письмом справа налево.",
     "disclaimer": "Распознанный текст и суммы чеков получены автоматически и могут содержать ошибки; проверьте их, прежде чем на них полагаться.",
     "screens_heading": "Как выглядит Orizu",
     "screenshots": [
@@ -956,9 +1012,17 @@
           "指紋、顔、画面ロックによるアプリのロック",
           "利用統計とクラッシュレポートは、あなたが許可するまでオフ。ファイルや文字が含まれることはありません"
         ]
+      },
+      {
+        "heading": "誰でも使いやすく",
+        "items": [
+          "ライト／ダークテーマ",
+          "大きな文字と TalkBack に対応",
+          "カメラの音声ガイド",
+          "右から左に書くアラビア語を含む 10 言語"
+        ]
       }
     ],
-    "everyone": "誰でも使いやすく：ライト／ダークテーマ、大きな文字、TalkBack、カメラの音声ガイド、右から左に書くアラビア語を含む 10 言語に対応。",
     "disclaimer": "認識した文字やレシートの金額は自動で作られるため、誤りを含むことがあります。使う前に確認してください。",
     "screens_heading": "Orizu の画面",
     "screenshots": [
@@ -1081,9 +1145,17 @@
           "App-Sperre mit Fingerabdruck, Gesicht oder Displaysperre",
           "Nutzungsstatistik und Absturzberichte sind aus, bis du sie erlaubst, und enthalten nie deine Dateien oder deren Text"
         ]
+      },
+      {
+        "heading": "Für alle gemacht",
+        "items": [
+          "Helles und dunkles Design",
+          "Große Schrift und TalkBack-Unterstützung",
+          "Gesprochene Hinweise in der Kamera",
+          "10 Sprachen, darunter Arabisch von rechts nach links"
+        ]
       }
     ],
-    "everyone": "Für alle gemacht: helles und dunkles Design, große Schrift, TalkBack, gesprochene Hinweise in der Kamera, 10 Sprachen, darunter Arabisch von rechts nach links.",
     "disclaimer": "Erkannter Text und Belegbeträge entstehen automatisch und können Fehler enthalten; prüfe sie, bevor du dich darauf verlässt.",
     "screens_heading": "So sieht Orizu aus",
     "screenshots": [
@@ -1206,9 +1278,17 @@
           "Verrouillage de l’appli par empreinte, visage ou verrouillage de l’écran",
           "Statistiques d’utilisation et rapports de plantage désactivés tant que vous ne les autorisez pas ; ils ne contiennent jamais vos fichiers ni leur texte"
         ]
+      },
+      {
+        "heading": "Pensé pour tous",
+        "items": [
+          "Thème clair et sombre",
+          "Grands caractères et prise en charge de TalkBack",
+          "Indications vocales dans l’appareil photo",
+          "10 langues, dont l’arabe de droite à gauche"
+        ]
       }
     ],
-    "everyone": "Pensé pour tous : thème clair et sombre, grands caractères, TalkBack, indications vocales dans l’appareil photo, 10 langues dont l’arabe de droite à gauche.",
     "disclaimer": "Le texte reconnu et les montants des reçus sont produits automatiquement et peuvent contenir des erreurs ; vérifiez-les avant de vous y fier.",
     "screens_heading": "Orizu en images",
     "screenshots": [

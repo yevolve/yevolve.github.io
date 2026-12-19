@@ -55,7 +55,7 @@ RANDOMIZER_STYLES = [
     ("Hot potato", "#A0522D", "#FFFFFF"),
 ]
 # Orizu feature cards: "g" = gold card, "d" = dark card, "" = paper card.
-FEATURE_STYLES = ["g", "", "", "d", "g", "", "", "d"]
+FEATURE_STYLES = ["g", "", "d", "", "g", "", "d", "", "g"]
 
 ARROW = ('<svg class="arr" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h9M8 4l4 4-4 4" '
          'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>')
@@ -238,7 +238,7 @@ def orizu_page(lang, text):
         common_fields("orizu", lang, text),
         crane_alt=escape(text["crane_alt"]), promise=escape(text["promise"]),
         features_heading=escape(text["features_heading"]), sections=orizu_sections(text),
-        everyone=escape(text["everyone"]), disclaimer=escape(text["disclaimer"]), cta=escape(text["cta"]))
+        disclaimer=escape(text["disclaimer"]), cta=escape(text["cta"]))
 
 
 def build_pages():
