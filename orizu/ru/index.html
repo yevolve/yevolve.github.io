@@ -194,6 +194,18 @@ html.m .promise p{opacity:0;transform:translateY(12px);transition:opacity .7s ea
 html.m .promise.in .w{opacity:1;transform:none}
 html.m .promise.in p{opacity:.85;transform:none}
 @media (prefers-reduced-motion:reduce){.play,.play .arr{transition:none}.play:hover,.play:active{transform:none}}
+.promo{background:#1B1D24;padding-block:clamp(40px,6vw,80px)}
+.promo .wrap{display:flex;align-items:center;justify-content:center;gap:clamp(28px,6vw,88px)}
+.promo h2{font-size:clamp(30px,4.4vw,56px);line-height:1.05;margin:0 0 26px;color:#F5F0E6;max-width:9em}
+.promo .say{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.phone{flex:none;width:min(300px,72vw);padding:12px;border-radius:48px;background:#0E0F12;box-shadow:0 0 0 2px #3A3F4B,0 40px 60px -30px rgba(22,20,26,.8);position:relative}
+.phone::before{content:"";position:absolute;top:22px;left:50%;width:76px;height:20px;margin-left:-38px;border-radius:12px;background:#0E0F12;z-index:1}
+.phone video{display:block;width:100%;height:auto;border-radius:36px;background:#121117}
+.sound{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border:0;border-radius:999px;background:#2E3039;color:#F5F0E6;font:700 16px Manrope,system-ui,sans-serif;cursor:pointer}
+.sound svg{width:22px;height:22px}.sound[aria-pressed=false] .w{opacity:.25}
+.sound:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.promo .play{background:#F5F0E6;color:#1B1D24}
+@media (max-width:760px){.promo .wrap{flex-direction:column;gap:24px}.promo .say{align-items:center;text-align:center}.promo h2{margin-bottom:8px}}
 </style>
 </head>
 <body>
@@ -214,6 +226,14 @@ html.m .promise.in p{opacity:.85;transform:none}
 </header>
 
 <main>
+<section class="band promo" aria-labelledby="promo">
+  <div class="wrap">
+    <div class="phone"><video src="../img/promo.mp4" poster="../img/promo.jpg" width="540" height="960" muted loop playsinline preload="metadata"></video></div>
+    <div class="say"><h2 id="promo">Orizu за 15 секунд</h2>
+      <button type="button" class="sound" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path class="w" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Звук</button>
+      <a class="play" href="https://play.google.com/store/apps/details?id=io.github.yevolve.orizu" rel="noopener">Доступно в Google Play<svg class="arr" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h9M8 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  </div>
+</section>
 <section class="band promise" data-reveal aria-labelledby="stay">
   <div class="wrap">
     <h2 id="stay">Ваши файлы никогда не покидают телефон.</h2>
@@ -273,5 +293,6 @@ html.m .promise.in p{opacity:.85;transform:none}
     <a href="mailto:yevolve.dev@gmail.com">yevolve.dev@gmail.com</a>
   </div>
 </footer>
+<script>(function(){var s=document.querySelector(".promo");if(!s)return;var v=s.querySelector("video"),b=s.querySelector(".sound"),calm=matchMedia("(prefers-reduced-motion: reduce)").matches;b.onclick=function(){v.muted=!v.muted;b.setAttribute("aria-pressed",String(!v.muted));v.play()};if(calm){v.controls=true;return}new IntersectionObserver(function(e){e[0].isIntersecting?v.play():v.pause()},{threshold:.4}).observe(v)})()</script>
 </body>
 </html>
