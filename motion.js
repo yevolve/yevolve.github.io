@@ -55,20 +55,21 @@
     art.addEventListener('pointerleave', () => { tile.style.transform = ''; glare.style.transform = ''; });
   }
 
-  // Eeny: Moe's wheel picks a randomizer. Works by mouse, touch and keyboard.
+  // Tossle: Moe's wheel picks a randomizer. Works by mouse, touch and keyboard.
+  // Texts come from data-* on .moe so every language version can set its own.
   const spin = d.querySelector('.spin');
   if (spin) {
     const C = ['#FF9A1F', '#FF4D2E', '#FFC93C', '#2D7FF9', '#7B5CFF', '#00A08A', '#FF5FA2', '#19B5D8'];
     const N = ['Order', 'Wheel', 'Coin', 'Numbers', 'Dice', 'Yes / No', 'Finger', 'Teams'];
     const rims = $$('.rim').sort((p, q) => p.dataset.p - q.dataset.p), chips = $$('.chips li');
     const dark = c => '#' + [1, 3, 5].map(i => Math.round(parseInt(c.slice(i, i + 2), 16) * 0.7).toString(16).padStart(2, '0')).join('');
-    const moe = d.querySelector('.moe');
+    const moe = d.querySelector('.moe'), say = moe.dataset;
     const btn = d.createElement('button');
-    btn.className = 'spinbtn'; btn.type = 'button'; btn.setAttribute('aria-label', "Spin Moe's wheel");
+    btn.className = 'spinbtn'; btn.type = 'button'; btn.setAttribute('aria-label', say.label || "Spin Moe's wheel");
     moe.append(btn);
     const out = d.createElement('p');
     out.className = 'pick'; out.setAttribute('aria-live', 'polite');
-    out.textContent = "Tap Moe's wheel to let Eeny pick.";
+    out.textContent = say.tap || "Tap Moe's wheel to let Tossle pick.";
     moe.after(out);
     // The band is the front half (0..180 degrees) of the disc's edge, split where the top's
     // wedge edges meet it, so it turns with the top at every angle, not in 45-degree steps.
@@ -86,9 +87,11 @@
     };
     const done = () => {
       busy = false;
-      const k = Math.round(a / 45), name = N[(((2 - k) % 8) + 8) % 8];
-      out.textContent = `Eeny picked ${name}.`;
-      chips.forEach(c => c.classList.toggle('hit', c.textContent === name));
+      const k = Math.round(a / 45), key = N[(((2 - k) % 8) + 8) % 8];
+      const chip = chips.find(c => c.dataset.k === key);
+      const name = chip && chip.querySelector('b') ? chip.querySelector('b').textContent : key;
+      out.textContent = (say.picked || 'Tossle picked {name}.').replace('{name}', name);
+      chips.forEach(c => c.classList.toggle('hit', c === chip));
     };
     const go = () => {
       if (busy) return;
@@ -96,7 +99,7 @@
       const to = a + 360 * 3 + 45 * (1 + (r[0] % 8));
       chips.forEach(c => c.classList.remove('hit'));
       if (!h.classList.contains('m')) { a = to % 360; set(a); done(); return; }
-      busy = true; out.textContent = 'Spinning…';
+      busy = true; out.textContent = say.spinning || 'Spinning…';
       const from = a, t0 = performance.now(), dur = 2600;
       const step = t => {
         const p = Math.min(1, (t - t0) / dur), e = 1 - (1 - p) ** 4;

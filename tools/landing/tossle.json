@@ -1,0 +1,1162 @@
+{
+ "en": {
+  "title": "Tossle – random picker: spin wheel, flip a coin, roll dice",
+  "description": "Free random picker app for Android: spin the wheel, flip a coin, roll dice, random number generator, team generator and Secret Santa. No ads, no account.",
+  "h1_sub": "Random picker: spin the wheel, flip a coin, roll dice",
+  "lead": "Random picker: spin the wheel, flip a coin, roll dice, pick numbers and teams.",
+  "tagline": "Can't decide? Let Tossle pick.",
+  "intro": "Tossle is a random picker and decision maker with ten randomizers in one simple app: spin the wheel, flip a coin, roll dice, generate random numbers, make teams, draw Secret Santa and more. Open it, tap — or give your phone a little shake — and you have your answer. Handy for dinner debates, game nights, group chats and parties.",
+  "randomizers_heading": "Ten randomizers",
+  "randomizers": [
+   {
+    "name": "Wheel",
+    "text": "a wheel spinner for your own list of options. Spin the wheel, save lists, start from a template, and turn on \"Knock out picked option\" to keep going until one is left. Quick, normal or dramatic spins."
+   },
+   {
+    "name": "Coin",
+    "text": "flip a coin — heads or tails, with a tally. Rename the sides, like \"Me\" and \"You\"."
+   },
+   {
+    "name": "Numbers",
+    "text": "a random number generator for any range, up to 10 numbers at a time, with or without repeats, sorted if you like."
+   },
+   {
+    "name": "Dice",
+    "text": "a dice roller for 1 to 6 dice, from d4 to d20. Hold a die between rolls; the total is added up for you."
+   },
+   {
+    "name": "Yes / No",
+    "text": "ask a question, get a straight answer. Add \"Maybe\" when you need a softer one."
+   },
+   {
+    "name": "Finger",
+    "text": "everyone puts a finger on the screen. Tossle picks one person, splits everyone into groups or sets who goes first."
+   },
+   {
+    "name": "Teams",
+    "text": "a random team generator that splits a list of names into 2 to 6 teams, as even as possible."
+   },
+   {
+    "name": "Order",
+    "text": "shuffle a list into a random order to decide who goes first, second and so on."
+   },
+   {
+    "name": "Secret Santa",
+    "text": "a Secret Santa generator. Draw pairs for 3 or more people, then pass the phone. Each person taps their name and privately sees who they give a gift to. Nobody gets themselves."
+   },
+   {
+    "name": "Hot potato",
+    "text": "pass the phone around until it rings. Each round has a random, secret length."
+   }
+  ],
+  "sharing": {
+   "heading": "Made for sharing",
+   "items": [
+    "Show everyone: the result fills the screen, big and clear.",
+    "Share a result as an image card, or copy it as text for your chat.",
+    "History of recent results, and favorites pinned to the top of Home.",
+    "Light and dark theme, sound and haptics you can turn off, TalkBack support, respects your reduce-motion setting, 10 languages."
+   ]
+  },
+  "fair": {
+   "heading": "Fair by design",
+   "text": "Your phone's secure random generator picks the result before any animation starts. The animation only shows it. Every option has exactly the same chance."
+  },
+  "private": {
+   "heading": "Private by design",
+   "items": [
+    "Free, with no ads and no in-app purchases.",
+    "No account. Your lists, questions and results stay on your phone.",
+    "Works offline.",
+    "Usage stats and crash reports are sent only if you tap Allow. They're not linked to your name or any account and never include your lists, names or results. Change it any time in Settings."
+   ]
+  },
+  "moe_line": "Meet Moe, the little red ball with a choice wheel above its head. Tossle is made by Yevolve, a small independent studio.",
+  "screens_heading": "See Tossle in action",
+  "screenshots": [
+   {
+    "file": "01-home.webp",
+    "alt": "Tossle home screen: ten randomizers in one app – wheel, coin, dice, numbers, teams and more"
+   },
+   {
+    "file": "02-wheel.webp",
+    "alt": "Spin the wheel: a decision wheel with your own list of options"
+   },
+   {
+    "file": "03-teams.webp",
+    "alt": "Random team generator: split a list of names into fair teams"
+   },
+   {
+    "file": "04-santa.webp",
+    "alt": "Secret Santa generator on one phone"
+   },
+   {
+    "file": "05-dice.webp",
+    "alt": "Dice roller: roll up to six dice, from d4 to d20"
+   },
+   {
+    "file": "06-coin.webp",
+    "alt": "Flip a coin: heads or tails with a tally"
+   },
+   {
+    "file": "07-order.webp",
+    "alt": "Random order: shuffle a list to decide who goes first"
+   },
+   {
+    "file": "08-private.webp",
+    "alt": "About Tossle: free, no ads, no account"
+   }
+  ],
+  "wheel": {
+   "label": "Spin Moe's wheel",
+   "tap": "Tap Moe's wheel to let Tossle pick.",
+   "spinning": "Spinning…",
+   "picked": "Tossle picked {name}."
+  },
+  "moe_alt": "Moe, the Tossle mascot"
+ },
+ "es": {
+  "title": "Tossle: ruleta de decisiones, cara o cruz y dados",
+  "description": "App gratis para Android: gira la ruleta, lanza una moneda a cara o cruz, tira dados, número aleatorio, sorteo de equipos y amigo invisible. Sin anuncios.",
+  "h1_sub": "Ruleta de decisiones, cara o cruz, dados y sorteos",
+  "lead": "Ruleta de decisiones, cara o cruz, dados, número aleatorio y sorteo de equipos.",
+  "tagline": "¿No te decides? Deja que Tossle elija.",
+  "intro": "Tossle es una ruleta de decisiones y un generador aleatorio con diez sorteos en una app sencilla: gira la ruleta, lanza una moneda a cara o cruz, tira los dados, saca un número aleatorio, haz equipos, sortea el amigo invisible y mucho más. Ábrela, toca (o agita un poco el móvil) y ya tienes la respuesta. Ideal para decidir qué cenar y para noches de juegos de mesa, chats de grupo y fiestas.",
+  "randomizers_heading": "Diez sorteos",
+  "randomizers": [
+   {
+    "name": "Rueda",
+    "text": "una ruleta con tu propia lista de opciones. Gira la ruleta, guarda listas, empieza con una plantilla y activa «Quitar la opción elegida» para seguir hasta que solo quede una. Giro rápido, normal o dramático."
+   },
+   {
+    "name": "Moneda",
+    "text": "lanza una moneda a cara o cruz, con marcador. Cambia el nombre de las caras, por ejemplo «Yo» y «Tú»."
+   },
+   {
+    "name": "Números",
+    "text": "generador de números aleatorios en cualquier rango, hasta 10 números a la vez, con o sin repetir y ordenados si quieres."
+   },
+   {
+    "name": "Dados",
+    "text": "tira de 1 a 6 dados, del d4 al d20. Fija un dado entre tiradas; la suma se calcula sola."
+   },
+   {
+    "name": "Sí / No",
+    "text": "haz una pregunta y recibe una respuesta clara. Añade «Quizás» si prefieres algo más suave."
+   },
+   {
+    "name": "Dedo",
+    "text": "todos ponen un dedo en la pantalla. Tossle elige a una persona, reparte a todos en grupos o decide quién va primero."
+   },
+   {
+    "name": "Equipos",
+    "text": "generador de equipos aleatorios: divide una lista de nombres en 2 a 6 equipos, lo más igualados posible."
+   },
+   {
+    "name": "Turnos",
+    "text": "mezcla una lista en orden aleatorio para decidir quién va primero, segundo y así sucesivamente."
+   },
+   {
+    "name": "Amigo invisible",
+    "text": "sorteo del amigo invisible entre 3 o más personas; luego pasa el móvil. Cada uno toca su nombre y ve en secreto a quién le regala. A nadie le sale su propio nombre."
+   },
+   {
+    "name": "Patata caliente",
+    "text": "pasad el móvil hasta que suene. Cada ronda dura un tiempo aleatorio y secreto."
+   }
+  ],
+  "sharing": {
+   "heading": "Para compartir",
+   "items": [
+    "«Mostrar a todos»: el resultado a pantalla completa, grande y claro.",
+    "Comparte el resultado como imagen o copia el texto para tu chat.",
+    "Historial de resultados recientes y tus favoritos fijados arriba en Inicio.",
+    "Tema claro y oscuro, sonido y vibración que puedes desactivar, compatible con TalkBack y con la opción de reducir animaciones, 10 idiomas."
+   ]
+  },
+  "fair": {
+   "heading": "Justo de verdad",
+   "text": "El generador aleatorio seguro de tu teléfono elige el resultado antes de que empiece la animación. La animación solo lo muestra. Todas las opciones tienen exactamente las mismas posibilidades."
+  },
+  "private": {
+   "heading": "Privado de verdad",
+   "items": [
+    "Gratis, sin anuncios ni compras dentro de la app.",
+    "Sin cuenta: tus listas, preguntas y resultados se quedan en tu teléfono.",
+    "Funciona sin conexión.",
+    "Las estadísticas de uso y los informes de errores solo se envían si tocas «Permitir». No están vinculados a tu nombre ni a ninguna cuenta y nunca incluyen tus listas, nombres ni resultados. Puedes cambiarlo cuando quieras en Ajustes."
+   ]
+  },
+  "moe_line": "Te presentamos a Moe, una bolita roja con una pequeña rueda de elección sobre la cabeza. Tossle está hecha por Yevolve, un pequeño estudio independiente.",
+  "screens_heading": "Así es Tossle",
+  "screenshots": [
+   {
+    "file": "01-home.webp",
+    "alt": "Pantalla de inicio de Tossle: diez sorteos en una app – ruleta, moneda, dados, números y equipos"
+   },
+   {
+    "file": "02-wheel.webp",
+    "alt": "Gira la ruleta de decisiones con tu propia lista de opciones"
+   },
+   {
+    "file": "03-teams.webp",
+    "alt": "Generador de equipos aleatorios: reparte una lista de nombres en equipos"
+   },
+   {
+    "file": "04-santa.webp",
+    "alt": "Sorteo del amigo invisible en un solo móvil"
+   },
+   {
+    "file": "05-dice.webp",
+    "alt": "Tirar dados: hasta seis dados, del d4 al d20"
+   },
+   {
+    "file": "06-coin.webp",
+    "alt": "Lanzar una moneda: cara o cruz con marcador"
+   },
+   {
+    "file": "07-order.webp",
+    "alt": "Orden aleatorio: decide quién va primero"
+   },
+   {
+    "file": "08-private.webp",
+    "alt": "Acerca de Tossle: gratis, sin anuncios y sin cuenta"
+   }
+  ],
+  "wheel": {
+   "label": "Girar la rueda de Moe",
+   "tap": "Toca la rueda de Moe y deja que Tossle elija.",
+   "spinning": "Girando…",
+   "picked": "Tossle ha elegido: {name}."
+  },
+  "moe_alt": "Moe, la mascota de Tossle"
+ },
+ "zh": {
+  "title": "Tossle：大转盘做决定、抛硬币、掷骰子、随机数生成器",
+  "description": "免费安卓随机工具：转大转盘做决定、抛硬币、掷骰子、随机数生成器、随机分组、交换礼物抽签。无广告，无需账号，离线可用。",
+  "h1_sub": "大转盘做决定、抛硬币、掷骰子、随机数",
+  "lead": "转盘抽签、抛硬币、掷骰子、随机数生成器、随机分组等十种随机工具，帮你做决定。",
+  "tagline": "拿不定主意？让 Tossle 来选。",
+  "intro": "Tossle 是帮你做决定的随机工具箱，把十种随机工具装进一个简洁的应用：转大转盘、抛硬币、掷骰子、生成随机数、随机分组、抽签……打开应用，点一下（或者轻轻摇一摇手机），答案就出来了。今晚吃什么、桌游聚会、群聊、派对，都用得上。",
+  "randomizers_heading": "十种随机工具",
+  "randomizers": [
+   {
+    "name": "转盘",
+    "text": "用你自己的选项列表转大转盘，抽签、做决定都方便。可以保存列表、从模板开始；打开“淘汰抽中的选项”，就能一直转到只剩最后一个。转动时长可选快、正常或悬念。"
+   },
+   {
+    "name": "硬币",
+    "text": "抛硬币，正面还是反面，并自动计数。两面的名字可以改，比如“我”和“你”。"
+   },
+   {
+    "name": "数字",
+    "text": "随机数生成器，任意范围，一次最多 10 个数字，可选不重复、按顺序排列。"
+   },
+   {
+    "name": "骰子",
+    "text": "掷骰子，1 到 6 个骰子，从 d4 到 d20。可以固定某个骰子留到下一次，总点数自动算好。"
+   },
+   {
+    "name": "是 / 否",
+    "text": "问一个问题，得到干脆的回答。想留点余地？加上“也许”。"
+   },
+   {
+    "name": "指尖选人",
+    "text": "大家把手指放在屏幕上，Tossle 选出一个人、把大家分组，或者排好先后顺序。"
+   },
+   {
+    "name": "分队",
+    "text": "随机分组，把名单分成 2 到 6 队，人数尽量平均。"
+   },
+   {
+    "name": "顺序",
+    "text": "随机排序，打乱列表，决定谁第一、谁第二。"
+   },
+   {
+    "name": "神秘圣诞老人",
+    "text": "交换礼物的抽签，3 人以上即可分配。手机传一圈，每人点自己的名字，悄悄看到要给谁送礼物。不会抽到自己。"
+   },
+   {
+    "name": "烫手山芋",
+    "text": "传递手机，直到它响起。每轮时长随机且保密，谁也不知道什么时候响。"
+   }
+  ],
+  "sharing": {
+   "heading": "方便分享",
+   "items": [
+    "“给大家看”：结果全屏显示，又大又清楚。",
+    "把结果分享为图片卡片，或复制文字发到群里。",
+    "保存最近结果的历史记录；常用的工具可以置顶到首页。",
+    "浅色和深色主题；声音和振动可以关闭；支持 TalkBack 和系统的“减少动画”设置；支持 10 种语言。"
+   ]
+  },
+  "fair": {
+   "heading": "天生公平",
+   "text": "在动画开始之前，手机的安全随机数生成器就已经选好了结果，动画只是把它展示出来。每个选项的机会完全相同。"
+  },
+  "private": {
+   "heading": "隐私优先",
+   "items": [
+    "免费，无广告，无应用内购买。",
+    "无需账号：你的列表、问题和结果只保存在手机上。",
+    "离线也能用。",
+    "只有在你点“允许”之后，才会发送使用统计和崩溃报告；它们不与你的姓名或任何账号关联，也绝不包含你的列表、名字或结果。随时可以在“设置”里更改。"
+   ]
+  },
+  "moe_line": "来认识一下 Moe：一个红色的小圆球，头顶上有一个小小的选择转盘。Tossle 由独立小工作室 Yevolve 制作。",
+  "screens_heading": "看看 Tossle",
+  "screenshots": [
+   {
+    "file": "01-home.webp",
+    "alt": "Tossle 首页：十种随机工具——转盘、硬币、骰子、随机数、分队等"
+   },
+   {
+    "file": "02-wheel.webp",
+    "alt": "转大转盘做决定：用你自己的选项列表"
+   },
+   {
+    "file": "03-teams.webp",
+    "alt": "随机分组：把名单分成公平的队伍"
+   },
+   {
+    "file": "04-santa.webp",
+    "alt": "神秘圣诞老人：一部手机完成交换礼物抽签"
+   },
+   {
+    "file": "05-dice.webp",
+    "alt": "掷骰子：最多六个骰子，从 d4 到 d20"
+   },
+   {
+    "file": "06-coin.webp",
+    "alt": "抛硬币：正面还是反面，并自动计数"
+   },
+   {
+    "file": "07-order.webp",
+    "alt": "随机排序：决定谁先谁后"
+   },
+   {
+    "file": "08-private.webp",
+    "alt": "关于 Tossle：免费、无广告、无需账号"
+   }
+  ],
+  "wheel": {
+   "label": "转动 Moe 的转盘",
+   "tap": "点一下 Moe 的转盘，让 Tossle 来选。",
+   "spinning": "正在转动…",
+   "picked": "Tossle 选中了：{name}。"
+  },
+  "moe_alt": "Tossle 的吉祥物 Moe"
+ },
+ "hi": {
+  "title": "Tossle: स्पिन व्हील, सिक्के से टॉस, पासा फेंकें",
+  "description": "Android के लिए मुफ़्त रैंडम पिकर: स्पिन व्हील घुमाएँ, सिक्के से टॉस करें, पासा फेंकें, रैंडम नंबर जनरेटर, रैंडम टीम और सीक्रेट सांता। बिना विज्ञापन।",
+  "h1_sub": "स्पिन व्हील, टॉस, पासा और रैंडम नंबर",
+  "lead": "स्पिन व्हील घुमाएँ, सिक्के से टॉस करें, पासा फेंकें, रैंडम नंबर और टीमें बनाएँ।",
+  "tagline": "तय नहीं कर पा रहे? Tossle को चुनने दें।",
+  "intro": "Tossle फ़ैसला करने में मदद करने वाला रैंडम पिकर है: एक ही आसान ऐप में दस रैंडमाइज़र। स्पिन व्हील घुमाएँ, सिक्का उछालकर टॉस करें, पासा फेंकें, रैंडम नंबर निकालें, टीमें बनाएँ और भी बहुत कुछ। ऐप खोलें, टैप करें — या फ़ोन को हल्का-सा हिलाएँ — और जवाब हाज़िर। आज खाने में क्या हो, बोर्ड गेम की शाम, ग्रुप चैट या पार्टी — हर मौके पर काम का।",
+  "randomizers_heading": "दस रैंडमाइज़र",
+  "randomizers": [
+   {
+    "name": "पहिया",
+    "text": "अपने विकल्पों की सूची से बना स्पिन व्हील। सूचियाँ सेव करें, टेम्पलेट से शुरू करें और \"चुने गए विकल्प को हटाएँ\" चालू करके तब तक चलाएँ जब तक एक ही विकल्प न बचे। स्पिन तेज़, सामान्य या रोमांचक।"
+   },
+   {
+    "name": "सिक्का",
+    "text": "टॉस करें — चित या पट, गिनती के साथ। दोनों तरफ़ के नाम बदलें, जैसे \"मैं\" और \"तुम\"।"
+   },
+   {
+    "name": "नंबर",
+    "text": "रैंडम नंबर जनरेटर, कोई भी रेंज, एक बार में 10 तक नंबर, दोहराव के साथ या बिना, चाहें तो क्रम में।"
+   },
+   {
+    "name": "पासा",
+    "text": "पासा फेंकें, 1 से 6 पासे, d4 से d20 तक। किसी पासे को अगली बार के लिए रोक लें; कुल जोड़ अपने आप हो जाता है।"
+   },
+   {
+    "name": "हाँ / नहीं",
+    "text": "सवाल पूछें और सीधा जवाब पाएँ। नरम जवाब चाहिए तो \"शायद\" जोड़ें।"
+   },
+   {
+    "name": "उंगली",
+    "text": "सब लोग स्क्रीन पर एक उंगली रखें। Tossle किसी एक को चुनता है, सबको समूहों में बाँटता है या तय करता है कि पहले कौन।"
+   },
+   {
+    "name": "टीमें",
+    "text": "रैंडम टीम बनाएँ — नामों की सूची को 2 से 6 टीमों में बाँटें, जितना हो सके बराबर।"
+   },
+   {
+    "name": "क्रम",
+    "text": "सूची को फेंटें और तय करें कि पहले कौन, दूसरे कौन, और आगे कौन।"
+   },
+   {
+    "name": "सीक्रेट सांता",
+    "text": "3 या ज़्यादा लोगों के लिए जोड़ियाँ बनाएँ, फिर फ़ोन आगे बढ़ाएँ। हर कोई अपना नाम टैप करके चुपके से देखता है कि उसे किसे तोहफ़ा देना है। किसी को अपना ही नाम नहीं मिलता।"
+   },
+   {
+    "name": "गरम आलू",
+    "text": "फ़ोन एक-दूसरे को देते रहें जब तक घंटी न बजे। हर राउंड का समय रैंडम और गुप्त होता है।"
+   }
+  ],
+  "sharing": {
+   "heading": "शेयर करने के लिए",
+   "items": [
+    "\"सबको दिखाएँ\": नतीजा पूरी स्क्रीन पर, बड़ा और साफ़।",
+    "नतीजा इमेज कार्ड के रूप में शेयर करें या टेक्स्ट कॉपी करके चैट में भेजें।",
+    "हाल के नतीजों का इतिहास; पसंदीदा रैंडमाइज़र होम पर सबसे ऊपर पिन करें।",
+    "लाइट और डार्क थीम, आवाज़ और वाइब्रेशन बंद करने का विकल्प, TalkBack और \"कम ऐनिमेशन\" सेटिंग का सपोर्ट, 10 भाषाएँ।"
+   ]
+  },
+  "fair": {
+   "heading": "पूरी तरह निष्पक्ष",
+   "text": "ऐनिमेशन शुरू होने से पहले ही आपके फ़ोन का सुरक्षित रैंडम जनरेटर नतीजा चुन लेता है। ऐनिमेशन बस उसे दिखाता है। हर विकल्प का मौका बिल्कुल बराबर है।"
+  },
+  "private": {
+   "heading": "आपकी निजता पहले",
+   "items": [
+    "मुफ़्त, बिना विज्ञापन और बिना इन-ऐप खरीदारी।",
+    "कोई खाता नहीं: आपकी सूचियाँ, सवाल और नतीजे आपके फ़ोन पर ही रहते हैं।",
+    "बिना इंटरनेट के भी चलता है।",
+    "इस्तेमाल के आँकड़े और क्रैश रिपोर्ट सिर्फ़ तब भेजे जाते हैं जब आप \"अनुमति दें\" टैप करें। ये आपके नाम या किसी खाते से नहीं जुड़े होते, और इनमें आपकी सूचियाँ, नाम या नतीजे कभी नहीं होते। इसे सेटिंग्स में कभी भी बदल सकते हैं।"
+   ]
+  },
+  "moe_line": "मिलिए Moe से: एक छोटी लाल गेंद, जिसके सिर के ऊपर चुनाव का छोटा-सा पहिया है। Tossle को छोटे स्वतंत्र स्टूडियो Yevolve ने बनाया है।",
+  "screens_heading": "Tossle को देखें",
+  "screenshots": [
+   {
+    "file": "01-home.webp",
+    "alt": "Tossle होम स्क्रीन: एक ऐप में दस रैंडमाइज़र – स्पिन व्हील, सिक्का, पासा, नंबर, टीमें"
+   },
+   {
+    "file": "02-wheel.webp",
+    "alt": "स्पिन व्हील: अपने विकल्पों की सूची से पहिया घुमाएँ"
+   },
+   {
+    "file": "03-teams.webp",
+    "alt": "रैंडम टीम: नामों की सूची को बराबर टीमों में बाँटें"
+   },
+   {
+    "file": "04-santa.webp",
+    "alt": "एक ही फ़ोन पर सीक्रेट सांता"
+   },
+   {
+    "file": "05-dice.webp",
+    "alt": "पासा फेंकें: छह पासे तक, d4 से d20"
+   },
+   {
+    "file": "06-coin.webp",
+    "alt": "सिक्के से टॉस: चित या पट, गिनती के साथ"
+   },
+   {
+    "file": "07-order.webp",
+    "alt": "रैंडम क्रम: तय करें कि पहले कौन"
+   },
+   {
+    "file": "08-private.webp",
+    "alt": "Tossle के बारे में: मुफ़्त, बिना विज्ञापन, बिना खाते के"
+   }
+  ],
+  "wheel": {
+   "label": "Moe का पहिया घुमाएँ",
+   "tap": "Moe के पहिये पर टैप करें और Tossle को चुनने दें।",
+   "spinning": "घूम रहा है…",
+   "picked": "Tossle ने चुना: {name}।"
+  },
+  "moe_alt": "Moe, Tossle का शुभंकर"
+ },
+ "ar": {
+  "title": "Tossle: عجلة الحظ، رمي العملة، رمي النرد وقرعة",
+  "description": "تطبيق مجاني لأندرويد للاختيار العشوائي: أدِر عجلة الحظ، وارمِ العملة صورة أو كتابة، وارمِ النرد، ومولّد أرقام عشوائية وقرعة الفِرق. بلا إعلانات.",
+  "h1_sub": "عجلة الحظ، رمي العملة، النرد وقرعة الفِرق",
+  "lead": "عجلة عشوائية، رمي العملة صورة أو كتابة، رمي النرد، أرقام عشوائية وقرعة الفِرق.",
+  "tagline": "محتار؟ دع Tossle يختار.",
+  "intro": "يجمع Tossle عشر أدوات للقرعة والاختيار العشوائي في تطبيق واحد بسيط: أدِر عجلة الحظ، وارمِ العملة، وارمِ النرد، واسحب أرقامًا عشوائية، وقسّم الفِرق بالقرعة، والمزيد. افتح التطبيق وانقر، أو هزّ هاتفك قليلًا، وستحصل على الجواب. مناسب لحسم سؤال «ماذا نأكل الليلة؟» ولسهرات ألعاب الطاولة ومحادثات المجموعات والحفلات.",
+  "randomizers_heading": "عشر أدوات",
+  "randomizers": [
+   {
+    "name": "العجلة",
+    "text": "عجلة حظ بقائمتك الخاصة من الخيارات. احفظ القوائم، وابدأ من قالب، وفعّل «استبعاد الخيار المختار» لتستمر حتى يبقى خيار واحد. دوران سريع أو عادي أو مشوّق."
+   },
+   {
+    "name": "العملة",
+    "text": "ارمِ العملة: صورة أو كتابة مع عدّاد للنتائج. غيّر اسمَي الوجهين، مثل «أنا» و«أنت»."
+   },
+   {
+    "name": "الأرقام",
+    "text": "مولّد أرقام عشوائية لأي نطاق، حتى 10 أرقام في المرة الواحدة، مع التكرار أو بدونه، ومرتّبة إن شئت."
+   },
+   {
+    "name": "النرد",
+    "text": "ارمِ من 1 إلى 6 أحجار نرد، من d4 إلى d20. ثبّت حجرًا بين الرميات، والمجموع يُحسب تلقائيًا."
+   },
+   {
+    "name": "نعم / لا",
+    "text": "اطرح سؤالك واحصل على جواب واضح. أضف «ربما» إن أردت جوابًا ألطف."
+   },
+   {
+    "name": "الإصبع",
+    "text": "يضع الجميع إصبعًا على الشاشة، فيختار Tossle شخصًا واحدًا، أو يقسّم الجميع إلى مجموعات، أو يحدّد من يبدأ."
+   },
+   {
+    "name": "الفِرق",
+    "text": "قرعة الفِرق: قسّم قائمة أسماء إلى فريقين وحتى 6 فرق، متقاربة العدد قدر الإمكان."
+   },
+   {
+    "name": "الترتيب",
+    "text": "اخلط القائمة لتعرف من الأول ومن الثاني وهكذا."
+   },
+   {
+    "name": "بابا نويل السرّي",
+    "text": "قرعة لتبادل الهدايا. وزّع الأزواج بين 3 أشخاص أو أكثر، ثم مرّروا الهاتف. ينقر كل شخص على اسمه ويرى سرًّا لمن سيقدّم هديته. لن يسحب أحد اسمه بنفسه."
+   },
+   {
+    "name": "البطاطا الساخنة",
+    "text": "مرّروا الهاتف حتى يرنّ. مدة كل جولة عشوائية وسرّية."
+   }
+  ],
+  "sharing": {
+   "heading": "للمشاركة",
+   "items": [
+    "«عرض للجميع»: النتيجة بملء الشاشة، كبيرة وواضحة.",
+    "شارك النتيجة كبطاقة صورة أو انسخها نصًّا إلى المحادثة.",
+    "سجلّ لآخر النتائج، وثبّت أدواتك المفضلة في أعلى الشاشة الرئيسية.",
+    "مظهر فاتح وداكن، وصوت واهتزاز يمكن إيقافهما، ودعم TalkBack وإعداد تقليل الحركة، و10 لغات."
+   ]
+  },
+  "fair": {
+   "heading": "العدل مضمون من الأساس",
+   "text": "يختار مولّد الأرقام العشوائية الآمن في هاتفك النتيجة قبل أن تبدأ الحركة، والحركة تعرضها فقط. لكل خيار الفرصة نفسها تمامًا."
+  },
+  "private": {
+   "heading": "خصوصيتك أولًا",
+   "items": [
+    "مجاني، بلا إعلانات ولا مشتريات داخل التطبيق.",
+    "بلا حساب: قوائمك وأسئلتك ونتائجك تبقى على هاتفك.",
+    "يعمل دون إنترنت.",
+    "لا تُرسَل إحصاءات الاستخدام وتقارير الأعطال إلا إذا نقرت «السماح»، وهي غير مرتبطة باسمك أو بأي حساب، ولا تتضمن أبدًا قوائمك أو الأسماء أو النتائج. يمكنك تغيير ذلك في أي وقت من الإعدادات."
+   ]
+  },
+  "moe_line": "تعرّف إلى Moe: كرة حمراء صغيرة فوق رأسها عجلة اختيار صغيرة. أمّا Tossle فمن صنع Yevolve، وهو استوديو مستقل صغير.",
+  "screens_heading": "تعرّف على Tossle",
+  "screenshots": [
+   {
+    "file": "01-home.webp",
+    "alt": "الشاشة الرئيسية في Tossle: عشر أدوات للقرعة في تطبيق واحد – عجلة وعملة ونرد وأرقام وفِرق"
+   },
+   {
+    "file": "02-wheel.webp",
+    "alt": "أدِر عجلة الحظ بقائمتك الخاصة من الخيارات"
+   },
+   {
+    "file": "03-teams.webp",
+    "alt": "قرعة الفِرق: قسّم قائمة الأسماء إلى فرق متقاربة"
+   },
+   {
+    "file": "04-santa.webp",
+    "alt": "بابا نويل السرّي على هاتف واحد"
+   },
+   {
+    "file": "05-dice.webp",
+    "alt": "رمي النرد: حتى ستة أحجار نرد من d4 إلى d20"
+   },
+   {
+    "file": "06-coin.webp",
+    "alt": "رمي العملة: صورة أو كتابة مع عدّاد"
+   },
+   {
+    "file": "07-order.webp",
+    "alt": "ترتيب عشوائي: من يبدأ أولًا"
+   },
+   {
+    "file": "08-private.webp",
+    "alt": "حول Tossle: مجاني، بلا إعلانات ولا حساب"
+   }
+  ],
+  "wheel": {
+   "label": "أدِر عجلة Moe",
+   "tap": "انقر على عجلة Moe ودع Tossle يختار.",
+   "spinning": "تدور…",
+   "picked": "اختار Tossle: {name}."
+  },
+  "moe_alt": "Moe، تميمة Tossle"
+ },
+ "pt-br": {
+  "title": "Tossle: roleta de decisão, sorteio, cara ou coroa e dados",
+  "description": "App grátis para Android: gire a roleta, tire cara ou coroa, role dados, gerador de números aleatórios, sorteio de times e amigo secreto. Sem anúncios.",
+  "h1_sub": "Roleta de decisão, cara ou coroa, dados e sorteio",
+  "lead": "Roleta de decisão, cara ou coroa, dados, número aleatório e sorteio de times.",
+  "tagline": "Não consegue decidir? Deixe o Tossle escolher.",
+  "intro": "O Tossle reúne dez sorteios em um app simples, da roleta de decisão ao amigo secreto: gire a roleta, tire cara ou coroa, role os dados, sorteie um número aleatório, sorteie times e muito mais. Abra, toque (ou dê uma chacoalhada no celular) e pronto: a resposta está aí. Perfeito para decidir o jantar, noites de jogos de tabuleiro, grupos de conversa e festas.",
+  "randomizers_heading": "Dez sorteios",
+  "randomizers": [
+   {
+    "name": "Roda",
+    "text": "uma roleta com sua própria lista de opções. Gire a roleta, salve listas, comece com um modelo e ative \"Tirar a opção escolhida\" para continuar até sobrar uma só. Giro rápido, normal ou dramático."
+   },
+   {
+    "name": "Moeda",
+    "text": "jogue a moeda e tire cara ou coroa, com placar. Renomeie os lados, como \"Eu\" e \"Você\"."
+   },
+   {
+    "name": "Números",
+    "text": "gerador de números aleatórios em qualquer intervalo, até 10 números de uma vez, com ou sem repetição e em ordem, se quiser."
+   },
+   {
+    "name": "Dados",
+    "text": "role de 1 a 6 dados, do d4 ao d20. Trave um dado entre as jogadas; a soma é feita para você."
+   },
+   {
+    "name": "Sim / Não",
+    "text": "faça uma pergunta e receba uma resposta direta. Adicione \"Talvez\" para uma resposta mais leve."
+   },
+   {
+    "name": "Dedo",
+    "text": "todo mundo coloca um dedo na tela. O Tossle escolhe uma pessoa, divide todos em grupos ou define quem vai primeiro."
+   },
+   {
+    "name": "Times",
+    "text": "sorteio de times: divida uma lista de nomes em 2 a 6 times, o mais equilibrados possível."
+   },
+   {
+    "name": "Ordem",
+    "text": "embaralhe uma lista em ordem aleatória para decidir quem vai primeiro, segundo e assim por diante."
+   },
+   {
+    "name": "Amigo secreto",
+    "text": "faça o sorteio do amigo secreto entre 3 ou mais pessoas e passe o celular. Cada pessoa toca no próprio nome e vê em segredo quem vai presentear. Ninguém tira a si mesmo."
+   },
+   {
+    "name": "Batata quente",
+    "text": "passem o celular de mão em mão até ele tocar. Cada rodada tem uma duração aleatória e secreta."
+   }
+  ],
+  "sharing": {
+   "heading": "Feito para compartilhar",
+   "items": [
+    "\"Mostrar para todos\": o resultado em tela cheia, grande e claro.",
+    "Compartilhe o resultado como imagem ou copie o texto para o grupo.",
+    "Histórico dos resultados recentes; fixe seus favoritos no topo do Início.",
+    "Tema claro e escuro, som e vibração que dá para desligar, suporte ao TalkBack e à opção de reduzir animações, 10 idiomas."
+   ]
+  },
+  "fair": {
+   "heading": "Justo por natureza",
+   "text": "O gerador aleatório seguro do seu celular escolhe o resultado antes de a animação começar. A animação só mostra o resultado. Todas as opções têm exatamente a mesma chance."
+  },
+  "private": {
+   "heading": "Privado por natureza",
+   "items": [
+    "Grátis, sem anúncios e sem compras no app.",
+    "Sem conta: suas listas, perguntas e resultados ficam no seu celular.",
+    "Funciona sem internet.",
+    "Estatísticas de uso e relatórios de falhas só são enviados se você tocar em \"Permitir\". Eles não são ligados ao seu nome nem a nenhuma conta e nunca incluem suas listas, nomes ou resultados. Dá para mudar quando quiser nas Configurações."
+   ]
+  },
+  "moe_line": "Conheça o Moe, uma bolinha vermelha com uma pequena roda de escolhas sobre a cabeça. O Tossle é feito pela Yevolve, um pequeno estúdio independente.",
+  "screens_heading": "Veja o Tossle",
+  "screenshots": [
+   {
+    "file": "01-home.webp",
+    "alt": "Tela inicial do Tossle: dez sorteios em um app – roleta, moeda, dados, números e times"
+   },
+   {
+    "file": "02-wheel.webp",
+    "alt": "Gire a roleta de decisão com sua própria lista de opções"
+   },
+   {
+    "file": "03-teams.webp",
+    "alt": "Sorteio de times: divida uma lista de nomes em times equilibrados"
+   },
+   {
+    "file": "04-santa.webp",
+    "alt": "Amigo secreto em um só celular"
+   },
+   {
+    "file": "05-dice.webp",
+    "alt": "Role até seis dados, do d4 ao d20"
+   },
+   {
+    "file": "06-coin.webp",
+    "alt": "Cara ou coroa com placar"
+   },
+   {
+    "file": "07-order.webp",
+    "alt": "Ordem aleatória: quem vai primeiro"
+   },
+   {
+    "file": "08-private.webp",
+    "alt": "Sobre o Tossle: grátis, sem anúncios e sem conta"
+   }
+  ],
+  "wheel": {
+   "label": "Girar a roda do Moe",
+   "tap": "Toque na roda do Moe e deixe o Tossle escolher.",
+   "spinning": "Girando…",
+   "picked": "O Tossle escolheu: {name}."
+  },
+  "moe_alt": "Moe, o mascote do Tossle"
+ },
+ "ru": {
+  "title": "Tossle: рандомайзер, колесо фортуны, орёл или решка",
+  "description": "Бесплатный рандомайзер для Android: колесо фортуны, орёл или решка, кубики, генератор случайных чисел, жребий, генератор команд и Тайный Санта. Без рекламы.",
+  "h1_sub": "Рандомайзер: колесо фортуны, монетка, кубики",
+  "lead": "Колесо фортуны, орёл или решка, случайное число, жребий и генератор команд.",
+  "tagline": "Не можете выбрать? Tossle решит.",
+  "intro": "Tossle — рандомайзер для любых решений: десять инструментов в одном простом приложении. Крутите колесо фортуны, подбрасывайте монетку на орёл или решку, бросайте кубики, выбирайте случайное число, тяните жребий, делитесь на команды и не только. Откройте, нажмите — или слегка встряхните телефон — и ответ готов. Пригодится, когда не можете решить, что заказать на ужин, на вечере настольных игр, в общем чате и на вечеринке.",
+  "randomizers_heading": "Десять рандомайзеров",
+  "randomizers": [
+   {
+    "name": "Колесо",
+    "text": "колесо фортуны с вашим списком вариантов. Сохраняйте списки, начинайте с шаблона и включите «Убирать выпавший вариант», чтобы крутить, пока не останется один. Вращение быстрое, обычное или драматичное."
+   },
+   {
+    "name": "Монетка",
+    "text": "подбросьте монетку — орёл или решка, со счётом. Стороны можно переименовать, например «Я» и «Ты»."
+   },
+   {
+    "name": "Числа",
+    "text": "генератор случайных чисел, любой диапазон, до 10 чисел за раз, с повторами или без, по порядку — если нужно."
+   },
+   {
+    "name": "Кубики",
+    "text": "бросайте от 1 до 6 кубиков, от d4 до d20. Закрепите кубик между бросками, сумма посчитается сама."
+   },
+   {
+    "name": "Да / Нет",
+    "text": "задайте вопрос и получите прямой ответ. Добавьте «Может быть», если нужен ответ помягче."
+   },
+   {
+    "name": "Палец",
+    "text": "все кладут палец на экран. Tossle выберет одного, разделит всех на группы или решит, кто ходит первым."
+   },
+   {
+    "name": "Команды",
+    "text": "генератор команд разделит список имён на 2–6 команд как можно ровнее."
+   },
+   {
+    "name": "Очередь",
+    "text": "жребий на очередь — перемешайте список и узнайте, кто первый, кто второй и так далее."
+   },
+   {
+    "name": "Тайный Санта",
+    "text": "жеребьёвка пар от 3 человек, затем передавайте телефон. Каждый нажимает своё имя и тайно узнаёт, кому дарит подарок. Себя не вытянет никто."
+   },
+   {
+    "name": "Горячая картошка",
+    "text": "передавайте телефон по кругу, пока он не зазвенит. Длительность раунда случайна, и её никто не знает."
+   }
+  ],
+  "sharing": {
+   "heading": "Чтобы поделиться",
+   "items": [
+    "«Показать всем»: результат крупно на весь экран.",
+    "Отправьте результат картинкой-карточкой или скопируйте текст в чат.",
+    "История последних результатов; любимые рандомайзеры можно закрепить на главной.",
+    "Светлая и тёмная тема, звук и вибрацию можно выключить, поддержка TalkBack и системной настройки отключения анимаций, 10 языков."
+   ]
+  },
+  "fair": {
+   "heading": "Всё честно",
+   "text": "Результат выбирает защищённый генератор случайных чисел телефона ещё до начала анимации. Анимация только показывает его. У всех вариантов абсолютно равные шансы."
+  },
+  "private": {
+   "heading": "Приватность прежде всего",
+   "items": [
+    "Бесплатно, без рекламы и без покупок внутри приложения.",
+    "Без аккаунта: ваши списки, вопросы и результаты остаются на телефоне.",
+    "Работает без интернета.",
+    "Статистика использования и отчёты о сбоях отправляются, только если вы нажали «Разрешить». Они не связаны с вашим именем или аккаунтом и никогда не содержат ваших списков, имён и результатов. Это можно изменить в настройках в любой момент."
+   ]
+  },
+  "moe_line": "Знакомьтесь: Moe — красный шарик с маленьким колесом выбора над головой. Tossle делает Yevolve, небольшая независимая студия.",
+  "screens_heading": "Как выглядит Tossle",
+  "screenshots": [
+   {
+    "file": "01-home.webp",
+    "alt": "Главный экран Tossle: десять рандомайзеров в одном приложении – колесо, монетка, кубики, числа, команды"
+   },
+   {
+    "file": "02-wheel.webp",
+    "alt": "Колесо фортуны с вашим списком вариантов"
+   },
+   {
+    "file": "03-teams.webp",
+    "alt": "Генератор команд: список имён делится на ровные команды"
+   },
+   {
+    "file": "04-santa.webp",
+    "alt": "Тайный Санта на одном телефоне"
+   },
+   {
+    "file": "05-dice.webp",
+    "alt": "Бросить кубики: до шести кубиков, от d4 до d20"
+   },
+   {
+    "file": "06-coin.webp",
+    "alt": "Подбросить монетку: орёл или решка со счётом"
+   },
+   {
+    "file": "07-order.webp",
+    "alt": "Жребий на очередь: кто ходит первым"
+   },
+   {
+    "file": "08-private.webp",
+    "alt": "О приложении Tossle: бесплатно, без рекламы и без аккаунта"
+   }
+  ],
+  "wheel": {
+   "label": "Крутить колесо Moe",
+   "tap": "Нажмите на колесо Moe, и Tossle выберет.",
+   "spinning": "Крутится…",
+   "picked": "Tossle выбрал: {name}."
+  },
+  "moe_alt": "Moe, талисман Tossle"
+ },
+ "ja": {
+  "title": "Tossle：ルーレット・サイコロ・コイントス・くじ引きアプリ",
+  "description": "無料の Android 抽選アプリ。ルーレットで決める、コイントス、サイコロ、乱数、チーム分け、順番決め、プレゼント交換のくじ引き。広告なし、アカウント不要。",
+  "h1_sub": "ルーレット・サイコロ・コイントス・くじ引き",
+  "lead": "迷ったらルーレットで決める。サイコロ、コイントス、乱数、くじ引き、チーム分けもこれひとつ。",
+  "tagline": "決められない？ Tossle におまかせ。",
+  "intro": "Tossle は、10種類のランダムツールをひとつにまとめた抽選・くじ引きアプリです。ルーレットを回す、コイントスで表か裏か決める、サイコロを振る、乱数を出す、チームを分ける。アプリを開いてタップ（またはスマホを軽く振る）するだけで答えが出ます。晩ごはん選び、ボードゲーム会、グループチャット、パーティーに。",
+  "randomizers_heading": "10種類のランダムツール",
+  "randomizers": [
+   {
+    "name": "ルーレット",
+    "text": "自分で作った選択肢のリストで回せる抽選ルーレット。リストの保存やテンプレートからの作成もOK。「選ばれた選択肢を外す」をオンにすれば、最後のひとつになるまで続けられます。回転は短め・ふつう・ドラマチックから選べます。"
+   },
+   {
+    "name": "コイン",
+    "text": "コイントスで表か裏か。出た回数もカウントします。面の名前は「自分」「相手」のように変えられます。"
+   },
+   {
+    "name": "数字",
+    "text": "乱数を出します。好きな範囲から一度に最大10個。重複なし・並べ替えも選べます。"
+   },
+   {
+    "name": "サイコロ",
+    "text": "サイコロを1〜6個、d4からd20まで。サイコロをタップしてキープでき、合計も自動で表示します。"
+   },
+   {
+    "name": "はい / いいえ",
+    "text": "質問するとはっきり答えます。やわらかい答えがほしいときは「たぶん」を追加。"
+   },
+   {
+    "name": "指えらび",
+    "text": "みんなで画面に指を置くと、Tossle がひとりを選んだり、グループに分けたり、順番を決めたりします。"
+   },
+   {
+    "name": "チーム分け",
+    "text": "ランダムでチーム分け。名前のリストを2〜6チームに、できるだけ均等に分けます。"
+   },
+   {
+    "name": "順番",
+    "text": "順番決めに。リストをシャッフルして、誰が1番目、2番目かを決めます。"
+   },
+   {
+    "name": "シークレットサンタ",
+    "text": "プレゼント交換のくじ引きに。3人以上で組み合わせを決めて、スマホを回します。自分の名前をタップすると、誰にプレゼントを贈るかがこっそり表示されます。自分自身に当たることはありません。"
+   },
+   {
+    "name": "爆弾ゲーム",
+    "text": "鳴るまでスマホを次の人へ渡していくゲーム。1ラウンドの長さはランダムで、誰にもわかりません。"
+   }
+  ],
+  "sharing": {
+   "heading": "シェアも簡単",
+   "items": [
+    "「みんなに見せる」：結果を画面いっぱいに大きく表示。",
+    "結果を画像カードでシェア、またはテキストをコピーしてチャットへ。",
+    "最近の結果の履歴。よく使うツールはホームの先頭に固定できます。",
+    "ライト／ダークテーマ。サウンドとバイブレーションはオフにできます。TalkBack と、アニメーションを減らす設定に対応。10言語に対応。"
+   ]
+  },
+  "fair": {
+   "heading": "公平な仕組み",
+   "text": "アニメーションが始まる前に、スマホの安全な乱数生成機能が結果を決めています。アニメーションはそれを表示しているだけ。どの選択肢も選ばれる確率はまったく同じです。"
+  },
+  "private": {
+   "heading": "プライバシーを第一に",
+   "items": [
+    "無料、広告なし、アプリ内課金なし。",
+    "アカウント不要。リスト、質問、結果はスマホの中だけに保存されます。",
+    "オフラインでも使えます。",
+    "利用統計とクラッシュレポートは「許可する」をタップした場合のみ送信されます。名前やアカウントとは結び付かず、リストや名前、結果が含まれることはありません。設定からいつでも変更できます。"
+   ]
+  },
+  "moe_line": "頭の上に小さな選択ルーレットをのせた、赤くてまるい Moe もよろしくね。Tossle は小さな独立スタジオ Yevolve が作っています。",
+  "screens_heading": "Tossle の画面",
+  "screenshots": [
+   {
+    "file": "01-home.webp",
+    "alt": "Tossle のホーム画面：ルーレット、コイン、サイコロ、数字、チーム分けなど10種類のランダムツール"
+   },
+   {
+    "file": "02-wheel.webp",
+    "alt": "自分の選択肢で回す抽選ルーレット"
+   },
+   {
+    "file": "03-teams.webp",
+    "alt": "ランダムでチーム分け：名前のリストを均等に分ける"
+   },
+   {
+    "file": "04-santa.webp",
+    "alt": "スマホ1台でシークレットサンタ（プレゼント交換）"
+   },
+   {
+    "file": "05-dice.webp",
+    "alt": "サイコロを最大6個、d4からd20まで"
+   },
+   {
+    "file": "06-coin.webp",
+    "alt": "コイントス：表か裏か、回数もカウント"
+   },
+   {
+    "file": "07-order.webp",
+    "alt": "順番決め：誰が1番目かをシャッフルで決める"
+   },
+   {
+    "file": "08-private.webp",
+    "alt": "Tossle について：無料、広告なし、アカウント不要"
+   }
+  ],
+  "wheel": {
+   "label": "Moe のルーレットを回す",
+   "tap": "Moe のルーレットをタップして、Tossle に決めてもらおう。",
+   "spinning": "回転中…",
+   "picked": "Tossle が選んだのは「{name}」。"
+  },
+  "moe_alt": "Tossle のマスコット Moe"
+ },
+ "de": {
+  "title": "Tossle: Glücksrad, Münze werfen, Würfel – Zufallsgenerator",
+  "description": "Kostenloser Zufallsgenerator für Android: Glücksrad drehen, Münze werfen, Kopf oder Zahl, würfeln, Zufallszahl, Teams auslosen und Wichteln. Ohne Werbung.",
+  "h1_sub": "Zufallsgenerator: Glücksrad, Münze werfen, Würfel",
+  "lead": "Zufallsgenerator: Münze werfen, Kopf oder Zahl, Zufallszahlen, Teams auslosen.",
+  "tagline": "Unentschlossen? Lass Tossle wählen.",
+  "intro": "Tossle vereint zehn Zufallsgeneratoren für Entscheidungen in einer einfachen App: Glücksrad drehen, Münze werfen, würfeln, Zufallszahlen ziehen, Teams auslosen, Wichteln und mehr. App öffnen, tippen – oder das Handy kurz schütteln – und die Antwort steht. Ideal für die Frage nach dem Abendessen, Spieleabende, Gruppenchats und Partys.",
+  "randomizers_heading": "Zehn Zufallsgeneratoren",
+  "randomizers": [
+   {
+    "name": "Drehrad",
+    "text": "ein Glücksrad mit deiner eigenen Liste an Optionen. Speichere Listen, starte mit einer Vorlage und schalte „Gewählte Option rausnehmen“ ein, um weiterzudrehen, bis nur noch eine übrig ist. Schnell, normal oder dramatisch drehen."
+   },
+   {
+    "name": "Münze",
+    "text": "Münze werfen – Kopf oder Zahl, mit Zähler. Benenne die Seiten um, etwa „Ich“ und „Du“."
+   },
+   {
+    "name": "Zahlen",
+    "text": "Zufallszahlen-Generator für jeden Bereich, bis zu 10 Zahlen auf einmal, mit oder ohne Wiederholung und auf Wunsch sortiert."
+   },
+   {
+    "name": "Würfel",
+    "text": "würfeln mit 1 bis 6 Würfeln, von W4 bis W20. Halte einen Würfel zwischen den Würfen fest; die Summe wird für dich zusammengezählt."
+   },
+   {
+    "name": "Ja / Nein",
+    "text": "Stell eine Frage und bekomm eine klare Antwort. Füg „Vielleicht“ hinzu, wenn es etwas sanfter sein soll."
+   },
+   {
+    "name": "Finger",
+    "text": "Alle legen einen Finger aufs Display. Tossle wählt eine Person, teilt alle in Gruppen ein oder legt fest, wer anfängt."
+   },
+   {
+    "name": "Teams",
+    "text": "Teamgenerator – teil eine Namensliste in 2 bis 6 möglichst gleich große Teams."
+   },
+   {
+    "name": "Reihenfolge",
+    "text": "Misch eine Liste in zufällige Reihenfolge und entscheide, wer Erster, Zweiter und so weiter ist."
+   },
+   {
+    "name": "Wichteln",
+    "text": "Wichtelgenerator – lost die Paare für 3 oder mehr Personen aus und reicht das Handy herum. Jede Person tippt auf ihren Namen und sieht heimlich, wen sie beschenkt. Niemand zieht sich selbst."
+   },
+   {
+    "name": "Heiße Kartoffel",
+    "text": "Reicht das Handy weiter, bis es klingelt. Jede Runde dauert zufällig lang, und niemand weiß, wie lange."
+   }
+  ],
+  "sharing": {
+   "heading": "Zum Teilen gemacht",
+   "items": [
+    "„Allen zeigen“: das Ergebnis groß im Vollbild.",
+    "Teile das Ergebnis als Bildkarte oder kopiere den Text in deinen Chat.",
+    "Verlauf der letzten Ergebnisse; Favoriten heftest du oben auf der Startseite an.",
+    "Helles und dunkles Design, Ton und Vibration abschaltbar, Unterstützung für TalkBack und reduzierte Animationen, 10 Sprachen."
+   ]
+  },
+  "fair": {
+   "heading": "Von Grund auf fair",
+   "text": "Der sichere Zufallsgenerator deines Handys wählt das Ergebnis, bevor die Animation startet. Die Animation zeigt es nur. Jede Option hat exakt dieselbe Chance."
+  },
+  "private": {
+   "heading": "Von Grund auf privat",
+   "items": [
+    "Kostenlos, ohne Werbung und ohne In-App-Käufe.",
+    "Kein Konto: Deine Listen, Fragen und Ergebnisse bleiben auf deinem Handy.",
+    "Funktioniert offline.",
+    "Nutzungsstatistik und Absturzberichte werden nur gesendet, wenn du auf „Erlauben“ tippst – nicht mit deinem Namen oder einem Konto verknüpft und nie mit deinen Listen, Namen oder Ergebnissen. Du kannst das jederzeit in den Einstellungen ändern."
+   ]
+  },
+  "moe_line": "Das ist Moe: eine kleine rote Kugel mit einem Auswahlrad über dem Kopf. Tossle kommt von Yevolve, einem kleinen unabhängigen Studio.",
+  "screens_heading": "So sieht Tossle aus",
+  "screenshots": [
+   {
+    "file": "01-home.webp",
+    "alt": "Startseite von Tossle: zehn Zufallsgeneratoren in einer App – Glücksrad, Münze, Würfel, Zahlen, Teams"
+   },
+   {
+    "file": "02-wheel.webp",
+    "alt": "Glücksrad drehen mit deiner eigenen Liste"
+   },
+   {
+    "file": "03-teams.webp",
+    "alt": "Teamgenerator: Namensliste in faire Teams teilen"
+   },
+   {
+    "file": "04-santa.webp",
+    "alt": "Wichteln auf einem Handy"
+   },
+   {
+    "file": "05-dice.webp",
+    "alt": "Würfeln mit bis zu sechs Würfeln, W4 bis W20"
+   },
+   {
+    "file": "06-coin.webp",
+    "alt": "Münze werfen: Kopf oder Zahl mit Zähler"
+   },
+   {
+    "file": "07-order.webp",
+    "alt": "Zufällige Reihenfolge: wer fängt an"
+   },
+   {
+    "file": "08-private.webp",
+    "alt": "Über Tossle: kostenlos, ohne Werbung, ohne Konto"
+   }
+  ],
+  "wheel": {
+   "label": "Moes Rad drehen",
+   "tap": "Tippe auf Moes Rad und lass Tossle wählen.",
+   "spinning": "Dreht sich…",
+   "picked": "Tossle hat gewählt: {name}."
+  },
+  "moe_alt": "Moe, das Maskottchen von Tossle"
+ },
+ "fr": {
+  "title": "Tossle : roue de décision, pile ou face, dés, tirage au sort",
+  "description": "Appli gratuite pour Android : fais tourner la roue, joue à pile ou face, lance les dés, nombre aléatoire, équipes au hasard et Père Noël secret. Sans pub.",
+  "h1_sub": "Roue de décision, pile ou face, dés et tirage au sort",
+  "lead": "Pile ou face, lancer de dés, roue de décision, nombre aléatoire et équipes.",
+  "tagline": "Tu n'arrives pas à choisir ? Laisse Tossle décider.",
+  "intro": "Tossle réunit dix tirages au sort dans une appli toute simple : fais tourner la roue, joue à pile ou face, lance les dés, tire un nombre aléatoire, forme des équipes au hasard, organise le Père Noël secret et plus encore. Ouvre, appuie (ou secoue un peu ton téléphone) et la réponse est là. Parfait pour choisir le dîner, les soirées jeux de société, les discussions de groupe et les fêtes.",
+  "randomizers_heading": "Dix tirages au sort",
+  "randomizers": [
+   {
+    "name": "Roue",
+    "text": "une roue de décision avec ta propre liste d'options. Enregistre tes listes, pars d'un modèle et active « Retirer l'option choisie » pour continuer jusqu'à ce qu'il n'en reste qu'une. Rotation rapide, normale ou spectaculaire."
+   },
+   {
+    "name": "Pièce",
+    "text": "lance une pièce à pile ou face, avec le score. Renomme les côtés, par exemple « Moi » et « Toi »."
+   },
+   {
+    "name": "Nombres",
+    "text": "générateur de nombres aléatoires, n'importe quel intervalle, jusqu'à 10 nombres à la fois, avec ou sans répétition, triés si tu veux."
+   },
+   {
+    "name": "Dés",
+    "text": "lance de 1 à 6 dés, du d4 au d20. Bloque un dé entre deux lancers ; le total est calculé pour toi."
+   },
+   {
+    "name": "Oui / Non",
+    "text": "pose une question et obtiens une réponse claire. Ajoute « Peut-être » pour une réponse plus douce."
+   },
+   {
+    "name": "Doigt",
+    "text": "chacun pose un doigt sur l'écran. Tossle choisit une personne, répartit tout le monde en groupes ou décide qui commence."
+   },
+   {
+    "name": "Équipes",
+    "text": "générateur d'équipes – répartis une liste de noms en 2 à 6 équipes, aussi équilibrées que possible."
+   },
+   {
+    "name": "Ordre",
+    "text": "mélange une liste dans un ordre aléatoire pour savoir qui passe en premier, en deuxième, et ainsi de suite."
+   },
+   {
+    "name": "Père Noël secret",
+    "text": "fais le tirage au sort des binômes pour 3 personnes ou plus, puis fais passer le téléphone. Chacun touche son nom et découvre en secret à qui il offre un cadeau. Personne ne se tire soi-même."
+   },
+   {
+    "name": "Patate chaude",
+    "text": "faites passer le téléphone jusqu'à ce qu'il sonne. Chaque manche a une durée aléatoire et secrète."
+   }
+  ],
+  "sharing": {
+   "heading": "Fait pour partager",
+   "items": [
+    "« Montrer à tous » : le résultat en plein écran, en grand.",
+    "Partage le résultat en image ou copie le texte dans ta discussion.",
+    "Historique des derniers résultats ; épingle tes favoris en haut de l'accueil.",
+    "Thème clair et sombre, son et vibrations désactivables, compatible TalkBack et avec la réduction des animations, 10 langues."
+   ]
+  },
+  "fair": {
+   "heading": "Équitable par nature",
+   "text": "Le générateur aléatoire sécurisé de ton téléphone choisit le résultat avant le début de l'animation. L'animation ne fait que le montrer. Chaque option a exactement la même chance."
+  },
+  "private": {
+   "heading": "Privé par nature",
+   "items": [
+    "Gratuit, sans publicité ni achats intégrés.",
+    "Sans compte : tes listes, questions et résultats restent sur ton téléphone.",
+    "Fonctionne hors ligne.",
+    "Les statistiques d'utilisation et les rapports de plantage ne sont envoyés que si tu appuies sur « Autoriser ». Ils ne sont liés ni à ton nom ni à un compte, et ne contiennent jamais tes listes, noms ou résultats. Modifiable à tout moment dans les Réglages."
+   ]
+  },
+  "moe_line": "Fais connaissance avec Moe, une petite boule rouge avec une roue de choix au-dessus de la tête. Tossle est créé par Yevolve, un petit studio indépendant.",
+  "screens_heading": "Tossle en images",
+  "screenshots": [
+   {
+    "file": "01-home.webp",
+    "alt": "Écran d'accueil de Tossle : dix tirages au sort dans une appli – roue, pièce, dés, nombres, équipes"
+   },
+   {
+    "file": "02-wheel.webp",
+    "alt": "Roue de décision avec ta propre liste d'options"
+   },
+   {
+    "file": "03-teams.webp",
+    "alt": "Générateur d'équipes au hasard"
+   },
+   {
+    "file": "04-santa.webp",
+    "alt": "Père Noël secret sur un seul téléphone"
+   },
+   {
+    "file": "05-dice.webp",
+    "alt": "Lancer de dés : jusqu'à six dés, du d4 au d20"
+   },
+   {
+    "file": "06-coin.webp",
+    "alt": "Pile ou face avec le score"
+   },
+   {
+    "file": "07-order.webp",
+    "alt": "Ordre aléatoire : qui commence"
+   },
+   {
+    "file": "08-private.webp",
+    "alt": "À propos de Tossle : gratuit, sans pub, sans compte"
+   }
+  ],
+  "wheel": {
+   "label": "Faire tourner la roue de Moe",
+   "tap": "Touche la roue de Moe et laisse Tossle choisir.",
+   "spinning": "Ça tourne…",
+   "picked": "Tossle a choisi : {name}."
+  },
+  "moe_alt": "Moe, la mascotte de Tossle"
+ }
+}

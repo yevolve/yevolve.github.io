@@ -1,0 +1,1242 @@
+{
+ "en": {
+  "title": "Orizu: PDF document scanner and receipt scanner app",
+  "description": "Document scanner app for Android: scan documents and receipts to PDF, photo to PDF, OCR text recognition that works offline. No account, no ads, no watermarks.",
+  "h1_sub": "PDF document scanner and receipt scanner",
+  "lead": "Receipt scanner and photo to PDF: scan documents with OCR text, even offline.",
+  "promise": "Your files never leave your phone.",
+  "intro": "Orizu is a document and PDF scanner for your phone: scan paper, receipts and photos to PDF files you can search, with OCR text recognition that works offline. Your scans, their text and your receipts stay on your phone: no account, no ads, no watermarks, no cloud and no subscription.",
+  "features_heading": "What Orizu does",
+  "sections": [
+   {
+    "heading": "Works without internet",
+    "items": [
+     "Scan, read text, search and save files even in airplane mode: on a plane, in the metro, abroad without roaming",
+     "Receipts, signatures, forms and every file format work with no network at all",
+     "Fits offices where the network is not allowed",
+     "Exceptions: Chinese and Japanese download once from Google Play; some read-aloud voices download once in your phone's settings; updates and optional stats use the network"
+    ]
+   },
+   {
+    "heading": "Scan documents in a few taps",
+    "items": [
+     "The camera finds the page edges and takes the shot when the page is steady",
+     "Several pages in one go, then crop, rotate, reorder and clean up each page",
+     "Filters for documents, faded receipts, whiteboards, black and white or color",
+     "Photo to PDF: import photos (JPG, PNG, WebP, HEIC), multi-page TIFF and PDF files",
+     "ID cards: both sides on one page at real size, ready to print",
+     "Book mode: two pages from one shot of an open book"
+    ]
+   },
+   {
+    "heading": "OCR text recognition on your phone",
+    "items": [
+     "PDF with searchable, copyable text, made on the phone itself, without limits",
+     "Latin, Cyrillic, Arabic and Devanagari (Hindi) built in; Chinese and Japanese as an optional download from Google Play",
+     "Find any scan by a word inside it",
+     "Words the app was unsure about are marked, and you can correct any word",
+     "Read a document aloud with your phone's own voice"
+    ]
+   },
+   {
+    "heading": "PDF files that get accepted",
+    "items": [
+     "Every PDF follows the PDF/A-2 archive standard, except copies you protect with a password",
+     "Fit to size: 200 KB, 1 MB, 2 MB or your own limit, for upload forms",
+     "Save as PDF, text-only PDF, plain text, JPG, Word (.docx) or Excel (.xlsx)",
+     "Share, save to any folder, print, or attach a fresh scan straight from your mail app",
+     "Merge, split and compress PDFs, and protect a copy with a password"
+    ]
+   },
+   {
+    "heading": "Receipt scanner",
+    "items": [
+     "Store, date, total, currency and tax read from the photo or from the receipt's QR code; you can correct every field",
+     "Long receipts from several shots, several receipts in one photo",
+     "Totals per month in each currency, CSV table and PDF report",
+     "Return and warranty reminders, and one tap to add them to your calendar"
+    ]
+   },
+   {
+    "heading": "Sign and fill in",
+    "items": [
+     "Draw your signature once and place it on any page",
+     "Type into forms; your saved details fill fields in one tap",
+     "Make a template from a document and create new filled-in copies"
+    ]
+   },
+   {
+    "heading": "Safe sharing",
+    "items": [
+     "Cover numbers and anything else before sending; covered parts are removed from the picture and the text",
+     "Mark a copy “COPY — for …”"
+    ]
+   },
+   {
+    "heading": "Your files, your control",
+    "items": [
+     "Everything is stored only in Orizu's private storage on your phone",
+     "Optional auto-save of every document to a folder you choose",
+     "Export all into one archive and import it on a new phone",
+     "App lock with your fingerprint, face or screen lock",
+     "Usage stats and crash reports are off until you allow them, and never include your files or their text"
+    ]
+   }
+  ],
+  "everyone": "Made for everyone: light and dark theme, large text, TalkBack, spoken hints in the camera, 10 languages including right-to-left Arabic.",
+  "disclaimer": "Recognized text and receipt amounts are made automatically and may contain errors; please check them before you rely on them.",
+  "screens_heading": "See Orizu in action",
+  "screenshots": [
+   {
+    "file": "01-private.webp",
+    "alt": "Orizu home screen: scanned documents and receipts stored on your phone"
+   },
+   {
+    "file": "02-scan.webp",
+    "alt": "Document scanner: Orizu finds the page edges and crops the scan"
+   },
+   {
+    "file": "03-search.webp",
+    "alt": "Search inside scans: OCR text recognition finds any word"
+   },
+   {
+    "file": "04-receipts.webp",
+    "alt": "Receipt scanner: date and total from the receipt or its QR code, monthly totals"
+   },
+   {
+    "file": "05-safe.webp",
+    "alt": "Share safely: cover numbers and mark a PDF as a copy"
+   },
+   {
+    "file": "06-sign.webp",
+    "alt": "Sign a PDF: place your signature on any page"
+   },
+   {
+    "file": "07-tools.webp",
+    "alt": "PDF tools: merge, split, make smaller, add a password"
+   },
+   {
+    "file": "08-lock.webp",
+    "alt": "App lock: open Orizu with your fingerprint"
+   }
+  ],
+  "crane_alt": "Orizu paper crane",
+  "cta": "Orizu: PDF Document Scanner"
+ },
+ "es": {
+  "title": "Orizu: escáner de documentos PDF y escáner de recibos",
+  "description": "Escáner de documentos para Android: escanea documentos y recibos a PDF, fotos a PDF y reconocimiento de texto (OCR) sin internet. Sin cuenta ni anuncios.",
+  "h1_sub": "Escáner de documentos PDF y escáner de recibos",
+  "lead": "Escáner PDF y de recibos: documentos y fotos a PDF con OCR, sin internet.",
+  "promise": "Tus archivos nunca salen de tu teléfono.",
+  "intro": "Orizu es un escáner de documentos y escáner PDF para tu teléfono: escanea papel, recibos y fotos a PDF nítidos en los que puedes buscar, con reconocimiento de texto (OCR) sin internet. Tus escaneos, su texto y tus recibos se quedan en tu teléfono: sin cuenta, sin anuncios, sin marcas de agua, sin nube y sin suscripción.",
+  "features_heading": "Qué hace Orizu",
+  "sections": [
+   {
+    "heading": "Funciona sin internet",
+    "items": [
+     "Escanea, reconoce texto, busca y guarda archivos incluso en modo avión: en el avión, en el metro o en el extranjero sin roaming",
+     "Recibos, firmas, formularios y todos los formatos de archivo funcionan sin red",
+     "Ideal para oficinas donde no se permite la red",
+     "Excepciones: el chino y el japonés se descargan una vez desde Google Play; algunas voces para leer en voz alta se descargan una vez en los ajustes del teléfono; las actualizaciones y las estadísticas opcionales usan la red"
+    ]
+   },
+   {
+    "heading": "Escanea documentos en pocos toques",
+    "items": [
+     "La cámara detecta los bordes de la página y hace la foto cuando la página está quieta",
+     "Varias páginas seguidas; luego recorta, gira, reordena y limpia cada página",
+     "Filtros para documentos, recibos descoloridos, pizarras, blanco y negro o color",
+     "De foto a PDF: importa fotos (JPG, PNG, WebP, HEIC), TIFF de varias páginas y archivos PDF",
+     "Documentos de identidad: las dos caras en una página a tamaño real, listas para imprimir",
+     "Modo Libro: dos páginas con una sola foto de un libro abierto"
+    ]
+   },
+   {
+    "heading": "Reconocimiento de texto (OCR) en tu teléfono",
+    "items": [
+     "PDF con texto que se puede buscar y copiar, creado en el propio teléfono, sin límites",
+     "Alfabetos latino, cirílico, árabe y devanagari (hindi) incluidos; chino y japonés como descarga opcional desde Google Play",
+     "Encuentra cualquier escaneo por una palabra que contenga",
+     "Las palabras de las que la app no estaba segura quedan marcadas, y puedes corregir cualquier palabra",
+     "Escucha un documento leído en voz alta con la voz de tu propio teléfono"
+    ]
+   },
+   {
+    "heading": "Archivos que se aceptan",
+    "items": [
+     "Cada PDF sigue el estándar de archivo PDF/A-2, salvo las copias protegidas con contraseña",
+     "Ajustar al tamaño: 200 KB, 1 MB, 2 MB o tu propio límite, para formularios de subida",
+     "Guarda como PDF, PDF solo texto, texto sin formato, JPG, Word (.docx) o Excel (.xlsx)",
+     "Comparte, guarda en cualquier carpeta, imprime o adjunta un escaneo nuevo directamente desde tu app de correo",
+     "Une, divide, reduce el tamaño y pon una contraseña a un PDF"
+    ]
+   },
+   {
+    "heading": "Escáner de recibos",
+    "items": [
+     "Tienda, fecha, total, moneda e impuestos leídos de la foto o del código QR del recibo; puedes corregir cada campo",
+     "Recibos largos en varias fotos, varios recibos en una foto",
+     "Totales por mes en cada moneda, tabla CSV e informe PDF",
+     "Recordatorios de devolución y garantía, y un toque para añadirlos a tu calendario"
+    ]
+   },
+   {
+    "heading": "Firma y rellena",
+    "items": [
+     "Dibuja tu firma una vez y colócala en cualquier página",
+     "Escribe en formularios; tus datos guardados rellenan los campos con un toque",
+     "Crea una plantilla a partir de un documento y genera nuevas copias rellenadas"
+    ]
+   },
+   {
+    "heading": "Compartir con seguridad",
+    "items": [
+     "Tapa números y cualquier otra cosa antes de enviar; las partes tapadas se eliminan de la imagen y del texto",
+     "Marca una copia «COPIA — para …»"
+    ]
+   },
+   {
+    "heading": "Tus archivos, bajo tu control",
+    "items": [
+     "Todo se guarda solo en el almacenamiento privado de Orizu en tu teléfono",
+     "Si quieres, guarda cada documento automáticamente en la carpeta que elijas",
+     "Exporta todo en un solo archivo comprimido e impórtalo en un teléfono nuevo",
+     "Bloqueo de la app con tu huella, tu cara o el bloqueo de pantalla",
+     "Las estadísticas de uso y los informes de errores están desactivados hasta que los permitas, y nunca incluyen tus archivos ni su texto"
+    ]
+   }
+  ],
+  "everyone": "Hecho para todos: tema claro y oscuro, texto grande, TalkBack, indicaciones habladas en la cámara y 10 idiomas, incluido el árabe de derecha a izquierda.",
+  "disclaimer": "El texto reconocido y los importes de los recibos se generan automáticamente y pueden contener errores; revísalos antes de confiar en ellos.",
+  "screens_heading": "Así es Orizu",
+  "screenshots": [
+   {
+    "file": "01-private.webp",
+    "alt": "Pantalla de inicio de Orizu: documentos y recibos escaneados guardados en tu teléfono"
+   },
+   {
+    "file": "02-scan.webp",
+    "alt": "Escáner de documentos: Orizu detecta los bordes de la página y recorta el escaneo"
+   },
+   {
+    "file": "03-search.webp",
+    "alt": "Buscar dentro de los escaneos: el reconocimiento de texto (OCR) encuentra cualquier palabra"
+   },
+   {
+    "file": "04-receipts.webp",
+    "alt": "Escáner de recibos: fecha y total del recibo o de su código QR, totales por mes"
+   },
+   {
+    "file": "05-safe.webp",
+    "alt": "Compartir con seguridad: tapa números y marca un PDF como copia"
+   },
+   {
+    "file": "06-sign.webp",
+    "alt": "Firmar un PDF: coloca tu firma en cualquier página"
+   },
+   {
+    "file": "07-tools.webp",
+    "alt": "Herramientas PDF: unir, dividir, reducir y poner contraseña"
+   },
+   {
+    "file": "08-lock.webp",
+    "alt": "Bloqueo de la app: abre Orizu con tu huella"
+   }
+  ],
+  "crane_alt": "La grulla de papel de Orizu",
+  "cta": "Orizu: escáner de documentos"
+ },
+ "zh": {
+  "title": "Orizu：PDF 文档扫描仪、小票扫描和 OCR 文字识别",
+  "description": "安卓文档扫描仪：把文件和小票扫描成 PDF，图片转 PDF，OCR 文字识别无需联网。无需账号，没有广告，没有水印。",
+  "h1_sub": "PDF 文档扫描仪、小票扫描和文字识别",
+  "lead": "扫描文件和小票，图片转 PDF，OCR 文字识别。无需联网，无需账号。",
+  "promise": "你的文件永远不会离开你的手机。",
+  "intro": "Orizu 是手机上的文档扫描仪和 PDF 扫描工具：把纸张、小票和照片扫描成清晰、可搜索的 PDF 文件，OCR 文字识别无需联网。你的扫描件、其中的文字和你的小票都留在手机上：无需账号，没有广告，没有水印，不上云，也没有订阅。",
+  "features_heading": "Orizu 能做什么",
+  "sections": [
+   {
+    "heading": "无需联网",
+    "items": [
+     "开着飞行模式也能扫描、识别文字、搜索和保存文件：在飞机上、地铁里，或出国不开漫游",
+     "小票、签名、表单和所有文件格式都完全不需要网络",
+     "适合不允许联网的办公室",
+     "例外：中文和日文需从 Google Play 下载一次；部分朗读语音需在手机设置中下载一次；应用更新和可选的统计会使用网络"
+    ]
+   },
+   {
+    "heading": "轻点几下即可扫描文件",
+    "items": [
+     "相机自动找到页面边缘，页面稳定时自动拍摄",
+     "一次拍多页，然后逐页裁剪、旋转、排序和清理",
+     "滤镜适用于文档、褪色的小票、白板、黑白或彩色",
+     "图片转 PDF：导入照片（JPG、PNG、WebP、HEIC）、多页 TIFF 和 PDF 文件",
+     "证件：正反两面按实际尺寸放在一页上，可直接打印",
+     "书本模式：拍一张打开的书，得到两页"
+    ]
+   },
+   {
+    "heading": "在手机上 OCR 识别文字",
+    "items": [
+     "生成可搜索、可复制文字的 PDF，完全在手机上完成，不限次数",
+     "内置拉丁文、西里尔文、阿拉伯文和天城文（印地语）；中文和日文可从 Google Play 选择下载",
+     "用其中的任意一个词找到扫描件",
+     "应用不确定的词会被标出，你可以修改任何一个词",
+     "用手机自带的语音朗读文档"
+    ]
+   },
+   {
+    "heading": "符合要求的文件",
+    "items": [
+     "每个 PDF 都符合 PDF/A-2 归档标准（设置了密码的副本除外）",
+     "压缩到指定大小：200 KB、1 MB、2 MB 或自定义上限，方便上传表单",
+     "保存为 PDF、仅文字 PDF、纯文本、JPG、Word (.docx) 或 Excel (.xlsx)",
+     "分享、保存到任意文件夹、打印，或直接在邮件应用里附上一份新扫描",
+     "合并、拆分、缩小 PDF，并为其设置密码"
+    ]
+   },
+   {
+    "heading": "小票扫描",
+    "items": [
+     "从照片或小票上的二维码读取商家、日期、总额、币种和税额；每一项都可以修改",
+     "长小票可分几次拍，一张照片里也可以有多张小票",
+     "按月、按币种汇总，CSV 表格和 PDF 报告",
+     "退货和保修提醒，轻点一下即可加入日历"
+    ]
+   },
+   {
+    "heading": "签名和填写",
+    "items": [
+     "签名只需画一次，即可放到任意页面",
+     "直接在表单中输入；已保存的信息轻点一下即可填入",
+     "用文档制作模板，再生成新的已填写副本"
+    ]
+   },
+   {
+    "heading": "安全分享",
+    "items": [
+     "发送前遮住号码或其他任何内容；被遮住的部分会从图片和文字中删除",
+     "给副本加上“复印件——用于……”标记"
+    ]
+   },
+   {
+    "heading": "你的文件，由你掌控",
+    "items": [
+     "所有内容只保存在你手机上 Orizu 的私有存储中",
+     "可选：每个文档自动保存到你选择的文件夹",
+     "全部导出为一个压缩包，再在新手机上导入",
+     "应用锁：指纹、面容或屏幕锁",
+     "使用统计和崩溃报告默认关闭，经你允许才会开启，且从不包含你的文件或其中的文字"
+    ]
+   }
+  ],
+  "everyone": "人人可用：浅色和深色主题、大字体、TalkBack、相机语音提示、10 种语言，包括从右到左书写的阿拉伯语。",
+  "disclaimer": "识别出的文字和小票金额由程序自动生成，可能有误；请在使用前核对。",
+  "screens_heading": "看看 Orizu",
+  "screenshots": [
+   {
+    "file": "01-private.webp",
+    "alt": "Orizu 首页：扫描的文件和小票保存在你的手机上"
+   },
+   {
+    "file": "02-scan.webp",
+    "alt": "文档扫描仪：Orizu 自动找到页面边缘并裁剪"
+   },
+   {
+    "file": "03-search.webp",
+    "alt": "在扫描件中搜索：OCR 文字识别找到任意词语"
+   },
+   {
+    "file": "04-receipts.webp",
+    "alt": "小票扫描：从小票或二维码读取日期和总额，按月汇总"
+   },
+   {
+    "file": "05-safe.webp",
+    "alt": "安全分享：遮住号码，并把 PDF 标记为复印件"
+   },
+   {
+    "file": "06-sign.webp",
+    "alt": "PDF 签名：把签名放到任意页面"
+   },
+   {
+    "file": "07-tools.webp",
+    "alt": "PDF 工具：合并、拆分、缩小和设置密码"
+   },
+   {
+    "file": "08-lock.webp",
+    "alt": "应用锁：用指纹打开 Orizu"
+   }
+  ],
+  "crane_alt": "Orizu 纸鹤",
+  "cta": "Orizu：PDF 文档扫描仪和文字识别"
+ },
+ "hi": {
+  "title": "Orizu: PDF डॉक्यूमेंट स्कैनर और रसीद स्कैनर",
+  "description": "Android के लिए डॉक्यूमेंट स्कैनर: दस्तावेज़ और रसीदें PDF में स्कैन करें, फ़ोटो से PDF, बिना इंटरनेट OCR टेक्स्ट पहचान। न अकाउंट, न विज्ञापन।",
+  "h1_sub": "PDF डॉक्यूमेंट स्कैनर और रसीद स्कैनर",
+  "lead": "रसीद स्कैनर, फ़ोटो से PDF और OCR टेक्स्ट पहचान। बिना इंटरनेट, बिना अकाउंट।",
+  "promise": "आपकी फ़ाइलें कभी आपके फ़ोन से बाहर नहीं जातीं।",
+  "intro": "Orizu आपके फ़ोन के लिए डॉक्यूमेंट स्कैनर और PDF स्कैनर है: काग़ज़, रसीदें और फ़ोटो स्कैन करके साफ़ PDF फ़ाइलें बनाएँ, जिनमें आप खोज सकते हैं; OCR टेक्स्ट पहचान बिना इंटरनेट के चलती है। आपके स्कैन, उनका टेक्स्ट और आपकी रसीदें आपके फ़ोन पर ही रहती हैं: न अकाउंट, न विज्ञापन, न वॉटरमार्क, न क्लाउड और न सब्सक्रिप्शन।",
+  "features_heading": "Orizu क्या करता है",
+  "sections": [
+   {
+    "heading": "बिना इंटरनेट के काम करता है",
+    "items": [
+     "हवाई जहाज़ मोड में भी स्कैन करें, टेक्स्ट पहचानें, खोजें और फ़ाइलें सेव करें: हवाई जहाज़ में, मेट्रो में, विदेश में बिना रोमिंग के",
+     "रसीदें, हस्ताक्षर, फ़ॉर्म और हर फ़ाइल फ़ॉर्मैट बिना नेटवर्क के चलते हैं",
+     "उन दफ़्तरों के लिए भी, जहाँ नेटवर्क की अनुमति नहीं है",
+     "अपवाद: चीनी और जापानी Google Play से एक बार डाउनलोड होती हैं; ज़ोर से पढ़ने की कुछ आवाज़ें फ़ोन की सेटिंग में एक बार डाउनलोड करनी होती हैं; अपडेट और वैकल्पिक आँकड़े नेटवर्क इस्तेमाल करते हैं"
+    ]
+   },
+   {
+    "heading": "कुछ ही टैप में दस्तावेज़ स्कैन",
+    "items": [
+     "कैमरा पेज के किनारे ढूँढता है और पेज स्थिर होते ही फ़ोटो ले लेता है",
+     "एक बार में कई पेज, फिर हर पेज को क्रॉप करें, घुमाएँ, क्रम बदलें और साफ़ करें",
+     "दस्तावेज़, फीकी रसीदों, व्हाइटबोर्ड, ब्लैक-एंड-व्हाइट या रंगीन के लिए फ़िल्टर",
+     "फ़ोटो से PDF: फ़ोटो (JPG, PNG, WebP, HEIC), कई पेज वाली TIFF और PDF फ़ाइलें इंपोर्ट करें",
+     "पहचान पत्र: दोनों तरफ़ असली आकार में एक पेज पर, प्रिंट के लिए तैयार",
+     "किताब मोड: खुली किताब की एक फ़ोटो से दो पेज"
+    ]
+   },
+   {
+    "heading": "आपके फ़ोन पर टेक्स्ट पहचान (OCR)",
+    "items": [
+     "खोजने और कॉपी करने लायक टेक्स्ट वाला PDF, फ़ोन पर ही बना, बिना किसी सीमा के",
+     "लैटिन, सिरिलिक, अरबी और देवनागरी लिपियाँ पहले से शामिल; चीनी और जापानी Google Play से वैकल्पिक डाउनलोड",
+     "किसी भी स्कैन को उसके अंदर के किसी शब्द से ढूँढें",
+     "जिन शब्दों पर ऐप को भरोसा नहीं था, वे चिह्नित होते हैं, और आप कोई भी शब्द ठीक कर सकते हैं",
+     "अपने फ़ोन की आवाज़ में दस्तावेज़ ज़ोर से पढ़वाएँ"
+    ]
+   },
+   {
+    "heading": "फ़ाइलें जो स्वीकार होती हैं",
+    "items": [
+     "हर PDF, PDF/A-2 आर्काइव मानक का पालन करता है (पासवर्ड वाली कॉपियों को छोड़कर)",
+     "आकार में फ़िट करें: 200 KB, 1 MB, 2 MB या अपनी सीमा, अपलोड फ़ॉर्म के लिए",
+     "PDF, सिर्फ़ टेक्स्ट वाले PDF, सादे टेक्स्ट, JPG, Word (.docx) या Excel (.xlsx) में सेव करें",
+     "शेयर करें, किसी भी फ़ोल्डर में सेव करें, प्रिंट करें, या अपने मेल ऐप से सीधे नया स्कैन अटैच करें",
+     "PDF को जोड़ें, बाँटें, छोटा करें और उस पर पासवर्ड लगाएँ"
+    ]
+   },
+   {
+    "heading": "रसीद स्कैनर",
+    "items": [
+     "दुकान, तारीख, कुल राशि, मुद्रा और टैक्स फ़ोटो से या रसीद के QR कोड से पढ़े जाते हैं; आप हर फ़ील्ड ठीक कर सकते हैं",
+     "लंबी रसीदें कई फ़ोटो से, एक फ़ोटो में कई रसीदें",
+     "हर मुद्रा में महीने के हिसाब से कुल, CSV टेबल और PDF रिपोर्ट",
+     "रिटर्न और वारंटी रिमाइंडर, और एक टैप में उन्हें अपने कैलेंडर में जोड़ें"
+    ]
+   },
+   {
+    "heading": "साइन करें और भरें",
+    "items": [
+     "अपना हस्ताक्षर एक बार बनाएँ और किसी भी पेज पर लगाएँ",
+     "फ़ॉर्म में टाइप करें; आपकी सेव की गई जानकारी एक टैप में फ़ील्ड भर देती है",
+     "किसी दस्तावेज़ से टेम्पलेट बनाएँ और उससे नई भरी हुई कॉपियाँ बनाएँ"
+    ]
+   },
+   {
+    "heading": "सुरक्षित शेयर",
+    "items": [
+     "भेजने से पहले नंबर और कुछ भी और छिपाएँ; छिपाए गए हिस्से तस्वीर और टेक्स्ट दोनों से हटा दिए जाते हैं",
+     "कॉपी पर “कॉपी — … के लिए” का निशान लगाएँ"
+    ]
+   },
+   {
+    "heading": "आपकी फ़ाइलें, आपका नियंत्रण",
+    "items": [
+     "सब कुछ सिर्फ़ आपके फ़ोन पर Orizu के निजी स्टोरेज में रहता है",
+     "चाहें तो हर दस्तावेज़ अपने-आप आपके चुने हुए फ़ोल्डर में सेव हो",
+     "सब कुछ एक आर्काइव में एक्सपोर्ट करें और नए फ़ोन पर आर्काइव इंपोर्ट करें",
+     "फ़िंगरप्रिंट, चेहरे या स्क्रीन लॉक से ऐप लॉक",
+     "उपयोग आँकड़े और क्रैश रिपोर्ट तब तक बंद रहते हैं जब तक आप अनुमति न दें, और उनमें कभी आपकी फ़ाइलें या उनका टेक्स्ट नहीं होता"
+    ]
+   }
+  ],
+  "everyone": "सबके लिए बना: हल्की और गहरी थीम, बड़ा टेक्स्ट, TalkBack, कैमरे में बोलकर दिए जाने वाले संकेत, 10 भाषाएँ, जिनमें दाएँ से बाएँ लिखी जाने वाली अरबी भी है।",
+  "disclaimer": "पहचाना गया टेक्स्ट और रसीद की राशियाँ अपने-आप बनती हैं और उनमें गलतियाँ हो सकती हैं; भरोसा करने से पहले उन्हें जाँच लें।",
+  "screens_heading": "Orizu को देखें",
+  "screenshots": [
+   {
+    "file": "01-private.webp",
+    "alt": "Orizu होम स्क्रीन: स्कैन किए गए दस्तावेज़ और रसीदें आपके फ़ोन पर"
+   },
+   {
+    "file": "02-scan.webp",
+    "alt": "डॉक्यूमेंट स्कैनर: Orizu पेज के किनारे ढूँढकर स्कैन क्रॉप करता है"
+   },
+   {
+    "file": "03-search.webp",
+    "alt": "स्कैन के अंदर खोजें: OCR टेक्स्ट पहचान कोई भी शब्द ढूँढती है"
+   },
+   {
+    "file": "04-receipts.webp",
+    "alt": "रसीद स्कैनर: रसीद या उसके QR कोड से तारीख और कुल राशि, महीने का कुल"
+   },
+   {
+    "file": "05-safe.webp",
+    "alt": "सुरक्षित शेयर: नंबर छिपाएँ और PDF को कॉपी के रूप में चिह्नित करें"
+   },
+   {
+    "file": "06-sign.webp",
+    "alt": "PDF पर हस्ताक्षर: किसी भी पेज पर अपना हस्ताक्षर लगाएँ"
+   },
+   {
+    "file": "07-tools.webp",
+    "alt": "PDF टूल: जोड़ें, बाँटें, छोटा करें, पासवर्ड लगाएँ"
+   },
+   {
+    "file": "08-lock.webp",
+    "alt": "ऐप लॉक: फ़िंगरप्रिंट से Orizu खोलें"
+   }
+  ],
+  "crane_alt": "Orizu का काग़ज़ी सारस",
+  "cta": "Orizu: PDF डॉक्यूमेंट स्कैनर"
+ },
+ "ar": {
+  "title": "Orizu: ماسح ضوئي للمستندات PDF وماسح الإيصالات",
+  "description": "ماسح ضوئي للمستندات على أندرويد: امسح المستندات والإيصالات إلى PDF، وحوّل الصور إلى PDF، وتعرّف على النص OCR دون إنترنت. بلا حساب ولا إعلانات.",
+  "h1_sub": "ماسح ضوئي للمستندات PDF وماسح الإيصالات",
+  "lead": "ماسح الإيصالات وتحويل الصور إلى PDF والتعرّف على النص OCR. بلا إنترنت ولا حساب.",
+  "promise": "ملفاتك لا تغادر هاتفك أبدًا.",
+  "intro": "Orizu ماسح ضوئي للمستندات وملفات PDF على هاتفك: امسح الورق والإيصالات والصور إلى ملفات PDF واضحة يمكنك البحث فيها، مع التعرّف على النص (OCR) دون إنترنت. تبقى مستنداتك الممسوحة ونصوصها وإيصالاتك على هاتفك: بلا حساب ولا إعلانات ولا علامات مائية ولا سحابة ولا اشتراك.",
+  "features_heading": "ماذا يفعل Orizu",
+  "sections": [
+   {
+    "heading": "يعمل دون إنترنت",
+    "items": [
+     "امسح ضوئيًا وتعرّف على النص وابحث واحفظ الملفات حتى في وضع الطيران: في الطائرة أو المترو أو في الخارج دون تجوال",
+     "الإيصالات والتوقيعات والنماذج وكل صيغ الملفات تعمل دون أي شبكة",
+     "مناسب للمكاتب التي لا يُسمح فيها بالشبكة",
+     "استثناءات: تُنزَّل الصينية واليابانية مرة واحدة من Google Play؛ وبعض أصوات القراءة بصوت عالٍ تُنزَّل مرة واحدة من إعدادات الهاتف؛ والتحديثات والإحصاءات الاختيارية تستخدم الشبكة"
+    ]
+   },
+   {
+    "heading": "مسح المستندات ضوئيًا ببضع نقرات",
+    "items": [
+     "تعثر الكاميرا على حواف الصفحة وتلتقط الصورة حين تثبت الصفحة",
+     "عدة صفحات دفعة واحدة، ثم قصّ كل صفحة وتدويرها وترتيبها وتنظيفها",
+     "فلاتر للمستندات والإيصالات الباهتة والسبورات والأبيض والأسود أو الألوان",
+     "تحويل الصور إلى PDF: استيراد الصور (JPG وPNG وWebP وHEIC) وملفات TIFF متعددة الصفحات وملفات PDF",
+     "بطاقات الهوية: الوجهان في صفحة واحدة بالحجم الحقيقي، جاهزة للطباعة",
+     "وضع الكتاب: صفحتان من لقطة واحدة لكتاب مفتوح"
+    ]
+   },
+   {
+    "heading": "التعرّف على النص (OCR) على هاتفك",
+    "items": [
+     "ملف PDF بنص قابل للبحث والنسخ، يُنشأ على الهاتف نفسه، بلا حدود",
+     "الكتابة اللاتينية والسيريلية والعربية والديفاناغارية (الهندية) مدمجة؛ الصينية واليابانية تنزيل اختياري من Google Play",
+     "اعثر على أي مستند ممسوح بكلمة موجودة فيه",
+     "تُميَّز الكلمات التي لم يكن التطبيق متأكدًا منها، ويمكنك تصحيح أي كلمة",
+     "القراءة بصوت عالٍ: يقرأ هاتفك المستند بصوته المدمج"
+    ]
+   },
+   {
+    "heading": "ملفات تُقبل",
+    "items": [
+     "كل ملف PDF يتبع معيار الأرشفة PDF/A-2، عدا النسخ المحمية بكلمة مرور",
+     "ملاءمة الحجم: 200 KB أو 1 MB أو 2 MB أو حدّ تختاره، لنماذج الرفع",
+     "الحفظ بصيغة PDF أو PDF نص فقط أو نص عادي أو JPG أو Word (.docx) أو Excel (.xlsx)",
+     "شارك واحفظ في أي مجلد واطبع، أو أرفق مستندًا ممسوحًا جديدًا مباشرة من تطبيق البريد",
+     "دمج ملف PDF وتقسيمه وتصغير حجمه وإضافة كلمة مرور إليه"
+    ]
+   },
+   {
+    "heading": "ماسح الإيصالات",
+    "items": [
+     "المتجر والتاريخ والإجمالي والعملة والضريبة تُقرأ من الصورة أو من رمز QR في الإيصال، ويمكنك تصحيح كل حقل",
+     "إيصالات طويلة من عدة لقطات، وعدة إيصالات في صورة واحدة",
+     "إجماليات شهرية لكل عملة، وجدول CSV وتقرير PDF",
+     "تذكيرات الإرجاع والضمان، وإضافتها إلى التقويم بنقرة واحدة"
+    ]
+   },
+   {
+    "heading": "التوقيع وملء النماذج",
+    "items": [
+     "ارسم توقيعك مرة واحدة وضعه على أي صفحة",
+     "اكتب في النماذج؛ وتملأ بياناتك المحفوظة الحقول بنقرة واحدة",
+     "أنشئ قالبًا من مستند وأنشئ منه نسخًا جديدة مملوءة"
+    ]
+   },
+   {
+    "heading": "مشاركة آمنة",
+    "items": [
+     "أخفِ الأرقام وأي شيء آخر قبل الإرسال؛ تُزال الأجزاء المخفية من الصورة ومن النص",
+     "ضع على النسخة علامة «نسخة — لـ …»"
+    ]
+   },
+   {
+    "heading": "ملفاتك تحت سيطرتك",
+    "items": [
+     "يُخزَّن كل شيء فقط في مساحة Orizu الخاصة على هاتفك",
+     "حفظ تلقائي في مجلد تختاره لكل مستند، إن أردت",
+     "تصدير الكل في أرشيف واحد، ثم استيراد أرشيف على هاتف جديد",
+     "قفل التطبيق ببصمة الإصبع أو الوجه أو قفل الشاشة",
+     "إحصاءات الاستخدام وتقارير الأعطال متوقفة حتى تسمح بها، ولا تتضمن أبدًا ملفاتك أو نصوصها"
+    ]
+   }
+  ],
+  "everyone": "مصمَّم للجميع: سمة فاتحة وداكنة، ونص كبير، وTalkBack، وتلميحات منطوقة في الكاميرا، و10 لغات منها العربية من اليمين إلى اليسار.",
+  "disclaimer": "النص المتعرَّف عليه ومبالغ الإيصالات تُستخرج تلقائيًا وقد تحتوي على أخطاء؛ يُرجى التحقق منها قبل الاعتماد عليها.",
+  "screens_heading": "تعرّف على Orizu",
+  "screenshots": [
+   {
+    "file": "01-private.webp",
+    "alt": "الشاشة الرئيسية في Orizu: المستندات والإيصالات الممسوحة محفوظة على هاتفك"
+   },
+   {
+    "file": "02-scan.webp",
+    "alt": "ماسح المستندات: يعثر Orizu على حواف الصفحة ويقصّها"
+   },
+   {
+    "file": "03-search.webp",
+    "alt": "البحث داخل المستندات الممسوحة: التعرّف على النص OCR يجد أي كلمة"
+   },
+   {
+    "file": "04-receipts.webp",
+    "alt": "ماسح الإيصالات: التاريخ والإجمالي من الإيصال أو رمز QR، وإجماليات شهرية"
+   },
+   {
+    "file": "05-safe.webp",
+    "alt": "مشاركة آمنة: أخفِ الأرقام وضع علامة نسخة على ملف PDF"
+   },
+   {
+    "file": "06-sign.webp",
+    "alt": "توقيع PDF: ضع توقيعك على أي صفحة"
+   },
+   {
+    "file": "07-tools.webp",
+    "alt": "أدوات PDF: دمج وتقسيم وتصغير وكلمة مرور"
+   },
+   {
+    "file": "08-lock.webp",
+    "alt": "قفل التطبيق: افتح Orizu ببصمة الإصبع"
+   }
+  ],
+  "crane_alt": "طائر الكركي الورقي من Orizu",
+  "cta": "Orizu: ماسح ضوئي PDF للمستندات"
+ },
+ "pt-br": {
+  "title": "Orizu: scanner de documentos PDF e scanner de recibos",
+  "description": "Scanner de documentos para Android: escaneie documentos e recibos em PDF, fotos em PDF e reconhecimento de texto (OCR) offline. Sem conta e sem anúncios.",
+  "h1_sub": "Scanner de documentos PDF e scanner de recibos",
+  "lead": "Scanner PDF e de recibos: escaneie documentos e fotos em PDF com OCR, offline.",
+  "promise": "Seus arquivos nunca saem do seu celular.",
+  "intro": "O Orizu é um scanner de documentos e scanner PDF no seu celular: digitalize papel, recibos e fotos em arquivos PDF nítidos e pesquisáveis, com reconhecimento de texto (OCR) sem internet. Suas digitalizações, o texto delas e seus recibos ficam no seu celular: sem conta, sem anúncios, sem marca d’água, sem nuvem e sem assinatura.",
+  "features_heading": "O que o Orizu faz",
+  "sections": [
+   {
+    "heading": "Funciona sem internet",
+    "items": [
+     "Digitalize, reconheça texto, pesquise e salve arquivos até no modo avião: no avião, no metrô ou no exterior sem roaming",
+     "Recibos, assinaturas, formulários e todos os formatos de arquivo funcionam sem rede",
+     "Ideal para escritórios onde a rede não é permitida",
+     "Exceções: chinês e japonês são baixados uma vez do Google Play; algumas vozes de leitura em voz alta são baixadas uma vez nas configurações do celular; atualizações e estatísticas opcionais usam a rede"
+    ]
+   },
+   {
+    "heading": "Digitalize documentos em poucos toques",
+    "items": [
+     "A câmera encontra as bordas da página e tira a foto quando a página está parada",
+     "Várias páginas de uma vez; depois recorte, gire, reordene e limpe cada página",
+     "Filtros para documentos, recibos desbotados, quadros brancos, preto e branco ou cor",
+     "Foto para PDF: importe fotos (JPG, PNG, WebP, HEIC), TIFF de várias páginas e arquivos PDF",
+     "Documentos de identidade: frente e verso em uma página no tamanho real, prontos para imprimir",
+     "Modo Livro: duas páginas com uma foto de um livro aberto"
+    ]
+   },
+   {
+    "heading": "Reconhecimento de texto (OCR) no seu celular",
+    "items": [
+     "PDF com texto pesquisável e copiável, feito no próprio celular, sem limites",
+     "Escritas latina, cirílica, árabe e devanágari (hindi) incluídas; chinês e japonês como download opcional do Google Play",
+     "Encontre qualquer digitalização por uma palavra dentro dela",
+     "Palavras sobre as quais o app não tinha certeza ficam marcadas, e você pode corrigir qualquer palavra",
+     "Ouça um documento lido em voz alta com a própria voz do seu celular"
+    ]
+   },
+   {
+    "heading": "Arquivos que são aceitos",
+    "items": [
+     "Todo PDF segue o padrão de arquivamento PDF/A-2, exceto cópias protegidas por senha",
+     "Ajustar ao tamanho: 200 KB, 1 MB, 2 MB ou seu próprio limite, para formulários de envio",
+     "Salve como PDF, PDF só texto, texto simples, JPG, Word (.docx) ou Excel (.xlsx)",
+     "Compartilhe, salve em qualquer pasta, imprima ou anexe uma digitalização nova direto do seu app de e-mail",
+     "Junte, divida, diminua e coloque senha em um PDF"
+    ]
+   },
+   {
+    "heading": "Scanner de recibos",
+    "items": [
+     "Loja, data, total, moeda e imposto lidos da foto ou do QR code do recibo; você pode corrigir cada campo",
+     "Recibos longos em várias fotos, vários recibos em uma foto",
+     "Totais por mês em cada moeda, tabela CSV e relatório em PDF",
+     "Lembretes de devolução e garantia, e um toque para adicioná-los à sua agenda"
+    ]
+   },
+   {
+    "heading": "Assine e preencha",
+    "items": [
+     "Desenhe sua assinatura uma vez e coloque-a em qualquer página",
+     "Digite em formulários; seus dados salvos preenchem os campos com um toque",
+     "Crie um modelo a partir de um documento e gere novas cópias preenchidas"
+    ]
+   },
+   {
+    "heading": "Compartilhar com segurança",
+    "items": [
+     "Cubra números e qualquer outra coisa antes de enviar; as partes cobertas são removidas da imagem e do texto",
+     "Marque uma cópia com “CÓPIA — para …”"
+    ]
+   },
+   {
+    "heading": "Seus arquivos, seu controle",
+    "items": [
+     "Tudo fica guardado só no armazenamento privado do Orizu no seu celular",
+     "Se quiser, salve cada documento automaticamente na pasta que você escolher",
+     "Exportar tudo em um único arquivo e importá-lo em um celular novo",
+     "Bloqueio do app com sua digital, seu rosto ou o bloqueio de tela",
+     "Estatísticas de uso e relatórios de falhas ficam desligados até você permitir, e nunca incluem seus arquivos nem o texto deles"
+    ]
+   }
+  ],
+  "everyone": "Feito para todos: tema claro e escuro, texto grande, TalkBack, dicas faladas na câmera e 10 idiomas, incluindo o árabe, da direita para a esquerda.",
+  "disclaimer": "O texto reconhecido e os valores dos recibos são gerados automaticamente e podem conter erros; confira antes de confiar neles.",
+  "screens_heading": "Veja o Orizu",
+  "screenshots": [
+   {
+    "file": "01-private.webp",
+    "alt": "Tela inicial do Orizu: documentos e recibos digitalizados guardados no seu celular"
+   },
+   {
+    "file": "02-scan.webp",
+    "alt": "Scanner de documentos: o Orizu encontra as bordas da página e recorta"
+   },
+   {
+    "file": "03-search.webp",
+    "alt": "Pesquise dentro das digitalizações: o OCR encontra qualquer palavra"
+   },
+   {
+    "file": "04-receipts.webp",
+    "alt": "Scanner de recibos: data e total do recibo ou do QR code, totais por mês"
+   },
+   {
+    "file": "05-safe.webp",
+    "alt": "Compartilhar com segurança: cubra números e marque o PDF como cópia"
+   },
+   {
+    "file": "06-sign.webp",
+    "alt": "Assinar PDF: coloque sua assinatura em qualquer página"
+   },
+   {
+    "file": "07-tools.webp",
+    "alt": "Ferramentas de PDF: juntar, dividir, diminuir e colocar senha"
+   },
+   {
+    "file": "08-lock.webp",
+    "alt": "Bloqueio do app: abra o Orizu com sua digital"
+   }
+  ],
+  "crane_alt": "A garça de papel do Orizu",
+  "cta": "Orizu: scanner de documentos"
+ },
+ "ru": {
+  "title": "Orizu: сканер документов в PDF и сканер чеков",
+  "description": "Сканер документов для Android: сканируйте документы и чеки в PDF, фото в PDF, распознавание текста (OCR) без интернета. Без аккаунта, рекламы и водяных знаков.",
+  "h1_sub": "PDF-сканер документов и сканер чеков",
+  "lead": "Сканер чеков, фото в PDF и распознавание текста (OCR). Без интернета.",
+  "promise": "Ваши файлы никогда не покидают телефон.",
+  "intro": "Orizu — сканер документов и PDF-сканер на вашем телефоне: сканируйте бумаги, чеки и фото в аккуратные PDF-файлы с поиском по тексту; распознавание текста (OCR) работает без интернета. Ваши сканы, их текст и ваши чеки остаются на телефоне: без аккаунта, рекламы, водяных знаков, облака и подписки.",
+  "features_heading": "Что умеет Orizu",
+  "sections": [
+   {
+    "heading": "Работает без интернета",
+    "items": [
+     "Сканирование, распознавание текста, поиск и сохранение файлов — даже в режиме полёта: в самолёте, в метро, за границей без роуминга",
+     "Чеки, подпись, анкеты и все форматы файлов работают совсем без сети",
+     "Подходит для офисов, где сеть запрещена",
+     "Исключения: китайский и японский один раз скачиваются из Google Play; некоторые голоса для чтения вслух один раз скачиваются в настройках телефона; обновления и необязательная статистика используют сеть"
+    ]
+   },
+   {
+    "heading": "Сканировать документы в пару нажатий",
+    "items": [
+     "Камера находит края страницы и снимает, когда страница не дрожит",
+     "Несколько страниц подряд, затем обрезка, поворот, порядок и очистка каждой страницы",
+     "Фильтры для документов, выцветших чеков, досок, ч/б или цвета",
+     "Фото в PDF: импорт фото (JPG, PNG, WebP, HEIC), многостраничных TIFF и PDF-файлов",
+     "Удостоверения: обе стороны на одной странице в натуральную величину, готовые к печати",
+     "Режим «Книга»: две страницы с одного снимка открытой книги"
+    ]
+   },
+   {
+    "heading": "Распознавание текста (OCR) на телефоне",
+    "items": [
+     "PDF с текстом, который можно искать и копировать, — создаётся на самом телефоне, без ограничений",
+     "Латиница, кириллица, арабское письмо и деванагари (хинди) встроены; китайский и японский — по желанию, загрузкой из Google Play",
+     "Любой скан находится по слову внутри него",
+     "Слова, в которых приложение не уверено, отмечены, и любое слово можно исправить",
+     "«Читать вслух»: документ читается голосом вашего телефона"
+    ]
+   },
+   {
+    "heading": "Файлы, которые примут",
+    "items": [
+     "Каждый PDF соответствует архивному стандарту PDF/A-2, кроме копий с паролем",
+     "«Уложиться в размер»: 200 КБ, 1 МБ, 2 МБ или свой предел — для форм загрузки",
+     "Сохранение в PDF, PDF только с текстом, простой текст, JPG, Word (.docx) или Excel (.xlsx)",
+     "Отправка, сохранение в любую папку, печать или свежий скан прямо из почтового приложения",
+     "Объединить, разделить, сделать меньше и поставить пароль на PDF"
+    ]
+   },
+   {
+    "heading": "Сканер чеков",
+    "items": [
+     "Магазин, дата, сумма, валюта и налог считываются с фото или с QR-кода чека; любое поле можно исправить",
+     "Длинные чеки из нескольких снимков, несколько чеков на одном фото",
+     "Итоги по месяцам в каждой валюте, таблица CSV и отчёт в PDF",
+     "Напоминания о возврате и гарантии и добавление их в календарь одним нажатием"
+    ]
+   },
+   {
+    "heading": "Подпись и заполнение",
+    "items": [
+     "Нарисуйте подпись один раз и ставьте её на любую страницу",
+     "Печатайте прямо в формах; сохранённые данные заполняют поля одним нажатием",
+     "Сделайте шаблон из документа и создавайте новые заполненные копии"
+    ]
+   },
+   {
+    "heading": "Отправить безопасно",
+    "items": [
+     "Закройте номера и всё остальное перед отправкой; закрытые части удаляются и из картинки, и из текста",
+     "Отметка «КОПИЯ — для …» на копии"
+    ]
+   },
+   {
+    "heading": "Ваши файлы под вашим контролем",
+    "items": [
+     "Всё хранится только в личном хранилище Orizu на вашем телефоне",
+     "Автосохранение в папку по вашему выбору — если хотите",
+     "Экспорт всего в один архив и импорт архива на новом телефоне",
+     "Блокировка приложения отпечатком пальца, лицом или блокировкой экрана",
+     "Статистика и отчёты о сбоях выключены, пока вы их не разрешите, и никогда не содержат ваших файлов и их текста"
+    ]
+   }
+  ],
+  "everyone": "Для всех: светлая и тёмная тема, крупный текст, TalkBack, голосовые подсказки в камере, 10 языков, включая арабский с письмом справа налево.",
+  "disclaimer": "Распознанный текст и суммы чеков получены автоматически и могут содержать ошибки; проверьте их, прежде чем на них полагаться.",
+  "screens_heading": "Как выглядит Orizu",
+  "screenshots": [
+   {
+    "file": "01-private.webp",
+    "alt": "Главный экран Orizu: отсканированные документы и чеки хранятся на телефоне"
+   },
+   {
+    "file": "02-scan.webp",
+    "alt": "Сканер документов: Orizu находит края страницы и обрезает скан"
+   },
+   {
+    "file": "03-search.webp",
+    "alt": "Поиск внутри сканов: распознавание текста (OCR) находит любое слово"
+   },
+   {
+    "file": "04-receipts.webp",
+    "alt": "Сканер чеков: дата и сумма с чека или его QR-кода, итоги за месяц"
+   },
+   {
+    "file": "05-safe.webp",
+    "alt": "Отправить безопасно: закрыть номера и отметить PDF как копию"
+   },
+   {
+    "file": "06-sign.webp",
+    "alt": "Подписать PDF: подпись на любой странице"
+   },
+   {
+    "file": "07-tools.webp",
+    "alt": "Инструменты PDF: объединить, разделить, уменьшить, поставить пароль"
+   },
+   {
+    "file": "08-lock.webp",
+    "alt": "Блокировка приложения: Orizu открывается отпечатком пальца"
+   }
+  ],
+  "crane_alt": "Бумажный журавлик Orizu",
+  "cta": "Orizu: PDF-сканер документов"
+ },
+ "ja": {
+  "title": "Orizu：PDFスキャナー・書類スキャン・レシート・文字認識",
+  "description": "Android の書類スキャナー。書類やレシートをスキャンして PDF に、写真を PDF に変換、OCR 文字認識はネット不要。アカウント不要、広告なし、透かしなし。",
+  "h1_sub": "PDFスキャナー・レシートスキャン・文字認識",
+  "lead": "書類やレシートをスキャンしてPDFに。写真もPDFに変換、OCR文字認識。ネット不要。",
+  "promise": "あなたのファイルは、スマホの外に出ません。",
+  "intro": "Orizu は、スマホで使える書類スキャナー・PDF スキャナーです。紙の書類、レシート、写真をスキャンして、検索できるきれいな PDF に。OCR 文字認識はネット不要です。スキャンした書類、その文字、レシートはスマホの中だけに残ります。アカウント不要、広告なし、透かしなし、クラウドなし、サブスクリプションなし。",
+  "features_heading": "Orizu でできること",
+  "sections": [
+   {
+    "heading": "インターネットなしで使える",
+    "items": [
+     "機内モードでも、スキャン、文字認識、検索、ファイル保存ができます。飛行機の中、地下鉄、ローミングなしの海外でも",
+     "レシート、署名、フォーム、すべてのファイル形式がネットワークなしで動きます",
+     "ネットワークが使えないオフィスにも",
+     "例外：中国語と日本語は Google Play から一度だけダウンロード。読み上げの音声によってはスマホの設定で一度ダウンロードが必要。アップデートと任意の統計はネットワークを使います"
+    ]
+   },
+   {
+    "heading": "数回のタップで書類をスキャン",
+    "items": [
+     "カメラがページの端を見つけ、ページが止まったら自動で撮影",
+     "複数ページをまとめて撮影し、各ページを切り抜き・回転・並べ替え・補正",
+     "書類、色あせたレシート、ホワイトボード、白黒、カラー向けのフィルター",
+     "写真を PDF に：写真（JPG、PNG、WebP、HEIC）、複数ページの TIFF、PDF ファイルを読み込み",
+     "身分証：表と裏を実寸で 1 ページにまとめ、そのまま印刷できます",
+     "本モード：開いた本を 1 回撮るだけで 2 ページに"
+    ]
+   },
+   {
+    "heading": "スマホの中で文字認識（OCR）",
+    "items": [
+     "検索もコピーもできる文字付き PDF を、スマホだけで回数制限なく作成",
+     "ラテン文字、キリル文字、アラビア文字、デーヴァナーガリー（ヒンディー語）を内蔵。中国語と日本語は Google Play から任意でダウンロード",
+     "中の言葉で、どのスキャンも見つかります",
+     "アプリが自信のない言葉には印が付き、どの言葉も修正できます",
+     "スマホの音声で書類を読み上げ"
+    ]
+   },
+   {
+    "heading": "受け付けてもらえるファイル",
+    "items": [
+     "すべての PDF がアーカイブ規格 PDF/A-2 に準拠（パスワード付きのコピーを除く）",
+     "サイズに収める：200 KB、1 MB、2 MB、または好きな上限に。アップロードフォーム向け",
+     "PDF、テキストのみの PDF、プレーンテキスト、JPG、Word（.docx）、Excel（.xlsx）で保存",
+     "共有、好きなフォルダへの保存、印刷、メールアプリから撮りたてのスキャンを直接添付",
+     "PDF の結合・分割・サイズの縮小（小さくする）・パスワード設定"
+    ]
+   },
+   {
+    "heading": "レシートスキャン",
+    "items": [
+     "店名、日付、合計、通貨、税額を写真やレシートの QR コードから読み取り。どの項目も修正できます",
+     "長いレシートは数回に分けて撮影、1 枚の写真に複数のレシートも OK",
+     "通貨ごとの月別合計、CSV の表、PDF レポート",
+     "返品・保証のリマインダー。ワンタップでカレンダーに追加"
+    ]
+   },
+   {
+    "heading": "署名と記入",
+    "items": [
+     "署名は一度描けば、どのページにも配置できます",
+     "フォームに直接入力。保存した情報をワンタップで記入",
+     "書類からテンプレートを作成し、記入済みの新しいコピーを作成"
+    ]
+   },
+   {
+    "heading": "安全に共有",
+    "items": [
+     "送る前に番号などを隠せます。隠した部分は画像からも文字からも削除されます",
+     "コピーに「コピー — 用途：…」と記す"
+    ]
+   },
+   {
+    "heading": "あなたのファイルは、あなたの手元に",
+    "items": [
+     "すべてスマホ内の Orizu 専用の非公開ストレージだけに保存",
+     "お好みで、すべての書類を選んだフォルダに自動保存",
+     "「すべて書き出す」で 1 つのアーカイブにまとめ、新しいスマホで「アーカイブを読み込む」",
+     "指紋、顔、画面ロックによるアプリのロック",
+     "利用統計とクラッシュレポートは、あなたが許可するまでオフ。ファイルや文字が含まれることはありません"
+    ]
+   }
+  ],
+  "everyone": "誰でも使いやすく：ライト／ダークテーマ、大きな文字、TalkBack、カメラの音声ガイド、右から左に書くアラビア語を含む 10 言語に対応。",
+  "disclaimer": "認識した文字やレシートの金額は自動で作られるため、誤りを含むことがあります。使う前に確認してください。",
+  "screens_heading": "Orizu の画面",
+  "screenshots": [
+   {
+    "file": "01-private.webp",
+    "alt": "Orizu のホーム画面：スキャンした書類とレシートはスマホの中に保存"
+   },
+   {
+    "file": "02-scan.webp",
+    "alt": "書類スキャナー：Orizu がページの端を見つけて切り抜き"
+   },
+   {
+    "file": "03-search.webp",
+    "alt": "スキャンの中を検索：OCR 文字認識でどの言葉も見つかる"
+   },
+   {
+    "file": "04-receipts.webp",
+    "alt": "レシートスキャン：レシートや QR コードから日付と合計、月別合計"
+   },
+   {
+    "file": "05-safe.webp",
+    "alt": "安全に共有：番号を隠して PDF にコピーの印"
+   },
+   {
+    "file": "06-sign.webp",
+    "alt": "PDF に署名：どのページにも署名を配置"
+   },
+   {
+    "file": "07-tools.webp",
+    "alt": "PDF ツール：結合、分割、縮小、パスワード"
+   },
+   {
+    "file": "08-lock.webp",
+    "alt": "アプリのロック：指紋で Orizu を開く"
+   }
+  ],
+  "crane_alt": "Orizu の折り鶴",
+  "cta": "Orizu：PDFスキャナー＆文字認識"
+ },
+ "de": {
+  "title": "Orizu: PDF-Dokumentenscanner und Belege scannen",
+  "description": "Dokumentenscanner für Android: Dokumente und Belege als PDF scannen, Foto in PDF, Texterkennung (OCR) auch offline. Ohne Konto, Werbung und Wasserzeichen.",
+  "h1_sub": "PDF-Dokumentenscanner und Belegscanner",
+  "lead": "Belege scannen, Foto in PDF und Texterkennung (OCR) – offline, ohne Konto.",
+  "promise": "Deine Dateien verlassen nie dein Handy.",
+  "intro": "Orizu ist ein Dokumentenscanner und PDF-Scanner für dein Handy: Scanne Papier, Belege und Fotos in saubere, durchsuchbare PDF-Dateien, mit Texterkennung (OCR) auch offline. Deine Scans, ihr Text und deine Belege bleiben auf deinem Handy: kein Konto, keine Werbung, keine Wasserzeichen, keine Cloud und kein Abo.",
+  "features_heading": "Was Orizu kann",
+  "sections": [
+   {
+    "heading": "Funktioniert ohne Internet",
+    "items": [
+     "Scannen, Text erkennen, suchen und Dateien speichern – sogar im Flugmodus: im Flugzeug, in der U-Bahn, im Ausland ohne Roaming",
+     "Belege, Unterschriften, Formulare und alle Dateiformate funktionieren ganz ohne Netz",
+     "Passend für Büros, in denen kein Netz erlaubt ist",
+     "Ausnahmen: Chinesisch und Japanisch werden einmal aus Google Play geladen; manche Vorlesestimmen lädst du einmal in den Handy-Einstellungen; Updates und optionale Statistiken nutzen das Netz"
+    ]
+   },
+   {
+    "heading": "Dokumente mit wenigen Fingertipps scannen",
+    "items": [
+     "Die Kamera findet die Seitenränder und löst aus, sobald die Seite ruhig ist",
+     "Mehrere Seiten am Stück, danach jede Seite zuschneiden, drehen, umsortieren und säubern",
+     "Filter für Dokumente, verblasste Belege, Whiteboards, Schwarzweiß oder Farbe",
+     "Foto in PDF: Importiere Fotos (JPG, PNG, WebP, HEIC), mehrseitige TIFFs und PDF-Dateien",
+     "Ausweise: beide Seiten in Originalgröße auf einer Seite, fertig zum Drucken",
+     "Buchmodus: zwei Seiten aus einem Foto eines aufgeschlagenen Buchs"
+    ]
+   },
+   {
+    "heading": "Texterkennung (OCR) auf deinem Handy",
+    "items": [
+     "PDF mit durchsuchbarem, kopierbarem Text, erstellt auf dem Handy selbst, ohne Limits",
+     "Lateinische, kyrillische und arabische Schrift sowie Devanagari (Hindi) eingebaut; Chinesisch und Japanisch als optionaler Download aus Google Play",
+     "Finde jeden Scan über ein Wort darin",
+     "Wörter, bei denen die App unsicher war, sind markiert, und du kannst jedes Wort korrigieren",
+     "Lass dir ein Dokument mit der Stimme deines Handys vorlesen"
+    ]
+   },
+   {
+    "heading": "Dateien, die angenommen werden",
+    "items": [
+     "Jedes PDF folgt dem Archivstandard PDF/A-2, außer Kopien mit Passwort",
+     "Auf Größe bringen: 200 KB, 1 MB, 2 MB oder dein eigenes Limit, für Upload-Formulare",
+     "Speichern als PDF, PDF nur mit Text, reiner Text, JPG, Word (.docx) oder Excel (.xlsx)",
+     "Teilen, in einem beliebigen Ordner speichern, drucken oder einen frischen Scan direkt aus deiner Mail-App anhängen",
+     "PDFs zusammenfügen, aufteilen, verkleinern und mit einem Passwort schützen"
+    ]
+   },
+   {
+    "heading": "Belege scannen",
+    "items": [
+     "Geschäft, Datum, Summe, Währung und Steuer werden aus dem Foto oder dem QR-Code des Belegs gelesen; jedes Feld kannst du korrigieren",
+     "Lange Belege aus mehreren Fotos, mehrere Belege auf einem Foto",
+     "Summen pro Monat in jeder Währung, CSV-Tabelle und PDF-Bericht",
+     "Erinnerungen an Rückgabe und Garantie – mit einem Fingertipp in deinen Kalender"
+    ]
+   },
+   {
+    "heading": "Unterschreiben und ausfüllen",
+    "items": [
+     "Zeichne deine Unterschrift einmal und setze sie auf jede Seite",
+     "Tippe direkt in Formulare; deine gespeicherten Angaben füllen Felder mit einem Fingertipp",
+     "Mach aus einem Dokument eine Vorlage und erstelle neue ausgefüllte Kopien"
+    ]
+   },
+   {
+    "heading": "Sicher teilen",
+    "items": [
+     "Decke vor dem Senden Nummern und alles andere ab; abgedeckte Stellen werden aus Bild und Text entfernt",
+     "Markiere eine Kopie mit „KOPIE — für …“"
+    ]
+   },
+   {
+    "heading": "Deine Dateien, deine Kontrolle",
+    "items": [
+     "Alles liegt nur im privaten Speicher von Orizu auf deinem Handy",
+     "Auf Wunsch jedes Dokument automatisch in einem Ordner deiner Wahl speichern",
+     "Alles exportieren in ein Archiv und auf dem neuen Handy das Archiv importieren",
+     "App-Sperre mit Fingerabdruck, Gesicht oder Displaysperre",
+     "Nutzungsstatistik und Absturzberichte sind aus, bis du sie erlaubst, und enthalten nie deine Dateien oder deren Text"
+    ]
+   }
+  ],
+  "everyone": "Für alle gemacht: helles und dunkles Design, große Schrift, TalkBack, gesprochene Hinweise in der Kamera, 10 Sprachen, darunter Arabisch von rechts nach links.",
+  "disclaimer": "Erkannter Text und Belegbeträge entstehen automatisch und können Fehler enthalten; prüfe sie, bevor du dich darauf verlässt.",
+  "screens_heading": "So sieht Orizu aus",
+  "screenshots": [
+   {
+    "file": "01-private.webp",
+    "alt": "Startseite von Orizu: gescannte Dokumente und Belege bleiben auf dem Handy"
+   },
+   {
+    "file": "02-scan.webp",
+    "alt": "Dokumentenscanner: Orizu findet die Seitenränder und schneidet zu"
+   },
+   {
+    "file": "03-search.webp",
+    "alt": "In Scans suchen: Texterkennung (OCR) findet jedes Wort"
+   },
+   {
+    "file": "04-receipts.webp",
+    "alt": "Belege scannen: Datum und Summe aus dem Beleg oder seinem QR-Code, Monatssummen"
+   },
+   {
+    "file": "05-safe.webp",
+    "alt": "Sicher teilen: Nummern abdecken und PDF als Kopie markieren"
+   },
+   {
+    "file": "06-sign.webp",
+    "alt": "PDF unterschreiben: Unterschrift auf jede Seite setzen"
+   },
+   {
+    "file": "07-tools.webp",
+    "alt": "PDF-Werkzeuge: zusammenfügen, aufteilen, verkleinern, Passwort"
+   },
+   {
+    "file": "08-lock.webp",
+    "alt": "App-Sperre: Orizu mit Fingerabdruck öffnen"
+   }
+  ],
+  "crane_alt": "Der Papierkranich von Orizu",
+  "cta": "Orizu: PDF-Dokumentenscanner"
+ },
+ "fr": {
+  "title": "Orizu : scanner de documents PDF et scanner de reçus",
+  "description": "Scanner de documents pour Android : numérisez documents et reçus en PDF, photo en PDF, reconnaissance de texte (OCR) hors ligne. Sans compte ni publicité.",
+  "h1_sub": "Scanner de documents PDF et scanner de reçus",
+  "lead": "Scanner PDF et de reçus : numérisez documents et photos en PDF, OCR hors ligne.",
+  "promise": "Vos fichiers ne quittent jamais votre téléphone.",
+  "intro": "Orizu est un scanner de documents et un scanner PDF : numérisez papier, reçus et photos en PDF nets et recherchables, avec OCR hors ligne. Vos scans, leur texte et vos reçus restent sur votre téléphone : sans compte, sans publicité, sans filigrane, sans cloud et sans abonnement.",
+  "features_heading": "Ce que fait Orizu",
+  "sections": [
+   {
+    "heading": "Fonctionne sans internet",
+    "items": [
+     "Scannez, reconnaissez le texte, cherchez et enregistrez même en mode avion : dans l’avion, le métro, à l’étranger sans itinérance",
+     "Reçus, signatures, formulaires et tous les formats de fichier fonctionnent sans aucun réseau",
+     "Adapté aux bureaux où le réseau est interdit",
+     "Exceptions : chinois et japonais à télécharger une fois depuis Google Play ; certaines voix de lecture à voix haute, une fois dans les réglages du téléphone ; mises à jour et statistiques facultatives via le réseau"
+    ]
+   },
+   {
+    "heading": "Scannez vos documents en quelques gestes",
+    "items": [
+     "L’appareil photo détecte les bords de la page et déclenche quand la page est stable",
+     "Plusieurs pages d’affilée, puis recadrez, faites pivoter, réordonnez et nettoyez chaque page",
+     "Filtres pour documents, reçus pâlis, tableaux blancs, noir et blanc ou couleur",
+     "Photo en PDF : importez des photos (JPG, PNG, WebP, HEIC), des TIFF multipages et des fichiers PDF",
+     "Cartes d’identité : recto et verso sur une page à taille réelle, prêts à imprimer",
+     "Mode Livre : deux pages à partir d’une seule photo d’un livre ouvert"
+    ]
+   },
+   {
+    "heading": "Reconnaissance de texte (OCR) sur votre téléphone",
+    "items": [
+     "PDF avec texte recherchable et copiable, créé sur le téléphone lui-même, sans limite",
+     "Écritures latine, cyrillique, arabe et devanagari (hindi) intégrées ; chinois et japonais en téléchargement facultatif depuis Google Play",
+     "Retrouvez n’importe quel scan grâce à un mot qu’il contient",
+     "Les mots incertains sont signalés et vous pouvez corriger n’importe quel mot",
+     "Faites lire un document à voix haute avec la voix de votre téléphone"
+    ]
+   },
+   {
+    "heading": "Des fichiers qui sont acceptés",
+    "items": [
+     "Chaque PDF suit la norme d’archivage PDF/A-2, sauf les copies protégées par mot de passe",
+     "Ajuster à la taille : 200 Ko, 1 Mo, 2 Mo ou votre propre limite, pour les formulaires d’envoi",
+     "Enregistrez en PDF, PDF texte seul, texte brut, JPG, Word (.docx) ou Excel (.xlsx)",
+     "Partagez, enregistrez dans un dossier, imprimez ou joignez un nouveau scan depuis votre appli de messagerie",
+     "Fusionnez, divisez, réduisez un PDF et protégez-le par un mot de passe"
+    ]
+   },
+   {
+    "heading": "Scanner de reçus",
+    "items": [
+     "Magasin, date, total, devise et taxes lus sur la photo ou le code QR du reçu ; vous pouvez corriger chaque champ",
+     "Longs reçus en plusieurs photos, plusieurs reçus sur une photo",
+     "Totaux par mois dans chaque devise, tableau CSV et rapport PDF",
+     "Rappels de retour et de garantie, ajoutés à votre agenda d’un simple geste"
+    ]
+   },
+   {
+    "heading": "Signer et remplir",
+    "items": [
+     "Dessinez votre signature une fois et placez-la sur n’importe quelle page",
+     "Tapez dans les formulaires ; vos informations enregistrées remplissent les champs en un geste",
+     "Créez un modèle à partir d’un document et générez de nouvelles copies remplies"
+    ]
+   },
+   {
+    "heading": "Partager en sécurité",
+    "items": [
+     "Masquez les numéros et tout le reste avant l’envoi ; les parties masquées sont supprimées de l’image et du texte",
+     "Marquez une copie « COPIE — pour … »"
+    ]
+   },
+   {
+    "heading": "Vos fichiers, sous votre contrôle",
+    "items": [
+     "Tout est stocké uniquement dans l’espace privé d’Orizu sur votre téléphone",
+     "Enregistrement auto facultatif de chaque document dans le dossier de votre choix",
+     "Tout exporter dans une seule archive et l’importer sur un nouveau téléphone",
+     "Verrouillage de l’appli par empreinte, visage ou verrouillage de l’écran",
+     "Statistiques d’utilisation et rapports de plantage désactivés tant que vous ne les autorisez pas ; ils ne contiennent jamais vos fichiers ni leur texte"
+    ]
+   }
+  ],
+  "everyone": "Pensé pour tous : thème clair et sombre, grands caractères, TalkBack, indications vocales dans l’appareil photo, 10 langues dont l’arabe de droite à gauche.",
+  "disclaimer": "Le texte reconnu et les montants des reçus sont produits automatiquement et peuvent contenir des erreurs ; vérifiez-les avant de vous y fier.",
+  "screens_heading": "Orizu en images",
+  "screenshots": [
+   {
+    "file": "01-private.webp",
+    "alt": "Écran d'accueil d'Orizu : documents et reçus numérisés gardés sur votre téléphone"
+   },
+   {
+    "file": "02-scan.webp",
+    "alt": "Scanner de documents : Orizu détecte les bords de la page et recadre"
+   },
+   {
+    "file": "03-search.webp",
+    "alt": "Chercher dans les scans : la reconnaissance de texte (OCR) trouve n'importe quel mot"
+   },
+   {
+    "file": "04-receipts.webp",
+    "alt": "Scanner de reçus : date et total depuis le reçu ou son code QR, totaux par mois"
+   },
+   {
+    "file": "05-safe.webp",
+    "alt": "Partager en sécurité : masquer des numéros et marquer un PDF comme copie"
+   },
+   {
+    "file": "06-sign.webp",
+    "alt": "Signer un PDF : placez votre signature sur n'importe quelle page"
+   },
+   {
+    "file": "07-tools.webp",
+    "alt": "Outils PDF : fusionner, diviser, réduire, mot de passe"
+   },
+   {
+    "file": "08-lock.webp",
+    "alt": "Verrouillage de l'appli : ouvrez Orizu avec votre empreinte"
+   }
+  ],
+  "crane_alt": "La grue en papier d'Orizu",
+  "cta": "Orizu : scanner de documents"
+ }
+}

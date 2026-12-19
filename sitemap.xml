@@ -1,46 +1,846 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://yevolve.github.io/</loc></url>
-  <url><loc>https://yevolve.github.io/orizu/</loc></url>
-  <url><loc>https://yevolve.github.io/orizu/ar/privacy/</loc></url>
-  <url><loc>https://yevolve.github.io/orizu/ar/terms/</loc></url>
-  <url><loc>https://yevolve.github.io/orizu/de/privacy/</loc></url>
-  <url><loc>https://yevolve.github.io/orizu/de/terms/</loc></url>
-  <url><loc>https://yevolve.github.io/orizu/es/privacy/</loc></url>
-  <url><loc>https://yevolve.github.io/orizu/es/terms/</loc></url>
-  <url><loc>https://yevolve.github.io/orizu/fr/privacy/</loc></url>
-  <url><loc>https://yevolve.github.io/orizu/fr/terms/</loc></url>
-  <url><loc>https://yevolve.github.io/orizu/hi/privacy/</loc></url>
-  <url><loc>https://yevolve.github.io/orizu/hi/terms/</loc></url>
-  <url><loc>https://yevolve.github.io/orizu/ja/privacy/</loc></url>
-  <url><loc>https://yevolve.github.io/orizu/ja/terms/</loc></url>
-  <url><loc>https://yevolve.github.io/orizu/privacy/</loc></url>
-  <url><loc>https://yevolve.github.io/orizu/pt-br/privacy/</loc></url>
-  <url><loc>https://yevolve.github.io/orizu/pt-br/terms/</loc></url>
-  <url><loc>https://yevolve.github.io/orizu/ru/privacy/</loc></url>
-  <url><loc>https://yevolve.github.io/orizu/ru/terms/</loc></url>
-  <url><loc>https://yevolve.github.io/orizu/terms/</loc></url>
-  <url><loc>https://yevolve.github.io/orizu/zh/privacy/</loc></url>
-  <url><loc>https://yevolve.github.io/orizu/zh/terms/</loc></url>
-  <url><loc>https://yevolve.github.io/tossle/</loc></url>
-  <url><loc>https://yevolve.github.io/tossle/ar/privacy/</loc></url>
-  <url><loc>https://yevolve.github.io/tossle/ar/terms/</loc></url>
-  <url><loc>https://yevolve.github.io/tossle/de/privacy/</loc></url>
-  <url><loc>https://yevolve.github.io/tossle/de/terms/</loc></url>
-  <url><loc>https://yevolve.github.io/tossle/es/privacy/</loc></url>
-  <url><loc>https://yevolve.github.io/tossle/es/terms/</loc></url>
-  <url><loc>https://yevolve.github.io/tossle/fr/privacy/</loc></url>
-  <url><loc>https://yevolve.github.io/tossle/fr/terms/</loc></url>
-  <url><loc>https://yevolve.github.io/tossle/hi/privacy/</loc></url>
-  <url><loc>https://yevolve.github.io/tossle/hi/terms/</loc></url>
-  <url><loc>https://yevolve.github.io/tossle/ja/privacy/</loc></url>
-  <url><loc>https://yevolve.github.io/tossle/ja/terms/</loc></url>
-  <url><loc>https://yevolve.github.io/tossle/privacy/</loc></url>
-  <url><loc>https://yevolve.github.io/tossle/pt-br/privacy/</loc></url>
-  <url><loc>https://yevolve.github.io/tossle/pt-br/terms/</loc></url>
-  <url><loc>https://yevolve.github.io/tossle/ru/privacy/</loc></url>
-  <url><loc>https://yevolve.github.io/tossle/ru/terms/</loc></url>
-  <url><loc>https://yevolve.github.io/tossle/terms/</loc></url>
-  <url><loc>https://yevolve.github.io/tossle/zh/privacy/</loc></url>
-  <url><loc>https://yevolve.github.io/tossle/zh/terms/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://yevolve.github.io/</loc>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/hi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/pt-br/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/privacy/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/es/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/privacy/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/zh/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/privacy/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/hi/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/privacy/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/ar/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/privacy/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/pt-br/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/privacy/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/ru/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/privacy/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/ja/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/privacy/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/de/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/privacy/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/fr/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/privacy/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/terms/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/terms/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/es/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/terms/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/terms/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/zh/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/terms/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/terms/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/hi/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/terms/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/terms/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/ar/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/terms/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/terms/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/pt-br/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/terms/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/terms/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/ru/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/terms/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/terms/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/ja/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/terms/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/terms/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/de/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/terms/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/terms/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/tossle/fr/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/tossle/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/tossle/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/tossle/zh/terms/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/tossle/hi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/tossle/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/tossle/pt-br/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/tossle/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/tossle/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/tossle/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/tossle/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/tossle/terms/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/hi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/pt-br/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/privacy/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/es/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/privacy/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/zh/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/privacy/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/hi/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/privacy/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/ar/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/privacy/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/pt-br/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/privacy/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/ru/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/privacy/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/ja/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/privacy/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/de/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/privacy/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/fr/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/privacy/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/terms/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/terms/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/es/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/terms/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/terms/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/zh/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/terms/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/terms/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/hi/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/terms/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/terms/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/ar/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/terms/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/terms/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/pt-br/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/terms/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/terms/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/ru/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/terms/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/terms/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/ja/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/terms/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/terms/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/de/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/terms/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/terms/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/orizu/fr/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/terms/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/terms/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/terms/"/>
+  </url>
 </urlset>

@@ -1,0 +1,102 @@
+{
+ "en": {
+  "name": "English",
+  "hreflang": "en",
+  "og_locale": "en_US",
+  "play": "Get it on Google Play",
+  "back": "Yevolve apps",
+  "privacy": "Privacy policy",
+  "terms": "Terms of use",
+  "langs_label": "This page in"
+ },
+ "es": {
+  "name": "Español",
+  "hreflang": "es",
+  "og_locale": "es_ES",
+  "play": "Disponible en Google Play",
+  "back": "Apps de Yevolve",
+  "privacy": "Política de privacidad",
+  "terms": "Condiciones de uso",
+  "langs_label": "Esta página en"
+ },
+ "zh": {
+  "name": "中文",
+  "hreflang": "zh-Hans",
+  "og_locale": "zh_CN",
+  "play": "下载应用，请到 Google Play",
+  "back": "Yevolve 应用",
+  "privacy": "隐私政策",
+  "terms": "使用条款",
+  "langs_label": "本页语言"
+ },
+ "hi": {
+  "name": "हिन्दी",
+  "hreflang": "hi",
+  "og_locale": "hi_IN",
+  "play": "इसे Google Play पर पाएं",
+  "back": "Yevolve ऐप्स",
+  "privacy": "प्राइवेसी पॉलिसी",
+  "terms": "उपयोग की शर्तें",
+  "langs_label": "इस पेज की भाषा"
+ },
+ "ar": {
+  "name": "العربية",
+  "hreflang": "ar",
+  "og_locale": "ar_AR",
+  "play": "احصل عليه من Google Play",
+  "back": "تطبيقات Yevolve",
+  "privacy": "سياسة الخصوصية",
+  "terms": "شروط الاستخدام",
+  "langs_label": "لغة الصفحة"
+ },
+ "pt-br": {
+  "name": "Português",
+  "hreflang": "pt-BR",
+  "og_locale": "pt_BR",
+  "play": "Disponível no Google Play",
+  "back": "Apps da Yevolve",
+  "privacy": "Política de privacidade",
+  "terms": "Termos de uso",
+  "langs_label": "Esta página em"
+ },
+ "ru": {
+  "name": "Русский",
+  "hreflang": "ru",
+  "og_locale": "ru_RU",
+  "play": "Доступно в Google Play",
+  "back": "Приложения Yevolve",
+  "privacy": "Политика конфиденциальности",
+  "terms": "Условия использования",
+  "langs_label": "Язык страницы"
+ },
+ "ja": {
+  "name": "日本語",
+  "hreflang": "ja",
+  "og_locale": "ja_JP",
+  "play": "Google Play で手に入れよう",
+  "back": "Yevolve のアプリ",
+  "privacy": "プライバシーポリシー",
+  "terms": "利用規約",
+  "langs_label": "このページの言語"
+ },
+ "de": {
+  "name": "Deutsch",
+  "hreflang": "de",
+  "og_locale": "de_DE",
+  "play": "Jetzt bei Google Play",
+  "back": "Apps von Yevolve",
+  "privacy": "Datenschutzerklärung",
+  "terms": "Nutzungsbedingungen",
+  "langs_label": "Diese Seite auf"
+ },
+ "fr": {
+  "name": "Français",
+  "hreflang": "fr",
+  "og_locale": "fr_FR",
+  "play": "Disponible sur Google Play",
+  "back": "Applis Yevolve",
+  "privacy": "Politique de confidentialité",
+  "terms": "Conditions d'utilisation",
+  "langs_label": "Cette page en"
+ }
+}

@@ -1,83 +1,178 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Orizu: PDF document scanner and receipt scanner app</title>
 <meta name="description" content="Document scanner app for Android: scan documents and receipts to PDF, photo to PDF, OCR text recognition that works offline. No account, no ads, no watermarks.">
 <link rel="canonical" href="https://yevolve.github.io/orizu/">
+<link rel="alternate" hreflang="en" href="https://yevolve.github.io/orizu/">
+<link rel="alternate" hreflang="es" href="https://yevolve.github.io/orizu/es/">
+<link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/orizu/zh/">
+<link rel="alternate" hreflang="hi" href="https://yevolve.github.io/orizu/hi/">
+<link rel="alternate" hreflang="ar" href="https://yevolve.github.io/orizu/ar/">
+<link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/orizu/pt-br/">
+<link rel="alternate" hreflang="ru" href="https://yevolve.github.io/orizu/ru/">
+<link rel="alternate" hreflang="ja" href="https://yevolve.github.io/orizu/ja/">
+<link rel="alternate" hreflang="de" href="https://yevolve.github.io/orizu/de/">
+<link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/">
+<link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Yevolve">
-<meta property="og:title" content="Orizu: PDF document scanner and receipt scanner">
+<meta property="og:title" content="Orizu: PDF document scanner and receipt scanner app">
 <meta property="og:description" content="Document scanner app for Android: scan documents and receipts to PDF, photo to PDF, OCR text recognition that works offline. No account, no ads, no watermarks.">
 <meta property="og:url" content="https://yevolve.github.io/orizu/">
+<meta property="og:image" content="https://yevolve.github.io/orizu/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Orizu: PDF document scanner and receipt scanner app">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Orizu: PDF document scanner and receipt scanner app">
+<meta name="twitter:description" content="Document scanner app for Android: scan documents and receipts to PDF, photo to PDF, OCR text recognition that works offline. No account, no ads, no watermarks.">
+<meta name="twitter:image" content="https://yevolve.github.io/orizu/img/og-en.jpg">
+<meta name="twitter:image:alt" content="Orizu: PDF document scanner and receipt scanner app">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F5F0E6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121317" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "Orizu",
+ "description": "Document scanner app for Android: scan documents and receipts to PDF, photo to PDF, OCR text recognition that works offline. No account, no ads, no watermarks.",
+ "url": "https://yevolve.github.io/orizu/",
+ "image": "https://yevolve.github.io/orizu/img/og-en.jpg",
+ "operatingSystem": "Android",
+ "applicationCategory": "BusinessApplication",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ },
+ "downloadUrl": "https://play.google.com/store/apps/details?id=io.github.yevolve.orizu",
+ "installUrl": "https://play.google.com/store/apps/details?id=io.github.yevolve.orizu",
+ "inLanguage": [
+  "en",
+  "es",
+  "zh-Hans",
+  "hi",
+  "ar",
+  "pt-BR",
+  "ru",
+  "ja",
+  "de",
+  "fr"
+ ],
+ "screenshot": [
+  "https://yevolve.github.io/orizu/img/en/01-private.webp",
+  "https://yevolve.github.io/orizu/img/en/02-scan.webp",
+  "https://yevolve.github.io/orizu/img/en/03-search.webp",
+  "https://yevolve.github.io/orizu/img/en/04-receipts.webp",
+  "https://yevolve.github.io/orizu/img/en/05-safe.webp",
+  "https://yevolve.github.io/orizu/img/en/06-sign.webp",
+  "https://yevolve.github.io/orizu/img/en/07-tools.webp",
+  "https://yevolve.github.io/orizu/img/en/08-lock.webp"
+ ],
+ "publisher": {
+  "@type": "Organization",
+  "name": "Yevolve",
+  "url": "https://yevolve.github.io/",
+  "email": "yevolve.dev@gmail.com"
+ }
+}
+</script>
+
 <link rel="preload" href="../fonts/Literata-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script>matchMedia("(prefers-reduced-motion: reduce)").matches||(document.documentElement.classList.add("m"),setTimeout(function(){window.__mo||document.documentElement.classList.remove("m")},3000))</script>
 <script src="../motion.js" defer></script>
 <style>
 @font-face{font-family:"Literata";src:url(../fonts/Literata-latin.woff2) format("woff2");font-weight:500 700;font-display:swap}
 @font-face{font-family:"Manrope";src:url(../fonts/Manrope-latin.woff2) format("woff2");font-weight:400 700;font-display:swap}
-:root{color-scheme:light dark;--bg:#F5F0E6;--surface:#FBF8F1;--sheet:#FFFCF4;--ink:#1B1D24;--muted:#4E4C48;--line:#D4CCBD;--gold:#E0A526;--btn:#1B1D24;--btn-ink:#F5F0E6;--inv:#1B1D24;--inv-ink:#F5F0E6;--t1:#F8F4EC;--t2:#EDE6D8;--f1:#5A606E;--f2:#3A3F4B;--f3:#1B1D24;--f4:#2B2F39}
-@media (prefers-color-scheme:dark){:root{--bg:#121317;--surface:#1A1B20;--sheet:#1F2026;--ink:#EDE7DA;--muted:#C4BFB4;--line:#43444B;--btn:#F5F0E6;--btn-ink:#1B1D24;--inv:#F5F0E6;--inv-ink:#1B1D24;--t1:#1E2028;--t2:#121317;--f1:#B9B2A3;--f2:#D8D1C2;--f3:#F5F0E6;--f4:#E6DFD0}}
+:root{color-scheme:light dark;--bg:#F5F0E6;--surface:#FBF8F1;--sheet:#FFFCF4;--ink:#1B1D24;--muted:#4E4C48;--line:#D4CCBD;--gold:#E0A526;--goldbg:#F6E4B8;--btn:#1B1D24;--btn-ink:#F5F0E6;--inv:#1B1D24;--inv-ink:#F5F0E6;--t1:#F8F4EC;--t2:#EDE6D8;--f1:#5A606E;--f2:#3A3F4B;--f3:#1B1D24;--f4:#2B2F39}
+@media (prefers-color-scheme:dark){:root{--bg:#121317;--surface:#1A1B20;--sheet:#1F2026;--ink:#EDE7DA;--muted:#C4BFB4;--line:#43444B;--goldbg:#3D3116;--btn:#F5F0E6;--btn-ink:#1B1D24;--inv:#F5F0E6;--inv-ink:#1B1D24;--t1:#1E2028;--t2:#121317;--f1:#B9B2A3;--f2:#D8D1C2;--f3:#F5F0E6;--f4:#E6DFD0}}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
 footer{margin-top:auto}
 a{color:inherit;text-underline-offset:3px}
-a:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+a:focus-visible,summary:focus-visible,.shots ul:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
 h1,h2,h3{font-family:Literata,Georgia,"Times New Roman",serif;font-weight:600}
 .band{padding-left:max(5vw,20px);padding-right:max(5vw,20px)}
 .wrap{max-width:1160px;margin:0 auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .top{padding-top:18px}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .back{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;text-decoration:none;color:var(--muted)}
 .back:hover{color:var(--ink);text-decoration:underline}
 .back svg{width:22px;height:22px}
+[dir=rtl] .back svg,[dir=rtl] .play .arr{transform:scaleX(-1)}
+.langsw{position:relative;font-size:15px}
+.langsw summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-weight:600}
+.langsw summary::-webkit-details-marker{display:none}
+.langsw summary svg{width:18px;height:18px}
+.langsw ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);z-index:5;list-style:none;margin:0;padding:6px;min-width:180px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px -20px rgba(0,0,0,.4)}
+.langsw a{display:flex;align-items:center;min-height:40px;padding:0 12px;border-radius:8px;text-decoration:none}
+.langsw a:hover{background:var(--line)}
+.langsw a[aria-current]{font-weight:700;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;padding-block:clamp(16px,3vw,40px) clamp(48px,6vw,88px)}
 .id{display:flex;align-items:center;gap:16px}
 .id svg{width:64px;height:64px;flex:none;filter:drop-shadow(0 4px 8px rgba(27,29,36,.16))}
-h1{font-size:clamp(48px,7vw,84px);line-height:1;margin:0;letter-spacing:-.01em}
-.lead{font-size:clamp(19px,2vw,23px);line-height:1.45;margin:22px 0 28px;max-width:24em}
-.play{display:inline-flex;align-items:center;min-height:56px;padding:0 28px;border-radius:999px;background:var(--btn);color:var(--btn-ink);font-weight:700;font-size:16px;text-decoration:none}
-.play:hover{opacity:.9}
+h1{margin:0}
+h1 .name{display:block;font-size:clamp(48px,7vw,84px);line-height:1;letter-spacing:-.01em}
+h1 .sub{display:block;margin-top:16px;font:700 clamp(19px,2.1vw,25px)/1.3 Manrope,system-ui,sans-serif;max-width:22em}
+.lead{font-size:clamp(17px,1.7vw,20px);line-height:1.5;margin:14px 0 28px;max-width:28em;color:var(--muted)}
+.play{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 28px;border-radius:999px;background:var(--btn);color:var(--btn-ink);font-weight:700;font-size:16px;text-decoration:none;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.play .arr{width:16px;height:16px;flex:none;transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
+.play:hover{transform:translateY(-2px);box-shadow:0 10px 20px -10px rgba(27,29,36,.6)}
+.play:active{transform:scale(.97)}
+.play:hover .arr,.play:focus-visible .arr{transform:translateX(4px)}
+[dir=rtl] .play:hover .arr,[dir=rtl] .play:focus-visible .arr{transform:scaleX(-1) translateX(4px)}
 .sheet{position:relative;aspect-ratio:4/3.4;background:var(--sheet);border-radius:6px;box-shadow:0 1px 0 var(--line),0 30px 50px -30px rgba(27,29,36,.45);display:grid;place-items:center;overflow:hidden;transform:rotate(-2deg)}
 .sheet::before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,transparent 49.6%,rgba(27,29,36,.06) 50%,transparent 50.4%),linear-gradient(45deg,transparent 49.6%,rgba(27,29,36,.05) 50%,transparent 50.4%)}
 @media (prefers-color-scheme:dark){.sheet::before{background:linear-gradient(135deg,transparent 49.6%,rgba(245,240,230,.07) 50%,transparent 50.4%),linear-gradient(45deg,transparent 49.6%,rgba(245,240,230,.06) 50%,transparent 50.4%)}}
 .sheet svg{position:relative;width:72%;height:auto;transform:rotate(2deg)}
 .promise{background:var(--inv);color:var(--inv-ink);padding-block:clamp(36px,5vw,60px)}
 .promise h2{font-size:clamp(28px,4vw,46px);line-height:1.08;margin:0;max-width:18em}
-.promise p{margin:14px 0 0;font-size:18px;max-width:40em;opacity:.85}
-.points{padding-block:clamp(40px,6vw,80px)}
-.points ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:clamp(24px,3vw,40px)}
-.points li{border-top:2px solid var(--ink);padding-top:18px}
-.points li.rc{border-top-color:var(--gold)}
-.points h3{font-size:22px;line-height:1.2;margin:0 0 8px}
-.points p{margin:0;color:var(--muted);font-size:16px}
-.points .note{margin:clamp(28px,4vw,40px) 0 0;color:var(--muted);font-size:14px;max-width:60em}
-.legal{border-top:1px solid var(--line);padding-block:32px}
-.legal .wrap{display:grid;gap:14px}
+.promise p{margin:14px 0 0;font-size:18px;max-width:44em;opacity:.85}
+.features{padding-block:clamp(40px,6vw,80px)}
+.features h2,.shots h2,.cta h2{font-size:clamp(26px,3.4vw,40px);line-height:1.12;margin:0 0 24px}
+.features>.wrap>ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:clamp(16px,2vw,24px)}
+.features>.wrap>ul>li{background:var(--surface);border-radius:18px;padding:22px 24px 24px;border-top:4px solid var(--ink)}
+.features>.wrap>ul>li.g{background:var(--goldbg);border-top-color:var(--gold)}
+.features>.wrap>ul>li.d{background:var(--inv);color:var(--inv-ink);border-top-color:var(--gold)}
+.features h3{font-size:21px;line-height:1.2;margin:0 0 10px}
+.features li ul{margin:0;padding-inline-start:20px;display:grid;gap:6px;font-size:15.5px}
+.features .note{margin:clamp(28px,4vw,40px) 0 0;color:var(--muted);font-size:15px;max-width:60em}
+.features .note+.note{font-size:14px;margin-top:10px}
+.shots{background:var(--goldbg);padding-block:clamp(40px,6vw,72px)}
+.shots ul{list-style:none;margin:0;padding:8px 4px 24px;display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain}
+.shots li{flex:0 0 auto;width:clamp(170px,21vw,232px);scroll-snap-align:start}
+.shots img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 18px 30px -18px rgba(27,29,36,.55)}
+.cta{padding-block:clamp(48px,6vw,80px);text-align:center}
+.cta .wrap{background:var(--sheet);border:1px solid var(--line);border-radius:8px;padding:clamp(28px,5vw,56px) 24px;box-shadow:0 30px 50px -40px rgba(27,29,36,.45)}
+.legal{border-top:1px solid var(--line);padding-block:24px}
 .links{display:flex;flex-wrap:wrap;gap:8px 24px;font-weight:700}
 .links a{min-height:44px;display:inline-flex;align-items:center}
-.langs{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;color:var(--muted);font-size:15px;margin:0}
-.langs span{margin-inline-end:6px}
-.langs a{display:inline-flex;align-items:center;min-height:36px;padding:0 10px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:var(--ink)}
-.langs a:hover{border-color:var(--muted)}
 footer{border-top:1px solid var(--line);padding-block:28px;font-size:15px;color:var(--muted)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
 footer a{color:var(--ink);font-weight:600}
 @media (max-width:760px){.hero .wrap{grid-template-columns:1fr}.sheet{order:-1;max-width:340px;width:88%;margin:8px auto 0}}
-
-.play{gap:10px;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,filter .2s}
-.play .arr{width:16px;height:16px;flex:none;transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
-.play:hover .arr,.play:focus-visible .arr{transform:translateX(4px)}
 html.m [data-reveal]{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .9s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i,0)*110ms)}
 html.m [data-reveal].in{opacity:1;transform:none}
 @keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-@keyframes fade{from{opacity:0}to{opacity:1}}
-
 html.m .hero .wrap>div:first-child>*{animation:up .8s cubic-bezier(.2,.8,.2,1) backwards}
 html.m .hero .lead{animation-delay:.15s!important}
 html.m .hero .play{animation-delay:.3s!important}
@@ -97,63 +192,78 @@ html.m .promise .w{display:inline-block;opacity:0;transform:translateY(.5em);tra
 html.m .promise p{opacity:0;transform:translateY(12px);transition:opacity .7s ease .5s,transform .8s cubic-bezier(.2,.8,.2,1) .5s}
 html.m .promise.in .w{opacity:1;transform:none}
 html.m .promise.in p{opacity:.85;transform:none}
-.play{transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
-.play:hover{opacity:1;transform:translateY(-2px);box-shadow:0 10px 20px -10px rgba(27,29,36,.6)}
-.play:active{transform:scale(.97)}
+@media (prefers-reduced-motion:reduce){.play,.play .arr{transition:none}.play:hover,.play:active{transform:none}}
 </style>
 </head>
 <body>
 <div class="band top"><div class="wrap">
   <a class="back" href="../"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Yevolve apps</a>
+  <details class="langsw"><summary><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9M12 3C9.5 5.6 8.2 8.6 8.2 12s1.3 6.4 3.8 9"/></g></svg><span class="sr">This page in: </span>English</summary><ul><li><a href="./" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="es/" hreflang="es" lang="es">Español</a></li><li><a href="zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a></li><li><a href="hi/" hreflang="hi" lang="hi">हिन्दी</a></li><li><a href="ar/" hreflang="ar" lang="ar" dir="rtl">العربية</a></li><li><a href="pt-br/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="fr/" hreflang="fr" lang="fr">Français</a></li></ul></details>
 </div></div>
 
 <header class="band hero">
   <div class="wrap">
     <div>
-      <div class="id"><svg viewBox="0 0 1024 1024" role="img" aria-label="Orizu app icon"><title>Orizu app icon</title><defs><linearGradient id="og1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--t1)"/><stop offset="1" stop-color="var(--t2)"/></linearGradient></defs><rect width="1024" height="1024" rx="290" fill="url(#og1)"/><path d="M540.4,627.9 L651.4,656.3 L716.3,285.1 Z" fill="var(--f1)"/><path d="M542.2,716.7 L655.9,656.3 L824.6,453.8 Z" fill="var(--f2)"/><path d="M396.5,658.1 L506.7,716.7 L247.3,436.1 Z" fill="var(--f3)"/><path d="M247.3,436.1 L291.7,459.2 L199.4,519.5 Z" fill="var(--f3)"/><path d="M391.2,656.3 L524.4,601.3 L663,656.3 L524.4,776.2 Z" fill="var(--f4)"/><path d="M423.2,656.3 L631,656.3 L527.1,247.8 Z" fill="var(--f3)"/></svg><h1>Orizu</h1></div>
-      <p class="lead">Scan documents and receipts to searchable PDF, even offline. No account, no ads.</p>
+      <div class="id"><svg viewBox="0 0 1024 1024" aria-hidden="true" focusable="false"><defs><linearGradient id="og1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--t1)"/><stop offset="1" stop-color="var(--t2)"/></linearGradient></defs><rect width="1024" height="1024" rx="290" fill="url(#og1)"/><path d="M540.4,627.9 L651.4,656.3 L716.3,285.1 Z" fill="var(--f1)"/><path d="M542.2,716.7 L655.9,656.3 L824.6,453.8 Z" fill="var(--f2)"/><path d="M396.5,658.1 L506.7,716.7 L247.3,436.1 Z" fill="var(--f3)"/><path d="M247.3,436.1 L291.7,459.2 L199.4,519.5 Z" fill="var(--f3)"/><path d="M391.2,656.3 L524.4,601.3 L663,656.3 L524.4,776.2 Z" fill="var(--f4)"/><path d="M423.2,656.3 L631,656.3 L527.1,247.8 Z" fill="var(--f3)"/></svg><h1><span class="name">Orizu</span><span class="sub">PDF document scanner and receipt scanner</span></h1></div>
+      <p class="lead">Receipt scanner and photo to PDF: scan documents with OCR text, even offline.</p>
       <a class="play" href="https://play.google.com/store/apps/details?id=io.github.yevolve.orizu" rel="noopener">Get it on Google Play<svg class="arr" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h9M8 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </div>
     <div class="sheet"><svg viewBox="180 230 670 570" role="img" aria-label="Orizu paper crane"><title>Orizu paper crane</title><path class="fc" style="--i:2;transform-origin:0% 100%" d="M540.4,627.9 L651.4,656.3 L716.3,285.1 Z" fill="var(--f1)"/><path class="fc" style="--i:3;transform-origin:0% 100%" d="M542.2,716.7 L655.9,656.3 L824.6,453.8 Z" fill="var(--f2)"/><path class="fc" style="--i:4;transform-origin:100% 100%" d="M396.5,658.1 L506.7,716.7 L247.3,436.1 Z" fill="var(--f3)"/><path class="fc" style="--i:5;transform-origin:52% 0%" d="M247.3,436.1 L291.7,459.2 L199.4,519.5 Z" fill="var(--f3)"/><path class="fc" style="--i:0;transform-origin:50% 0%" d="M391.2,656.3 L524.4,601.3 L663,656.3 L524.4,776.2 Z" fill="var(--f4)"/><path class="fc" style="--i:1;transform-origin:50% 100%" d="M423.2,656.3 L631,656.3 L527.1,247.8 Z" fill="var(--f3)"/></svg><span class="scan" aria-hidden="true"><span></span></span></div>
   </div>
 </header>
 
+<main>
 <section class="band promise" data-reveal aria-labelledby="stay">
   <div class="wrap">
     <h2 id="stay">Your files never leave your phone.</h2>
-    <p>Scans, their text and your receipts stay in Orizu's private storage. No account, no ads, no watermarks and no subscription. And it all works without internet, even in airplane mode: on a plane, in the metro or abroad without roaming.</p>
+    <p>Orizu is a document and PDF scanner for your phone: scan paper, receipts and photos to PDF files you can search, with OCR text recognition that works offline. Your scans, their text and your receipts stay on your phone: no account, no ads, no watermarks, no cloud and no subscription.</p>
   </div>
 </section>
 
-<main class="band points">
+<section class="band features" aria-labelledby="does">
   <div class="wrap">
-    <h2 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">What Orizu does</h2>
+    <h2 id="does">What Orizu does</h2>
     <ul>
-      <li data-reveal style="--i:0"><h3>Scan in a few taps</h3><p>The camera finds the page edges and takes the shot when the page is steady. Several pages in one go, with filters for documents, faded receipts and whiteboards.</p></li>
-      <li data-reveal style="--i:1"><h3>Search inside every scan</h3><p>Text recognition runs on your phone and makes PDFs you can search and copy from. Find any scan by a word inside it.</p></li>
-      <li class="rc" data-reveal style="--i:2"><h3>Receipts, sorted</h3><p>Store, date, total and tax are read from the photo or the receipt's QR code. Monthly totals, CSV export, and return and warranty reminders.</p></li>
-      <li data-reveal style="--i:3"><h3>Files that get accepted</h3><p>PDFs follow the PDF/A-2 archive standard (password-protected copies aside). Fit to a size limit for upload forms, or save as text, JPG, Word or Excel.</p></li>
+      <li class="g" data-reveal style="--i:0"><h3>Works without internet</h3><ul><li>Scan, read text, search and save files even in airplane mode: on a plane, in the metro, abroad without roaming</li><li>Receipts, signatures, forms and every file format work with no network at all</li><li>Fits offices where the network is not allowed</li><li>Exceptions: Chinese and Japanese download once from Google Play; some read-aloud voices download once in your phone&#x27;s settings; updates and optional stats use the network</li></ul></li>
+      <li data-reveal style="--i:1"><h3>Scan documents in a few taps</h3><ul><li>The camera finds the page edges and takes the shot when the page is steady</li><li>Several pages in one go, then crop, rotate, reorder and clean up each page</li><li>Filters for documents, faded receipts, whiteboards, black and white or color</li><li>Photo to PDF: import photos (JPG, PNG, WebP, HEIC), multi-page TIFF and PDF files</li><li>ID cards: both sides on one page at real size, ready to print</li><li>Book mode: two pages from one shot of an open book</li></ul></li>
+      <li data-reveal style="--i:2"><h3>OCR text recognition on your phone</h3><ul><li>PDF with searchable, copyable text, made on the phone itself, without limits</li><li>Latin, Cyrillic, Arabic and Devanagari (Hindi) built in; Chinese and Japanese as an optional download from Google Play</li><li>Find any scan by a word inside it</li><li>Words the app was unsure about are marked, and you can correct any word</li><li>Read a document aloud with your phone&#x27;s own voice</li></ul></li>
+      <li class="d" data-reveal style="--i:3"><h3>PDF files that get accepted</h3><ul><li>Every PDF follows the PDF/A-2 archive standard, except copies you protect with a password</li><li>Fit to size: 200 KB, 1 MB, 2 MB or your own limit, for upload forms</li><li>Save as PDF, text-only PDF, plain text, JPG, Word (.docx) or Excel (.xlsx)</li><li>Share, save to any folder, print, or attach a fresh scan straight from your mail app</li><li>Merge, split and compress PDFs, and protect a copy with a password</li></ul></li>
+      <li class="g" data-reveal style="--i:0"><h3>Receipt scanner</h3><ul><li>Store, date, total, currency and tax read from the photo or from the receipt&#x27;s QR code; you can correct every field</li><li>Long receipts from several shots, several receipts in one photo</li><li>Totals per month in each currency, CSV table and PDF report</li><li>Return and warranty reminders, and one tap to add them to your calendar</li></ul></li>
+      <li data-reveal style="--i:1"><h3>Sign and fill in</h3><ul><li>Draw your signature once and place it on any page</li><li>Type into forms; your saved details fill fields in one tap</li><li>Make a template from a document and create new filled-in copies</li></ul></li>
+      <li data-reveal style="--i:2"><h3>Safe sharing</h3><ul><li>Cover numbers and anything else before sending; covered parts are removed from the picture and the text</li><li>Mark a copy “COPY — for …”</li></ul></li>
+      <li class="d" data-reveal style="--i:3"><h3>Your files, your control</h3><ul><li>Everything is stored only in Orizu&#x27;s private storage on your phone</li><li>Optional auto-save of every document to a folder you choose</li><li>Export all into one archive and import it on a new phone</li><li>App lock with your fingerprint, face or screen lock</li><li>Usage stats and crash reports are off until you allow them, and never include your files or their text</li></ul></li>
     </ul>
-    <p class="note">Without internet: Chinese and Japanese text recognition downloads once from Google Play; some read-aloud voices download once in your phone's settings; updates and optional usage stats use the network. Recognized text and receipt amounts are made automatically and may contain errors; please check them before you rely on them.</p>
+    <p class="note">Made for everyone: light and dark theme, large text, TalkBack, spoken hints in the camera, 10 languages including right-to-left Arabic.</p>
+    <p class="note">Recognized text and receipt amounts are made automatically and may contain errors; please check them before you rely on them.</p>
   </div>
+</section>
+
+<section class="band shots" aria-labelledby="see">
+  <div class="wrap">
+    <h2 id="see">See Orizu in action</h2>
+    <ul tabindex="0" aria-labelledby="see">
+      <li><img src="img/en/01-private.webp" width="540" height="960" loading="lazy" decoding="async" alt="Orizu home screen: scanned documents and receipts stored on your phone"></li>
+      <li><img src="img/en/02-scan.webp" width="540" height="960" loading="lazy" decoding="async" alt="Document scanner: Orizu finds the page edges and crops the scan"></li>
+      <li><img src="img/en/03-search.webp" width="540" height="960" loading="lazy" decoding="async" alt="Search inside scans: OCR text recognition finds any word"></li>
+      <li><img src="img/en/04-receipts.webp" width="540" height="960" loading="lazy" decoding="async" alt="Receipt scanner: date and total from the receipt or its QR code, monthly totals"></li>
+      <li><img src="img/en/05-safe.webp" width="540" height="960" loading="lazy" decoding="async" alt="Share safely: cover numbers and mark a PDF as a copy"></li>
+      <li><img src="img/en/06-sign.webp" width="540" height="960" loading="lazy" decoding="async" alt="Sign a PDF: place your signature on any page"></li>
+      <li><img src="img/en/07-tools.webp" width="540" height="960" loading="lazy" decoding="async" alt="PDF tools: merge, split, make smaller, add a password"></li>
+      <li><img src="img/en/08-lock.webp" width="540" height="960" loading="lazy" decoding="async" alt="App lock: open Orizu with your fingerprint"></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band cta" aria-labelledby="go">
+  <div class="wrap">
+    <h2 id="go">Orizu: PDF Document Scanner</h2>
+    <a class="play" href="https://play.google.com/store/apps/details?id=io.github.yevolve.orizu" rel="noopener">Get it on Google Play<svg class="arr" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h9M8 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+</section>
 </main>
 
-<section class="band legal" aria-label="Legal">
-  <div class="wrap">
-    <div class="links"><a href="privacy/">Privacy policy</a><a href="terms/">Terms of use</a></div>
-    <p class="langs"><span>Privacy policy in:</span>
-      <a href="privacy/" hreflang="en" lang="en">English</a>
-      <a href="es/privacy/" hreflang="es" lang="es">Español</a>
-      <a href="zh/privacy/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
-      <a href="hi/privacy/" hreflang="hi" lang="hi">हिन्दी</a>
-      <a href="ar/privacy/" hreflang="ar" lang="ar" dir="rtl">العربية</a>
-      <a href="pt-br/privacy/" hreflang="pt-BR" lang="pt-BR">Português</a>
-      <a href="ru/privacy/" hreflang="ru" lang="ru">Русский</a>
-      <a href="ja/privacy/" hreflang="ja" lang="ja">日本語</a>
-      <a href="de/privacy/" hreflang="de" lang="de">Deutsch</a>
-      <a href="fr/privacy/" hreflang="fr" lang="fr">Français</a>
-    </p>
-  </div>
+<section class="band legal" aria-label="Privacy policy">
+  <div class="wrap links"><a href="privacy/">Privacy policy</a><a href="terms/">Terms of use</a></div>
 </section>
 
 <footer class="band">
