@@ -159,7 +159,7 @@ def legal_and_footer(lang, root):
             f'  <div class="wrap links"><a href="privacy/">{escape(ui["privacy"])}</a>'
             f'<a href="terms/">{escape(ui["terms"])}</a></div>\n</section>\n\n'
             f'<footer class="band">\n  <div class="wrap">\n    <span>© 2026 <a href="{root}">Yevolve</a></span>\n'
-            f'    <a href="mailto:yevolve.dev@gmail.com">yevolve.dev@gmail.com</a>\n  </div>\n</footer>')
+            f'    <span><a href="https://www.youtube.com/@YevolveDev">YouTube</a> · <a href="mailto:yevolve.dev@gmail.com">yevolve.dev@gmail.com</a></span>\n  </div>\n</footer>')
 
 
 def play_button(app, lang):
