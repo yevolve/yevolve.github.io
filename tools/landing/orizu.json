@@ -122,7 +122,7 @@
     ],
     "crane_alt": "Orizu paper crane",
     "cta": "Orizu: PDF Document Scanner",
-    "promo_heading": "Orizu in 15 seconds"
+    "promo_heading": "Orizu at a glance"
   },
   "es": {
     "title": "Orizu: escáner de documentos PDF y escáner de recibos",
@@ -247,7 +247,7 @@
     ],
     "crane_alt": "La grulla de papel de Orizu",
     "cta": "Orizu: escáner de documentos",
-    "promo_heading": "Orizu en 15 segundos"
+    "promo_heading": "Orizu de un vistazo"
   },
   "zh": {
     "title": "Orizu：PDF 文档扫描仪、小票扫描和 OCR 文字识别",
@@ -372,7 +372,7 @@
     ],
     "crane_alt": "Orizu 纸鹤",
     "cta": "Orizu：PDF 文档扫描仪和文字识别",
-    "promo_heading": "15 秒看懂 Orizu"
+    "promo_heading": "一眼看懂 Orizu"
   },
   "hi": {
     "title": "Orizu: PDF डॉक्यूमेंट स्कैनर और रसीद स्कैनर",
@@ -497,7 +497,7 @@
     ],
     "crane_alt": "Orizu का काग़ज़ी सारस",
     "cta": "Orizu: PDF डॉक्यूमेंट स्कैनर",
-    "promo_heading": "15 सेकंड में Orizu"
+    "promo_heading": "एक नज़र में Orizu"
   },
   "ar": {
     "title": "Orizu: ماسح ضوئي للمستندات PDF وماسح الإيصالات",
@@ -622,7 +622,7 @@
     ],
     "crane_alt": "طائر الكركي الورقي من Orizu",
     "cta": "Orizu: ماسح ضوئي PDF للمستندات",
-    "promo_heading": "Orizu في 15 ثانية"
+    "promo_heading": "Orizu في لمحة"
   },
   "pt-br": {
     "title": "Orizu: scanner de documentos PDF e scanner de recibos",
@@ -747,7 +747,7 @@
     ],
     "crane_alt": "A garça de papel do Orizu",
     "cta": "Orizu: scanner de documentos",
-    "promo_heading": "Orizu em 15 segundos"
+    "promo_heading": "Orizu em resumo"
   },
   "ru": {
     "title": "Orizu: сканер документов в PDF и сканер чеков",
@@ -872,7 +872,7 @@
     ],
     "crane_alt": "Бумажный журавлик Orizu",
     "cta": "Orizu: PDF-сканер документов",
-    "promo_heading": "Orizu за 15 секунд"
+    "promo_heading": "Orizu коротко"
   },
   "ja": {
     "title": "Orizu：PDFスキャナー・書類スキャン・レシート・文字認識",
@@ -997,7 +997,7 @@
     ],
     "crane_alt": "Orizu の折り鶴",
     "cta": "Orizu：PDFスキャナー＆文字認識",
-    "promo_heading": "15秒でわかる Orizu"
+    "promo_heading": "ひと目でわかる Orizu"
   },
   "de": {
     "title": "Orizu: PDF-Dokumentenscanner und Belege scannen",
@@ -1122,7 +1122,7 @@
     ],
     "crane_alt": "Der Papierkranich von Orizu",
     "cta": "Orizu: PDF-Dokumentenscanner",
-    "promo_heading": "Orizu in 15 Sekunden"
+    "promo_heading": "Orizu auf einen Blick"
   },
   "fr": {
     "title": "Orizu : scanner de documents PDF et scanner de reçus",
@@ -1247,6 +1247,6 @@
     ],
     "crane_alt": "La grue en papier d'Orizu",
     "cta": "Orizu : scanner de documents",
-    "promo_heading": "Orizu en 15 secondes"
+    "promo_heading": "Orizu en un coup d’œil"
   }
 }
