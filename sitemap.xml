@@ -843,4 +843,28 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/orizu/fr/terms/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/terms/"/>
   </url>
+  <url>
+    <loc>https://yevolve.github.io/hush-hare/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/hush-hare/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/hush-hare/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/hush-hare/privacy/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/hush-hare/ru/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/hush-hare/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/hush-hare/ru/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/hush-hare/privacy/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/hush-hare/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/hush-hare/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/hush-hare/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/hush-hare/terms/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/hush-hare/ru/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/hush-hare/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/hush-hare/ru/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/hush-hare/terms/"/>
+  </url>
 </urlset>
