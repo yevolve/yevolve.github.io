@@ -844,6 +844,9 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/orizu/terms/"/>
   </url>
   <url>
+    <loc>https://yevolve.github.io/hush-hare/</loc>
+  </url>
+  <url>
     <loc>https://yevolve.github.io/hush-hare/privacy/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/hush-hare/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/hush-hare/es/privacy/"/>
