@@ -181,7 +181,6 @@ def page(lang):
     <p class="lead intro">{t(text["lead"])}</p>
     <div class="cta intro">
       <a class="btn primary" href="#apps">{t(text["cta_apps"])}{ARROW}</a>
-      <a class="btn ghostbtn" href="https://www.youtube.com/@YevolveDev" rel="noopener">{YOUTUBE}{t(text["youtube"])}</a>
     </div>
   </div>
 </header>
@@ -220,7 +219,6 @@ def page(lang):
         </div>
         <div class="cta">
           <a class="btn primary" href="mailto:yevolve.dev@gmail.com">{MAIL}<span dir="ltr">yevolve.dev@gmail.com</span></a>
-          <a class="btn ghostbtn" href="https://www.youtube.com/@YevolveDev" rel="noopener">{YOUTUBE}YouTube</a>
         </div>
       </div>
     </div>
