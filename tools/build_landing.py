@@ -1,15 +1,15 @@
 """Builds the app pages of yevolve.github.io and the sitemap.
 
 What it writes:
-- tossle/index.html and orizu/index.html (English);
-- tossle/<lang>/index.html and orizu/<lang>/index.html for the other 9 languages;
-- sitemap.xml with every page and its language versions (home page from tools/build_home.py, Hush Hare included).
+- tossle/, orizu/ and hush-hare/index.html (English);
+- <app>/<lang>/index.html for the other 9 languages;
+- sitemap.xml with every page and its language versions (home page from tools/build_home.py).
 
 Where the content lives (edit these, then run the script again):
-- tools/landing/tossle.json, tools/landing/orizu.json: page texts per language,
-  taken from the store listings of the apps;
+- tools/landing/tossle.json, orizu.json, hush-hare.json: page texts per language,
+  taken from the store listings of the apps (Hush Hare: feature names as in the game's client/ui/text_<lang>.lua);
 - tools/landing/ui.json: button, link and language names per language;
-- tools/landing/head.html, tossle.html, orizu.html: page templates ($name = a text from the files above).
+- tools/landing/head.html, tossle.html, orizu.html, hush-hare.html: page templates ($name = a text from the files above).
 - <app>/img/promo.mp4 and promo.jpg (optional): a promo video in a phone frame, its own section after the top.
 
 Run from the site root (standard library only):
@@ -39,7 +39,20 @@ APPS = {
         "category": "BusinessApplication",
         "theme": ("#F5F0E6", "#121317"),
     },
+    "hush-hare": {
+        "play": "https://play.google.com/store/apps/details?id=io.github.yevolve.hush_hare",
+        "category": "GameApplication",
+        "theme": ("#151629", "#151629"),
+        "shots": "en",  # one set of screenshots for every language
+    },
 }
+HUSH_HARE_SHOTS = ["01-run.webp", "02-hide.webp", "03-dark.webp", "04-station.webp", "05-europe.webp", "06-spring.webp"]
+# Hush Hare cards: background and text colour, in hush-hare.json order.
+COVER_STYLES = [("#FFC31F", "#151629"), ("#3550C9", "#fff"), ("#D42A35", "#fff"), ("#3DFFB5", "#151629"),
+                ("#7448E8", "#fff"), ("#FF9ED0", "#151629"), ("#2A2C52", "#fff"), ("#9E1C26", "#fff")]
+REGION_COLOURS = ["#3C5BD6", "#C8312F", "#F08A1C"]
+SEASON_GRADIENTS = ["linear-gradient(150deg,#FFE7A3,#9BE39A)", "linear-gradient(150deg,#FFD08A,#E88A3C)",
+                    "linear-gradient(150deg,#EAF4FF,#9CC3F0)", "linear-gradient(150deg,#FFE3EE,#F7A8C8)"]
 
 # Tossle randomizers in store-listing order: key used by motion.js, card colour, text colour.
 RANDOMIZER_STYLES = [
@@ -111,17 +124,29 @@ def og_alternates(lang):
                      for other in LANGUAGES if other != lang)
 
 
+def shot_lang(app, lang):
+    """Folder of the screenshots: the page's language, or one shared set."""
+    return APPS[app].get("shots", lang)
+
+
+def og_image(app, lang):
+    """Share image in this language, English if there is none."""
+    name = f"og-{lang}.jpg" if Path(app, "img", f"og-{lang}.jpg").exists() else f"og-{ENGLISH}.jpg"
+    return f"{SITE}/{app}/img/{name}"
+
+
 def structured_data(app, lang, text):
-    screenshots = [f"{SITE}/{app}/img/{lang}/{shot['file']}" for shot in text["screenshots"]]
+    screenshots = [f"{SITE}/{app}/img/{shot_lang(app, lang)}/{shot['file']}" for shot in text["screenshots"]]
     data = {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": app.capitalize(),
+        "@type": "VideoGame" if app == "hush-hare" else "SoftwareApplication",
+        "name": text.get("name", app.capitalize()),
         "description": text["description"],
         "url": page_url(app, lang),
-        "image": f"{SITE}/{app}/img/og-{lang}.jpg",
+        "image": og_image(app, lang),
         "operatingSystem": "Android",
         "applicationCategory": APPS[app]["category"],
+        **({"gamePlatform": "Android", "genre": "Arcade"} if app == "hush-hare" else {}),
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
         "downloadUrl": APPS[app]["play"],
         "installUrl": APPS[app]["play"],
@@ -138,8 +163,8 @@ def head(app, lang, text, root):
     light, dark = APPS[app]["theme"]
     return read_template("head.html").substitute(
         title=escape(text["title"]), description=escape(text["description"]), url=page_url(app, lang),
-        alternates=alternates(app), og_image=f"{SITE}/{app}/img/og-{lang}.jpg",
-        og_image_alt=escape(text["title"]), og_locale=UI[lang]["og_locale"], og_alternates=og_alternates(lang),
+        alternates=alternates(app), og_image=og_image(app, lang),
+        og_image_alt=escape(text.get("og_alt", text["title"])), og_locale=UI[lang]["og_locale"], og_alternates=og_alternates(lang),
         theme_light=light, theme_dark=dark, root=root, json_ld=structured_data(app, lang, text))
 
 
@@ -193,7 +218,7 @@ def screenshots(app, lang, text):
     image_root = "img" if lang == ENGLISH else "../img"
     items = []
     for shot in text["screenshots"]:
-        items.append(f'      <li><img src="{image_root}/{lang}/{shot["file"]}" width="540" height="960" '
+        items.append(f'      <li><img src="{image_root}/{shot_lang(app, lang)}/{shot["file"]}" width="540" height="960" '
                      f'loading="lazy" decoding="async" alt="{escape(shot["alt"])}"></li>')
     return "\n".join(items)
 
@@ -246,8 +271,34 @@ def orizu_page(lang, text):
         disclaimer=escape(text["disclaimer"]), cta=escape(text["cta"]))
 
 
+def name_and_text(items, styles, card):
+    return "\n".join(card(index, escape(name), escape(text), style)
+                     for index, ((name, text), style) in enumerate(zip(items, styles)))
+
+
+def hush_hare_page(lang, text):
+    text = dict(text, screenshots=[{"file": file, "alt": alt} for file, alt in zip(HUSH_HARE_SHOTS, text["shots"])])
+    root = "../" if lang == ENGLISH else "../../"
+    covers = name_and_text(text["covers"], COVER_STYLES, lambda i, name, line, style:
+                           f'      <li style="--c:{style[0]};--k:{style[1]}"><b>{name}</b><span>{line}</span></li>')
+    regions = name_and_text(text["regions"], REGION_COLOURS, lambda i, name, line, colour:
+                            f'      <li data-reveal style="--i:{i};--c:{colour}"><h3>{name}</h3><p>{line}</p></li>')
+    seasons = name_and_text(text["seasons"], SEASON_GRADIENTS, lambda i, name, line, gradient:
+                            f'      <li data-s="{i}" data-reveal style="--i:{i};--g:{gradient}"><b>{name}</b><span>{line}</span></li>')
+    plain = {key: escape(value) for key, value in text.items() if isinstance(value, str)}
+    easy, normal, hard = (escape(level) for level in text["levels"])
+    return read_template("hush-hare.html").substitute(
+        plain, hreflang=UI[lang]["hreflang"], dir=text_direction(lang), root=root,
+        app_root="" if lang == ENGLISH else "../", head=head("hush-hare", lang, text, root),
+        topbar=top_bar(lang, root), legal=legal_and_footer(lang, root), play=play_button("hush-hare", lang),
+        screenshots=screenshots("hush-hare", lang, text), sound=escape(UI[lang]["sound"]),
+        now=plain["now"].replace('"', ""), covers=covers, regions=regions, seasons=seasons,
+        level_easy=easy, level_normal=normal, level_hard=hard,
+        commute_items=list_items(text["commute_items"]), private_items=list_items(text["private_items"]))
+
+
 def build_pages():
-    builders = {"tossle": tossle_page, "orizu": orizu_page}
+    builders = {"tossle": tossle_page, "orizu": orizu_page, "hush-hare": hush_hare_page}
     for app, build in builders.items():
         texts = json.loads((DATA / f"{app}.json").read_text(encoding="utf-8"))
         for lang in LANGUAGES:
@@ -270,10 +321,6 @@ def build_sitemap():
         entries += sitemap_group({lang: page_path(app, lang) for lang in LANGUAGES})
         for kind in ("privacy", "terms"):
             entries += sitemap_group({lang: f"{page_path(app, lang)}{kind}/" for lang in LANGUAGES})
-    # Hush Hare: its page is in English only (built in the hush-hare repo), its legal pages in every language.
-    entries.append(f"  <url>\n    <loc>{SITE}/hush-hare/</loc>\n  </url>")
-    for kind in ("privacy", "terms"):
-        entries += sitemap_group({lang: f"{page_path('hush-hare', lang)}{kind}/" for lang in LANGUAGES})
     Path("sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'

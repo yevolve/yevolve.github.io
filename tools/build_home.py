@@ -74,8 +74,8 @@ def home_path(lang):
 
 
 def app_path(app, lang):
-    """Localized app page; Hush Hare has its page in English only."""
-    if app == "hush-hare" or lang == ENGLISH:
+    """App page in this language."""
+    if lang == ENGLISH:
         return f"{app}/"
     return f"{app}/{lang}/"
 

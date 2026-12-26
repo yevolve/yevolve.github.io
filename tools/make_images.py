@@ -6,8 +6,9 @@ What it writes:
 - img/og-home.jpg: 1200x630 share image for the home page, cut from the Play developer header.
 
 Run from the site root when the store graphics change (needs Pillow):
-    python3 tools/make_images.py ~/Git/eeny ~/Git/orizu
-The first path is the Tossle repository, the second the Orizu repository.
+    python3 tools/make_images.py ~/Git/eeny ~/Git/orizu ~/Git/hush-hare
+The paths are the Tossle, Orizu and Hush Hare repositories. Hush Hare gets only share images:
+its page uses one set of screenshots (hush-hare/img/en/) for every language.
 """
 import sys
 from pathlib import Path
@@ -49,11 +50,12 @@ def make_share_images(store, app, pattern):
 
 
 def main():
-    tossle_repo, orizu_repo = (Path(p).expanduser() for p in sys.argv[1:3])
+    tossle_repo, orizu_repo, hush_hare_repo = (Path(p).expanduser() for p in sys.argv[1:4])
     make_screenshots(tossle_repo / "store", "tossle")
     make_screenshots(orizu_repo / "store", "orizu")
     make_share_images(tossle_repo / "store", "tossle", "feature-{}.jpg")
     make_share_images(orizu_repo / "store", "orizu", "feature-graphic-{}.png")
+    make_share_images(hush_hare_repo / "store", "hush-hare", "feature-graphic-{}.png")
     Path("img").mkdir(exist_ok=True)
     header = Image.open(tossle_repo / "store/developer-page/play/header-4096x2304.png")
     cover(header, OG_SIZE).save("img/og-home.jpg", quality=86)

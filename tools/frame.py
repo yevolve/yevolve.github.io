@@ -39,7 +39,7 @@ def lang_dir(lang):
 
 
 def app_page(app, lang):
-    return f"/{app}/" if app == "hush-hare" else f"/{app}/{lang_dir(lang)}"
+    return f"/{app}/{lang_dir(lang)}"
 
 
 def block(html):
