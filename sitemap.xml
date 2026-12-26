@@ -2,6 +2,143 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://yevolve.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/hi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/pt-br/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/"/>
+  </url>
+  <url>
+    <loc>https://yevolve.github.io/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yevolve.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yevolve.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://yevolve.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yevolve.github.io/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://yevolve.github.io/ar/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yevolve.github.io/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://yevolve.github.io/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yevolve.github.io/ja/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yevolve.github.io/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yevolve.github.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yevolve.github.io/"/>
   </url>
   <url>
     <loc>https://yevolve.github.io/tossle/</loc>

@@ -3,7 +3,7 @@
 What it writes:
 - tossle/index.html and orizu/index.html (English);
 - tossle/<lang>/index.html and orizu/<lang>/index.html for the other 9 languages;
-- sitemap.xml with every page and its language versions.
+- sitemap.xml with every page and its language versions (home page from tools/build_home.py, Hush Hare included).
 
 Where the content lives (edit these, then run the script again):
 - tools/landing/tossle.json, tools/landing/orizu.json: page texts per language,
@@ -260,11 +260,15 @@ def sitemap_group(paths):
 
 
 def build_sitemap():
-    entries = [f"  <url>\n    <loc>{SITE}/</loc>\n  </url>"]
+    entries = sitemap_group({lang: "" if lang == ENGLISH else f"{lang}/" for lang in LANGUAGES})
     for app in APPS:
         entries += sitemap_group({lang: page_path(app, lang) for lang in LANGUAGES})
         for kind in ("privacy", "terms"):
             entries += sitemap_group({lang: f"{page_path(app, lang)}{kind}/" for lang in LANGUAGES})
+    # Hush Hare: its page is in English only (built in the hush-hare repo), its legal pages in every language.
+    entries.append(f"  <url>\n    <loc>{SITE}/hush-hare/</loc>\n  </url>")
+    for kind in ("privacy", "terms"):
+        entries += sitemap_group({lang: f"{page_path('hush-hare', lang)}{kind}/" for lang in LANGUAGES})
     Path("sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'

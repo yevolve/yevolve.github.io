@@ -24,6 +24,11 @@
   // Once revealed, hover transitions should not wait for the stagger delay.
   rv.forEach(e => e.addEventListener('transitionend', () => { e.style.transitionDelay = '0s'; }, { once: true }));
 
+  // Remember the language the visitor picks, so the home page opens in it next time.
+  for (const a of $$('.langsw a[hreflang]')) a.addEventListener('click', () => {
+    try { localStorage.setItem('yv-lang', a.hreflang.toLowerCase().replace('zh-hans', 'zh')); } catch (e) { /* storage off */ }
+  });
+
   // Studio hero: background mark drifts with scroll and pointer.
   const ghost = d.querySelector('.ghost');
   if (M && ghost) {
