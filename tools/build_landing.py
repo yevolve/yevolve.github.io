@@ -86,6 +86,11 @@ def relative_link(from_lang, to_lang):
     return (app_root + target) or "./"
 
 
+def home_dir(lang):
+    """Folder of the home page in this language, relative to the site root."""
+    return "" if lang == ENGLISH else f"{lang}/"
+
+
 def text_direction(lang):
     return "rtl" if lang == "ar" else "ltr"
 
@@ -147,7 +152,7 @@ def top_bar(lang, root):
         links.append(f'<li><a href="{relative_link(lang, other)}" hreflang="{UI[other]["hreflang"]}" '
                      f'lang="{UI[other]["hreflang"]}"{rtl}{current}>{escape(UI[other]["name"])}</a></li>')
     return (f'<div class="band top"><div class="wrap">\n'
-            f'  <a class="back" href="{root}">{BACK}{escape(ui["back"])}</a>\n'
+            f'  <a class="back" href="{root}{home_dir(lang)}">{BACK}{escape(ui["back"])}</a>\n'
             f'  <details class="langsw"><summary>{GLOBE}<span class="sr">{escape(ui["langs_label"])}: </span>'
             f'{escape(ui["name"])}</summary><ul>{"".join(links)}</ul></details>\n'
             f'</div></div>')
@@ -158,7 +163,7 @@ def legal_and_footer(lang, root):
     return (f'<section class="band legal" aria-label="{escape(ui["privacy"])}">\n'
             f'  <div class="wrap links"><a href="privacy/">{escape(ui["privacy"])}</a>'
             f'<a href="terms/">{escape(ui["terms"])}</a></div>\n</section>\n\n'
-            f'<footer class="band">\n  <div class="wrap">\n    <span>© 2026 <a href="{root}">Yevolve</a></span>\n'
+            f'<footer class="band">\n  <div class="wrap">\n    <span>© 2026 <a href="{root}{home_dir(lang)}">Yevolve</a></span>\n'
             f'    <span><a href="https://www.youtube.com/@YevolveDev">YouTube</a> · <a href="mailto:yevolve.dev@gmail.com">yevolve.dev@gmail.com</a></span>\n  </div>\n</footer>')
 
 

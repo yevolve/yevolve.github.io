@@ -1,0 +1,22 @@
+/* Shared site frame for pages that are built outside this repo (privacy and terms pages):
+   top bar with the way back and the language switcher, and the footer. Same look as the app pages.
+   Colours follow each page's own text colour, so every app keeps its palette. */
+.yv-top,.yv-foot{max-width:680px;margin:0 auto;padding-left:20px;padding-right:20px;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.yv-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px}
+.yv-top a{color:inherit}
+.yv-back{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;text-decoration:none}
+.yv-back:hover{text-decoration:underline;text-underline-offset:3px}
+.yv-back svg{width:22px;height:22px;flex:none}
+[dir=rtl] .yv-back svg{transform:scaleX(-1)}
+.langsw{position:relative}
+.langsw summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid color-mix(in srgb,currentColor 22%,transparent);font-weight:600}
+.langsw summary::-webkit-details-marker{display:none}
+.langsw summary svg{width:18px;height:18px;flex:none}
+.langsw ul{position:absolute;inset-inline-end:0;top:calc(100% + 6px);z-index:5;list-style:none;margin:0;padding:6px;min-width:180px;background:Canvas;color:CanvasText;border:1px solid color-mix(in srgb,currentColor 18%,transparent);border-radius:16px;box-shadow:0 18px 40px -20px rgba(0,0,0,.4)}
+.langsw ul a{display:flex;align-items:center;min-height:40px;padding:0 12px;border-radius:10px;text-decoration:none;color:inherit}
+.langsw ul a:hover{background:color-mix(in srgb,currentColor 10%,transparent)}
+.langsw a[aria-current]{font-weight:700;text-decoration:underline;text-decoration-thickness:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.yv-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:24px;padding-top:24px;padding-bottom:40px;border-top:1px solid color-mix(in srgb,currentColor 15%,transparent);opacity:.85}
+.yv-foot a{color:inherit;text-underline-offset:3px}
+.yv-top a:focus-visible,.yv-foot a:focus-visible,.langsw summary:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:8px}
