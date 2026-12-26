@@ -5,9 +5,9 @@
   const motion = () => h.classList.contains('m');
   const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
 
-  // Season tile for today (northern hemisphere, December gets the holiday look).
+  // Season tile for today (northern hemisphere).
   const month = new Date().getMonth();
-  const season = month === 11 ? 4 : [2, 2, 3, 3, 3, 0, 0, 0, 1, 1, 1][month];
+  const season = [2, 2, 3, 3, 3, 0, 0, 0, 1, 1, 1, 2][month];
   const tile = d.querySelector(`.sea li[data-s="${season}"]`);
   if (tile) tile.classList.add('now');
 
